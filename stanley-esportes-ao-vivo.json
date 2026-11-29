@@ -1,61 +1,9 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-11-29T05:15:53.891316+00:00",
-  "count": 17,
+  "updatedAt": "2026-11-29T08:59:47.190833+00:00",
+  "count": 14,
   "items": [
-    {
-      "id": "esporte-live-5mtdanzvXWw",
-      "name": "AO VIVO E COM IMAGENS: JARAGUÁ x JOINVILLE | CATARINENSE SÉRIE OURO 2026 | SEMIFINAL - VOLTA",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "5mtdanzvXWw",
-      "source": "youtube",
-      "channel": "Federação Catarinense de Futsal",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/5mtdanzvXWw/hqdefault.jpg",
-      "startedAt": "2026-11-29T01:18:10Z"
-    },
-    {
-      "id": "esporte-live-omD_b7JbY2c",
-      "name": "🔴 FORTALEZA X CRICIÚMA AO VIVO | BRASILEIRÃO SÉRIE B 2026 | PLACAR EM TEMPO REAL",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "omD_b7JbY2c",
-      "source": "youtube",
-      "channel": "Futebol Stats",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/omD_b7JbY2c/hqdefault.jpg",
-      "startedAt": "2026-11-28T19:13:58Z"
-    },
-    {
-      "id": "esporte-live-GiAbksFTAGI",
-      "name": "🔴 PALMEIRAS X ESTUDIANTES AO VIVO | FINAL DA LIBERTADORES 2026 | PLACAR EM TEMPO REAL",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "GiAbksFTAGI",
-      "source": "youtube",
-      "channel": "Futebol Stats",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/GiAbksFTAGI/hqdefault.jpg",
-      "startedAt": "2026-11-28T19:10:24Z"
-    },
-    {
-      "id": "esporte-live-9sl2t6xQKCs",
-      "name": "Amistoso Internacional | Japão x Brasil (NARRAÇÃO AO VIVO)",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "9sl2t6xQKCs",
-      "source": "youtube",
-      "channel": "Rádio Mirai",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/9sl2t6xQKCs/hqdefault.jpg",
-      "startedAt": "2026-11-29T04:40:01Z"
-    },
     {
       "id": "esporte-live-KYC7_GIUtmQ",
       "name": "BOTAFOGO X BAHIA AO VIVO | Brasileirão Série A #ecbahia",
@@ -122,6 +70,19 @@
       "startedAt": "2026-11-19T11:55:46Z"
     },
     {
+      "id": "esporte-live-IhdE_8JCLdU",
+      "name": "TRETACAMPEÃO!! REAÇÕES PALESTRINOS COM A VITÓRIA DO PALMEIRAS 1X0 ESTUDIANTES PELA LIBERTADORES 2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "IhdE_8JCLdU",
+      "source": "youtube",
+      "channel": "Avanti Palestra!",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/IhdE_8JCLdU/hqdefault.jpg",
+      "startedAt": "2026-11-28T23:54:23Z"
+    },
+    {
       "id": "esporte-live-7ZuJ3NrGrHY",
       "name": "2026-27 NBA Live Scoreboard Emirates NBA Cup 2026",
       "category": "Programas Esportivos",
@@ -174,19 +135,6 @@
       "startedAt": "2026-10-23T09:34:43Z"
     },
     {
-      "id": "esporte-live-BdLDJtinjTE",
-      "name": "A TORCIDA VIU UM TIME DIFERENTE - COM MARCAÇÃO FORTE | SIMULAÇÃO DE FUTEBOL",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "BdLDJtinjTE",
-      "source": "youtube",
-      "channel": "FuteOni TV",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/BdLDJtinjTE/hqdefault.jpg",
-      "startedAt": "2026-11-29T00:11:21Z"
-    },
-    {
       "id": "esporte-live-odM5RtzPBLU",
       "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
       "category": "Programas Esportivos",
@@ -198,6 +146,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/odM5RtzPBLU/hqdefault.jpg",
       "startedAt": "2026-11-17T22:25:12Z"
+    },
+    {
+      "id": "esporte-live-NRvGqpq699c",
+      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "NRvGqpq699c",
+      "source": "youtube",
+      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
+      "startedAt": "2026-09-18T11:03:24Z"
     },
     {
       "id": "esporte-live-PMDQ82w1pAE",
