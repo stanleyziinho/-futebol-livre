@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-11-28T12:05:42.046573+00:00",
-  "count": 200,
+  "updatedAt": "2026-11-29T12:06:33.355973+00:00",
+  "count": 201,
   "items": [
+    {
+      "id": "adrenalina-H097PqO8ZT0",
+      "name": "Velocidade sem Limites - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "H097PqO8ZT0",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/H097PqO8ZT0/hqdefault.jpg",
+      "durationSeconds": 5621,
+      "publishedAt": "2026-11-28T22:00:07Z"
+    },
     {
       "id": "adrenalina-nbjV9xH2F0I",
       "name": "A Babá: O Chamado das Sombras - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
