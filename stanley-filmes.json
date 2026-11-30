@@ -2,8 +2,8 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-11-29T12:06:33.355973+00:00",
-  "count": 201,
+  "updatedAt": "2026-11-30T12:27:06.413596+00:00",
+  "count": 200,
   "items": [
     {
       "id": "adrenalina-H097PqO8ZT0",
@@ -868,18 +868,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5dRzD8grmAY/hqdefault.jpg",
       "durationSeconds": 4779,
       "publishedAt": "2025-05-06T21:59:06Z"
-    },
-    {
-      "id": "adrenalina-B4eukXK1bKQ",
-      "name": "Depois da Escuridão - Filme Completo Dublado - Filme de Sci-Fi | Adrenalina Pura TV",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "B4eukXK1bKQ",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/B4eukXK1bKQ/hqdefault.jpg",
-      "durationSeconds": 5764,
-      "publishedAt": "2025-04-29T21:59:06Z"
     },
     {
       "id": "adrenalina-7gQduTrW3Ww",
