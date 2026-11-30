@@ -1,9 +1,113 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-11-30T09:38:39.893320+00:00",
-  "count": 10,
+  "updatedAt": "2026-11-30T13:32:20.556283+00:00",
+  "count": 21,
   "items": [
+    {
+      "id": "esporte-live-2WKIKN8CRzk",
+      "name": "PAULISTANO X AADFEPA | SESI X ASSAMA| BRASILEIRO MASCULINO DE VÔLEI SENTADO - QUADRA 1",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "2WKIKN8CRzk",
+      "source": "youtube",
+      "channel": "93Sports",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/2WKIKN8CRzk/hqdefault.jpg",
+      "startedAt": "2026-11-30T11:59:04Z"
+    },
+    {
+      "id": "esporte-live-OUZn9-qpCxc",
+      "name": "APESBLU X IPPBRASIL | OSASCO X CETEF/BRASÍLIA | BRASILEIRO MASCULINO DE VÔLEI SENTADO  - QUADRA 2",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "OUZn9-qpCxc",
+      "source": "youtube",
+      "channel": "CBVD TV",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/OUZn9-qpCxc/hqdefault.jpg",
+      "startedAt": "2026-11-30T11:38:22Z"
+    },
+    {
+      "id": "esporte-live-OUmHs_UNiu4",
+      "name": "CIEP X ATHLON | ADFEGO X VASCO | BRASILEIRO MASCULINO DE VÔLEI SENTADO - QUADRA 3",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "OUmHs_UNiu4",
+      "source": "youtube",
+      "channel": "CBVD TV",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/OUmHs_UNiu4/hqdefault.jpg",
+      "startedAt": "2026-11-30T11:50:29Z"
+    },
+    {
+      "id": "esporte-live-82rypvkD2PQ",
+      "name": "PAULISTANO X AADFEPA | SESI X ASSAMA| BRASILEIRO MASCULINO DE VÔLEI SENTADO - QUADRA 1",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "82rypvkD2PQ",
+      "source": "youtube",
+      "channel": "CBVD TV",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/82rypvkD2PQ/hqdefault.jpg",
+      "startedAt": "2026-11-30T11:58:43Z"
+    },
+    {
+      "id": "esporte-live-Oi4tNAgFBXo",
+      "name": "🔴 AO VIVO: Brasil Sub-17 x Moçambique Sub-17 | Copa do Mundo Sub-17 (16 avos de final) | Simulação",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "Oi4tNAgFBXo",
+      "source": "youtube",
+      "channel": "Monika Live",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/Oi4tNAgFBXo/hqdefault.jpg",
+      "startedAt": "2026-11-30T13:07:20Z"
+    },
+    {
+      "id": "esporte-live-vY40wcMHL4g",
+      "name": "🔴 AO VIVO E COM IMAGENS I C.A. ARGENTINO X JUVENTUS I CONMEBOL LIBERTADORES FUTEBOL DE PRAIA",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "vY40wcMHL4g",
+      "source": "youtube",
+      "channel": "N Sports",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/vY40wcMHL4g/hqdefault.jpg",
+      "startedAt": "2026-11-30T12:44:58Z"
+    },
+    {
+      "id": "esporte-live-XQi1bYyegGY",
+      "name": "AO VIVO: BOTAFOGO NC X INTERNACIONAL NC BRASILEIRÃO GOLKIPER 2026 | 6º RODADA | JOGO 3º",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "XQi1bYyegGY",
+      "source": "youtube",
+      "channel": "NC TRAINING - UNIDADE STADIUM",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/XQi1bYyegGY/hqdefault.jpg",
+      "startedAt": "2026-11-30T10:18:51Z"
+    },
+    {
+      "id": "esporte-live-o--R9Fq6TBM",
+      "name": "Resultado do jogo do bicho ao vivo - PPT - 09:20 - 30/11/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "o--R9Fq6TBM",
+      "source": "youtube",
+      "channel": "Palpites do Xerifão jb",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/o--R9Fq6TBM/hqdefault.jpg",
+      "startedAt": "2026-11-30T12:10:20Z"
+    },
     {
       "id": "esporte-live--W5k-EQFNPM",
       "name": "🔴 AO VIVO - O GRANDE SHOW DE FUTEBOL! 🔴 Torneio Mundial Supa Strikas ⚽ Maratona de Futebol",
@@ -57,6 +161,32 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
+      "id": "esporte-live-GbHoa_ZaOuw",
+      "name": "CORINTHIANS RESPIRA! BOTAFOGO SE COMPLICA E PALMEIRAS É CAMPEÃO DA LIBERTADORES | BOM DIA ESPORTE",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "GbHoa_ZaOuw",
+      "source": "youtube",
+      "channel": "Coy o Corintiano",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/GbHoa_ZaOuw/hqdefault.jpg",
+      "startedAt": "2026-11-30T12:49:11Z"
+    },
+    {
+      "id": "esporte-live-sTirTg9aP_4",
+      "name": "CORINTHIANS RESPIRA! BOTAFOGO SE COMPLICA E PALMEIRAS É CAMPEÃO DA LIBERTADORES | BOM DIA ESPORTE 📱",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "sTirTg9aP_4",
+      "source": "youtube",
+      "channel": "Coy o Corintiano",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/sTirTg9aP_4/hqdefault.jpg",
+      "startedAt": "2026-11-30T12:49:13Z"
+    },
+    {
       "id": "esporte-live-ADWI_yx6WxM",
       "name": "🔴 AO VIVO: Jogos Divertidos e Futebol para Crianças! ⚽",
       "category": "Programas Esportivos",
@@ -68,6 +198,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/ADWI_yx6WxM/hqdefault.jpg",
       "startedAt": "2026-10-23T09:34:43Z"
+    },
+    {
+      "id": "esporte-live-tSRldSAYeiA",
+      "name": "INTER ESPERANÇOSO, GRÊMIO AFLITO |  SEGUE O FIO | 30/11/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "tSRldSAYeiA",
+      "source": "youtube",
+      "channel": "Gaúcha Esportes",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/tSRldSAYeiA/hqdefault.jpg",
+      "startedAt": "2026-11-30T12:45:41Z"
     },
     {
       "id": "esporte-live-odM5RtzPBLU",
@@ -83,19 +226,6 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
-      "id": "esporte-live-NRvGqpq699c",
-      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "NRvGqpq699c",
-      "source": "youtube",
-      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
-      "startedAt": "2026-09-18T11:03:24Z"
-    },
-    {
       "id": "esporte-live-03ZNQ6ET_Bg",
       "name": "🔴 AO VIVO 24/7: Pocoyo nos Esportes 🏀🎾 Basquete, Tênis, Golfe e Mais | Episódios Completos",
       "category": "Programas Esportivos",
@@ -107,6 +237,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
+    },
+    {
+      "id": "esporte-live-ESmeQgy-5L8",
+      "name": "OLICOND 2026 | Colégio Estadual Neusa Domit | Futsal EM",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "ESmeQgy-5L8",
+      "source": "youtube",
+      "channel": "Rádio Ativa Neusa Domit",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/ESmeQgy-5L8/hqdefault.jpg",
+      "startedAt": "2026-11-30T11:35:00Z"
     },
     {
       "id": "esporte-live-PMDQ82w1pAE",
