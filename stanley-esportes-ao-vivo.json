@@ -1,21 +1,21 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-01T06:32:24.015730+00:00",
-  "count": 15,
+  "updatedAt": "2026-12-01T10:44:46.073859+00:00",
+  "count": 12,
   "items": [
     {
-      "id": "esporte-live-21kdOM2iSek",
-      "name": "🔴AO VIVO | PALMEIRAS X CORINTHIANS | FINAL PAULISTÃO SUB 20 - 2026 |🎥⚽|",
+      "id": "esporte-live-Lg2kZopdRgg",
+      "name": "AO VIVO: CRUZEIRO NC X REMO NC BRASILEIRÃO GOLKIPER 2026 | 6º RODADA | JOGO 4º",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "21kdOM2iSek",
+      "videoId": "Lg2kZopdRgg",
       "source": "youtube",
-      "channel": "Rede Verdão Palestra",
+      "channel": "NC TRAINING - UNIDADE STADIUM",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/21kdOM2iSek/hqdefault.jpg",
-      "startedAt": "2026-11-30T22:51:42Z"
+      "thumbnail": "https://i.ytimg.com/vi/Lg2kZopdRgg/hqdefault.jpg",
+      "startedAt": "2026-12-01T10:17:31Z"
     },
     {
       "id": "esporte-live--W5k-EQFNPM",
@@ -70,43 +70,17 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-HxDTtKkCI50",
-      "name": "1ª Copa de Futebol Society De Nova Lacerda - MT, 2026",
+      "id": "esporte-live-1U7oXtLVqrY",
+      "name": "🔴⚫️ REUNIÃO DECISIVA POR BOTO E JARDIM? FLAMENGO BUSCA ALTERNATIVAS E TREINA! | ACORDA NAÇÃO #437",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "HxDTtKkCI50",
+      "videoId": "1U7oXtLVqrY",
       "source": "youtube",
-      "channel": "CONEXÃO ESPORTIVA MT",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/HxDTtKkCI50/hqdefault.jpg",
-      "startedAt": "2026-11-30T23:03:20Z"
-    },
-    {
-      "id": "esporte-live-H9m4ak--4L4",
-      "name": "🚨 SUPER PLANTÃO URGENTE! FLAMENGO FECHA CONTRATAÇÃO SURPRESA! NOVO TÉCNICO ACERTADO! KAIO JORGE! E+",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "H9m4ak--4L4",
-      "source": "youtube",
-      "channel": "Central FLA",
+      "channel": "Canal Abre Alas FC",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/H9m4ak--4L4/hqdefault.jpg",
-      "startedAt": "2026-12-01T00:36:02Z"
-    },
-    {
-      "id": "esporte-live-i5CxaayEqIs",
-      "name": "AO VIVO: TREINO DA SELEÇÃO FEMININA PRINCIPAL - 01/12/2026",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "i5CxaayEqIs",
-      "source": "youtube",
-      "channel": "Confederação Brasileira de Futebol",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/i5CxaayEqIs/hqdefault.jpg",
-      "startedAt": "2026-12-01T06:19:46Z"
+      "thumbnail": "https://i.ytimg.com/vi/1U7oXtLVqrY/hqdefault.jpg",
+      "startedAt": "2026-12-01T10:10:41Z"
     },
     {
       "id": "esporte-live-ADWI_yx6WxM",
@@ -159,19 +133,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
-    },
-    {
-      "id": "esporte-live-rM4MvrkBorI",
-      "name": "PALMEIRAS E CAMPEÃO DO PAULISTÃO SUB 20 NA EM CIMA DO CORINTHIANS RESPEITA SEU PAI CORINTHIANS",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "rM4MvrkBorI",
-      "source": "youtube",
-      "channel": "RAFATRINCA13",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/rM4MvrkBorI/hqdefault.jpg",
-      "startedAt": "2026-12-01T01:51:42Z"
     },
     {
       "id": "esporte-live-PMDQ82w1pAE",
