@@ -1,21 +1,47 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-01T10:44:46.073859+00:00",
-  "count": 12,
+  "updatedAt": "2026-12-01T14:17:04.854577+00:00",
+  "count": 19,
   "items": [
     {
-      "id": "esporte-live-Lg2kZopdRgg",
-      "name": "AO VIVO: CRUZEIRO NC X REMO NC BRASILEIRÃO GOLKIPER 2026 | 6º RODADA | JOGO 4º",
+      "id": "esporte-live-Wg3ai00B7hg",
+      "name": "AADFEPA X APESBLU | ASSAMA X OSASCO | BRASILEIRO MASCULINO DE VÔLEI SENTADO - QUADRA 3",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "Lg2kZopdRgg",
+      "videoId": "Wg3ai00B7hg",
       "source": "youtube",
-      "channel": "NC TRAINING - UNIDADE STADIUM",
+      "channel": "CBVD TV",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/Wg3ai00B7hg/hqdefault.jpg",
+      "startedAt": "2026-12-01T11:38:47Z"
+    },
+    {
+      "id": "esporte-live-8yM8XdV_mj0",
+      "name": "IPPBRASIL X CIEP | SESI X VASCO| BRASILEIRO MASCULINO DE VÔLEI SENTADO - QUADRA 1",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "8yM8XdV_mj0",
+      "source": "youtube",
+      "channel": "CBVD TV",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/8yM8XdV_mj0/hqdefault.jpg",
+      "startedAt": "2026-12-01T13:21:10Z"
+    },
+    {
+      "id": "esporte-live-yV7SEI7BjaY",
+      "name": "Resultado do jogo do bicho ao vivo - PTM - 11:20 - 01/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "yV7SEI7BjaY",
+      "source": "youtube",
+      "channel": "Palpites do Xerifão jb",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/Lg2kZopdRgg/hqdefault.jpg",
-      "startedAt": "2026-12-01T10:17:31Z"
+      "thumbnail": "https://i.ytimg.com/vi/yV7SEI7BjaY/hqdefault.jpg",
+      "startedAt": "2026-12-01T14:09:18Z"
     },
     {
       "id": "esporte-live--W5k-EQFNPM",
@@ -70,19 +96,6 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-1U7oXtLVqrY",
-      "name": "🔴⚫️ REUNIÃO DECISIVA POR BOTO E JARDIM? FLAMENGO BUSCA ALTERNATIVAS E TREINA! | ACORDA NAÇÃO #437",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "1U7oXtLVqrY",
-      "source": "youtube",
-      "channel": "Canal Abre Alas FC",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/1U7oXtLVqrY/hqdefault.jpg",
-      "startedAt": "2026-12-01T10:10:41Z"
-    },
-    {
       "id": "esporte-live-ADWI_yx6WxM",
       "name": "🔴 AO VIVO: Jogos Divertidos e Futebol para Crianças! ⚽",
       "category": "Programas Esportivos",
@@ -109,17 +122,56 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
-      "id": "esporte-live-NRvGqpq699c",
-      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
+      "id": "esporte-live-K2yEJSgC3Tc",
+      "name": "Pedro Daniel vai explicar crise do Galo? Cássio de saída? | Resenha O TEMPO Sports AO VIVO 🔴",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "NRvGqpq699c",
+      "videoId": "K2yEJSgC3Tc",
       "source": "youtube",
-      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
+      "channel": "O TEMPO",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
-      "startedAt": "2026-09-18T11:03:24Z"
+      "thumbnail": "https://i.ytimg.com/vi/K2yEJSgC3Tc/hqdefault.jpg",
+      "startedAt": "2026-12-01T13:55:19Z"
+    },
+    {
+      "id": "esporte-live-BgojhK6rdmg",
+      "name": "Cássio de saída? Pedro Daniel vai explicar crise do Galo? | Resenha O TEMPO Sports AO VIVO 🔴",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "BgojhK6rdmg",
+      "source": "youtube",
+      "channel": "O TEMPO Sports",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/BgojhK6rdmg/hqdefault.jpg",
+      "startedAt": "2026-12-01T13:55:21Z"
+    },
+    {
+      "id": "esporte-live-rfeW9MbJKyM",
+      "name": "Como Organizar Fotos de Futebol no Lightroom | 23 Coleções 🔴 AO VIVO",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "rfeW9MbJKyM",
+      "source": "youtube",
+      "channel": "PLAYER 97 BR",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/rfeW9MbJKyM/hqdefault.jpg",
+      "startedAt": "2026-12-01T13:56:48Z"
+    },
+    {
+      "id": "esporte-live-rhVRvDN3zmY",
+      "name": "VERDÃO JÁ PENSA NO MUNDIAL. E A BRIGA CONTRA O REBAIXAMENTO NO BRASILEIRÃO | DEBATE PLACAR I 01/12",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "rhVRvDN3zmY",
+      "source": "youtube",
+      "channel": "Placar",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/rhVRvDN3zmY/hqdefault.jpg",
+      "startedAt": "2026-12-01T14:03:56Z"
     },
     {
       "id": "esporte-live-03ZNQ6ET_Bg",
@@ -133,6 +185,45 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
+    },
+    {
+      "id": "esporte-live-pRZqtpYHfE4",
+      "name": "OLICOND 2026 | Colégio Estadual Neusa Domit | Futsal EF, 8º e 9º Anos",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "pRZqtpYHfE4",
+      "source": "youtube",
+      "channel": "Rádio Ativa Neusa Domit",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/pRZqtpYHfE4/hqdefault.jpg",
+      "startedAt": "2026-12-01T13:48:12Z"
+    },
+    {
+      "id": "esporte-live-ux_Z8mVc1Wo",
+      "name": "01/12/2026 - SGC.AM ESPORTES | AO VIVO",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "ux_Z8mVc1Wo",
+      "source": "youtube",
+      "channel": "SGC AMAZONAS",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/ux_Z8mVc1Wo/hqdefault.jpg",
+      "startedAt": "2026-12-01T14:01:11Z"
+    },
+    {
+      "id": "esporte-live-CZWJRIc-zoo",
+      "name": "🎙️ BNT ESPORTES AO VIVO | 01/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "CZWJRIc-zoo",
+      "source": "youtube",
+      "channel": "TV Boca no Trombone - BnT Online",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/CZWJRIc-zoo/hqdefault.jpg",
+      "startedAt": "2026-12-01T13:57:17Z"
     },
     {
       "id": "esporte-live-PMDQ82w1pAE",
