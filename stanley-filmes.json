@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-01T13:26:43.285922+00:00",
-  "count": 200,
+  "updatedAt": "2026-12-02T13:25:00.802478+00:00",
+  "count": 201,
   "items": [
+    {
+      "id": "adrenalina-ANqtrGDp-9o",
+      "name": "A Força da Natureza - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "ANqtrGDp-9o",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/ANqtrGDp-9o/hqdefault.jpg",
+      "durationSeconds": 5934,
+      "publishedAt": "2026-12-01T22:00:07Z"
+    },
     {
       "id": "adrenalina-H097PqO8ZT0",
       "name": "Velocidade sem Limites - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
@@ -19,7 +31,7 @@
     },
     {
       "id": "adrenalina-nbjV9xH2F0I",
-      "name": "A Babá: O Chamado das Sombras - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
+      "name": "A Babá: O Chamado das Sombras - Filme Completo Dublado - Filme de Mistério | Adrenalina Pura TV",
       "category": "Filmes",
       "type": "youtube",
       "videoId": "nbjV9xH2F0I",
