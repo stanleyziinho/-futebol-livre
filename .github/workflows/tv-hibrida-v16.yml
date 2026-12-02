@@ -1,0 +1,60 @@
+name: Atualizar TV Hibrida V1.6
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar compilador
+        run: npm install --no-save --package-lock=false @babel/core@7 @babel/preset-env@7 core-js@3
+      - name: Integrar compatibilidade
+        shell: bash
+        run: |
+          node <<'JS'
+          const fs=require('fs'), babel=require('@babel/core');
+          const file='stanley-tv-hibrida-teste.html';
+          let html=fs.readFileSync(file,'utf8');
+          if(!html.includes('V1.5')) throw Error('Versao original diferente de V1.5; nenhuma alteracao publicada');
+          html=html.replace(/V1\.5/g,'V1.6');
+          html=html.replace('</style>',`button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height:calc(100vh - 28px)}.shell{min-height:100vh}@supports not (aspect-ratio: 2/3){.cover{height:180px}.screen{height:240px}}@media(max-width:750px){.side{height:auto}}\n</style>`);
+          html=html.replace('<button id="retry">','<button id="switchEngine">Trocar player IPTV</button><button id="audioTrack">Faixa de audio</button><button id="retry">');
+          html=html.replace('<p id="status"','<p id="remoteStatus" class="status">Controle: aguardando comando</p><p id="status"');
+          const compat=`(function(){
+            if(!Element.prototype.replaceChildren)Element.prototype.replaceChildren=function(){while(this.firstChild)this.removeChild(this.firstChild);for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i]);};
+            if(!Element.prototype.append)Element.prototype.append=function(){for(var i=0;i<arguments.length;i++)this.appendChild(typeof arguments[i]==='string'?document.createTextNode(arguments[i]):arguments[i]);};
+            if(!Element.prototype.remove)Element.prototype.remove=function(){if(this.parentNode)this.parentNode.removeChild(this);};
+            if(!String.prototype.normalize)String.prototype.normalize=function(){return String(this);};
+            window.stanleyRequest=function(url,opts){return new Promise(function(resolve,reject){var x=new XMLHttpRequest();x.open('GET',url,true);x.timeout=18000;x.onload=function(){resolve({ok:x.status>=200&&x.status<300,status:x.status,text:function(){return Promise.resolve(x.responseText);},json:function(){return Promise.resolve().then(function(){return JSON.parse(x.responseText);});}});};x.onerror=function(){reject(Error('Rede ou CORS'));};x.ontimeout=function(){reject(Error('Tempo limite'));};x.send();});};
+          })();`;
+          let found=0;
+          html=html.replace(/<script>([\s\S]*?)<\/script>/g,(whole,src)=>{
+            if(!src.includes('function renderMenu()'))return whole;
+            found++;
+            src=src.replace(/\bfetch\(/g,'window.stanleyRequest(').replace('const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),18000);let result;try{result=await window.stanleyRequest(url,{cache:\'no-store\',signal:controller.signal})}finally{clearTimeout(timeout)}','const result=await window.stanleyRequest(url)');
+            if(src.includes('new AbortController'))throw Error('Revisar bloco AbortController');
+            src=src.replace('function play(c){','let forceEngine=false;\nfunction play(c){').replace("if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&native)","if(!forceEngine&&native)").replace('v.classList.remove(\'hidden\');v.onplaying=ok;',"v.classList.remove('hidden');v.muted=false;v.defaultMuted=false;try{v.volume=1}catch(e){}v.onplaying=ok;").replace('maxBufferLength:18,backBufferLength:4,maxBufferSize:16*1024*1024','maxBufferLength:12,backBufferLength:3,maxBufferSize:8*1024*1024');
+            src=src.replace(/document\.addEventListener\('keydown',e=>\{if\(\(e\.key===.*?\n(?=try\{const cached)/s,`document.addEventListener('keydown',function(e){var k=e.keyCode||e.which||0,m={ArrowLeft:37,Left:37,ArrowUp:38,Up:38,ArrowRight:39,Right:39,ArrowDown:40,Down:40,Enter:13,Accept:13,Select:13,Escape:27};k=m[e.key]||k;$('remoteStatus').textContent='Controle: '+(e.key||'')+' | '+k;if(k===27||k===461){if(expanded)toggleExpand();else if(current)closePlayer();else return;e.preventDefault();return;}if(/INPUT|VIDEO|IFRAME/.test(e.target.tagName))return;var bs=Array.prototype.slice.call(document.querySelectorAll('button')).filter(function(b){return !b.disabled&&b.getClientRects().length&&(!expanded||$('player').contains(b));}),a=document.activeElement;if(bs.indexOf(a)<0){if(bs.length&&(k>=37&&k<=40||k===13||k===23||k===66)){bs[0].focus();e.preventDefault();}return;}if(k===13||k===23||k===66){e.preventDefault();a.click();return;}if(k<37||k>40)return;var r=a.getBoundingClientRect(),best=null,score=Infinity;bs.forEach(function(b){if(b===a)return;var q=b.getBoundingClientRect(),dx=q.left+q.width/2-r.left-r.width/2,dy=q.top+q.height/2-r.top-r.height/2,d=k===39?dx:k===37?-dx:k===40?dy:-dy,s=d+3*Math.abs(k===37||k===39?dy:dx);if(d>3&&s<score){best=b;score=s;}});if(best){best.focus();best.scrollIntoView(false);}e.preventDefault();},true);\n`);
+            src=src.replace('render();\nsync();',`$('switchEngine').onclick=function(){if(current&&current.type==='hls'){forceEngine=!forceEngine;play(current);}};
+            $('audioTrack').onclick=function(){var v=$('video'),a=v.audioTracks;if(hls&&hls.audioTracks&&hls.audioTracks.length){hls.audioTrack=(hls.audioTrack+1)%hls.audioTracks.length;diagnostic('Faixa HLS '+hls.audioTrack);}else if(a&&a.length){var j=0;for(var i=0;i<a.length;i++)if(a[i].enabled)j=i;for(var i=0;i<a.length;i++)a[i].enabled=i===(j+1)%a.length;diagnostic('Faixa nativa alterada');}else diagnostic('Nenhuma faixa alternativa disponivel');};
+            render();\nsync();`);
+            if(!src.includes("$('switchEngine').onclick")||!src.includes("$('remoteStatus').textContent"))throw Error('Integracao incompleta');
+            const result=babel.transformSync(src,{presets:[[require('@babel/preset-env'),{targets:{chrome:'49'},modules:false,useBuiltIns:false}]],sourceType:'script'}).code;
+            new (require('vm').Script)(result);
+            return '<script>'+compat+'\n'+result+'</script>';
+          });
+          if(found!==1)throw Error('Script principal nao identificado');
+          fs.writeFileSync(file,html);
+          JS
+      - name: Publicar somente TV Hibrida
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add stanley-tv-hibrida-teste.html
+          git commit -m 'TV Hibrida V1.6 - compatibilidade RedOne'
+          git push
