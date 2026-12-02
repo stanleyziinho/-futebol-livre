@@ -44,8 +44,9 @@ jobs:
             $('audioTrack').onclick=function(){var v=$('video'),a=v.audioTracks;if(hls&&hls.audioTracks&&hls.audioTracks.length){hls.audioTrack=(hls.audioTrack+1)%hls.audioTracks.length;diagnostic('Faixa HLS '+hls.audioTrack);}else if(a&&a.length){var j=0;for(var i=0;i<a.length;i++)if(a[i].enabled)j=i;for(var i=0;i<a.length;i++)a[i].enabled=i===(j+1)%a.length;diagnostic('Faixa nativa alterada');}else diagnostic('Nenhuma faixa alternativa disponivel');};
             render();\nsync();`);
             if(!src.includes("$('switchEngine').onclick")||!src.includes("$('remoteStatus').textContent"))throw Error('Integracao incompleta');
-            const result=babel.transformSync(src,{presets:[[require('@babel/preset-env'),{targets:{chrome:'49'},modules:false,useBuiltIns:false}]],sourceType:'script'}).code;
-            new (require('vm').Script)(result);
+            src=src.replace('records.push(...parseM3U(await result.text(),url,p))','{const parsed=parseM3U(await result.text(),url,p);for(const item of parsed)records.push(item);}');
+            const result=babel.transformSync(src,{presets:[[require('@babel/preset-env'),{targets:{chrome:'60'},modules:false,useBuiltIns:false}]],sourceType:'script'}).code;
+            new (require('vm').Script)(compat+'\n'+result);
             return '<script>'+compat+'\n'+result+'</script>';
           });
           if(found!==1)throw Error('Script principal nao identificado');
