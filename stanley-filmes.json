@@ -2,8 +2,8 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-04T07:20:24.890511+00:00",
-  "count": 202,
+  "updatedAt": "2026-12-04T19:47:25.313832+00:00",
+  "count": 201,
   "items": [
     {
       "id": "adrenalina-19lMoHIW30U",
@@ -124,18 +124,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4kFChKWyeF4/hqdefault.jpg",
       "durationSeconds": 5314,
       "publishedAt": "2026-11-10T22:00:08Z"
-    },
-    {
-      "id": "adrenalina-AWY_bK1sdus",
-      "name": "Colateral com JEAN-CLAUDE VAN DAMME - Filme Dublado - Filme de Ação | Sessão Adrenalina Pura+",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "AWY_bK1sdus",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/AWY_bK1sdus/hqdefault.jpg",
-      "durationSeconds": 6472,
-      "publishedAt": "2026-11-05T22:00:07Z"
     },
     {
       "id": "adrenalina-ZDjAWui42pM",
