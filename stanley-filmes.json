@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-02T13:25:00.802478+00:00",
-  "count": 201,
+  "updatedAt": "2026-12-04T07:20:24.890511+00:00",
+  "count": 202,
   "items": [
+    {
+      "id": "adrenalina-19lMoHIW30U",
+      "name": "Terra Selvagem - Filme Completo Dublado - Filme de Suspense | Sessão Adrenalina Pura+",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "19lMoHIW30U",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/19lMoHIW30U/hqdefault.jpg",
+      "durationSeconds": 6365,
+      "publishedAt": "2026-12-03T22:00:11Z"
+    },
     {
       "id": "adrenalina-ANqtrGDp-9o",
       "name": "A Força da Natureza - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
