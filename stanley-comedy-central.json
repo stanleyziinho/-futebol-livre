@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-04T08:07:44.623827+00:00",
+  "updatedAt": "2026-12-04T21:09:09.791921+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,25 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6441,
+  "count": 6442,
   "items": [
+    {
+      "id": "comedy-XfF8msUsPHI",
+      "name": "Roubo  | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "XfF8msUsPHI",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XfF8msUsPHI/hqdefault.jpg",
+      "publishedAt": "2026-12-04T21:00:37Z"
+    },
     {
       "id": "comedy-sA9a9ae-LrM",
       "name": "POV: o vale caiu #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
