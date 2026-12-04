@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T15:00:54.666904+00:00",
-  "count": 75,
+  "updatedAt": "2026-12-04T08:10:09.255100+00:00",
+  "count": 76,
   "items": [
+    {
+      "id": "infantil-E5t05qAce0U",
+      "name": "Para onde foi o museu? 🤖🦾 | Compilado | Homem de Ferro e seus Amigos Incríveis",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "E5t05qAce0U",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-04T03:00:30Z"
+    },
+    {
+      "id": "infantil-mTx5Vqe1NxY",
+      "name": "A Casa do Mickey Mouse+ | Episódio Completo | O buraco misterioso",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "mTx5Vqe1NxY",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-03T03:00:31Z"
+    },
+    {
+      "id": "infantil-0g1zNhDVWeo",
+      "name": "Os piores presentes de todos! 😬 Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "0g1zNhDVWeo",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-02T20:00:38Z"
+    },
     {
       "id": "infantil-uj7lDaB0yRE",
       "name": "Os Fails Mais Épicos de Apenas um Show: Parte 2 | Cartoon Network",
@@ -674,16 +704,6 @@
       "publishedAt": "2026-09-14T20:00:10Z"
     },
     {
-      "id": "infantil-9v-xcX-iq1Y",
-      "name": "Scooby-Doo Aprontando 🦴 Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "9v-xcX-iq1Y",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-13T20:00:19Z"
-    },
-    {
       "id": "infantil-PcgHS-g8yZg",
       "name": "Cavalo Novo na Área / O Monstro Esmeralda | Episódio Completo | Princesinha Sofia: Realeza Mágica",
       "category": "Infantil",
@@ -692,16 +712,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-12T03:00:13Z"
-    },
-    {
-      "id": "infantil-Su6dTBWSNJ8",
-      "name": "Krypto ao resgate! Seus melhores Momentos em 🐾 Os Jovens Titãs Em Ação! | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "Su6dTBWSNJ8",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-11T20:00:22Z"
     },
     {
       "id": "infantil-PD2fFMlVLLc",
