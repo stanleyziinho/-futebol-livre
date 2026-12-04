@@ -1,21 +1,34 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-04T05:12:43.871513+00:00",
-  "count": 14,
+  "updatedAt": "2026-12-04T16:59:57.256472+00:00",
+  "count": 17,
   "items": [
     {
-      "id": "esporte-live-jFKvHNtiq8g",
-      "name": "JAZZ X BLAZERS AO VIVO | NBA 2026/27 | 🏀",
+      "id": "esporte-live-pHHJvNfm2dk",
+      "name": "GALATASARAY X RIZESPOR AO VIVO RAMS PARK | SÜPER LIG  - CAMPEONATO TURCO 26/27",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "jFKvHNtiq8g",
+      "videoId": "pHHJvNfm2dk",
       "source": "youtube",
-      "channel": "Arena Total90",
-      "modality": "Basquete",
+      "channel": "+3 Minutos",
+      "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/jFKvHNtiq8g/hqdefault.jpg",
-      "startedAt": "2026-12-04T02:58:40Z"
+      "thumbnail": "https://i.ytimg.com/vi/pHHJvNfm2dk/hqdefault.jpg",
+      "startedAt": "2026-12-04T16:55:40Z"
+    },
+    {
+      "id": "esporte-live-1p644IR826o",
+      "name": "GALATASARAY X RIZESPOR AO VIVO | CAMPEONATO TURCO | NARRAÇÃO",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "1p644IR826o",
+      "source": "youtube",
+      "channel": "Dimensão Esportiva II",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/1p644IR826o/hqdefault.jpg",
+      "startedAt": "2026-12-04T16:31:18Z"
     },
     {
       "id": "esporte-live--W5k-EQFNPM",
@@ -29,19 +42,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/-W5k-EQFNPM/hqdefault.jpg",
       "startedAt": "2026-10-21T14:12:07Z"
-    },
-    {
-      "id": "esporte-live-eF6_yVrUyhE",
-      "name": "Lincoln Vs. Mount Tahoma | LIVE Girls Basketball High School @Washington | 2-Dec 2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "eF6_yVrUyhE",
-      "source": "youtube",
-      "channel": "YHBAthleteReport",
-      "modality": "Basquete",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/eF6_yVrUyhE/hqdefault.jpg",
-      "startedAt": "2026-09-25T21:29:16Z"
     },
     {
       "id": "esporte-live-BxFszmyUrXE",
@@ -83,17 +83,17 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-keZZL701DWk",
-      "name": "QUARTAS DE FINAL - Copa de Futebol Society De Nova Lacerda - MT, 2026",
+      "id": "esporte-live-1StefEmU04g",
+      "name": "AO VIVO: LIBERTADORES BEACH SOCCER 2026 I SEMIFINAIS I LIBERTADORES BEACH SOCCER 2026",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "keZZL701DWk",
+      "videoId": "1StefEmU04g",
       "source": "youtube",
-      "channel": "CONEXÃO ESPORTIVA MT",
-      "modality": "Futsal",
+      "channel": "Canal GoLBrasil",
+      "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/keZZL701DWk/hqdefault.jpg",
-      "startedAt": "2026-12-03T23:02:01Z"
+      "thumbnail": "https://i.ytimg.com/vi/1StefEmU04g/hqdefault.jpg",
+      "startedAt": "2026-12-04T14:44:45Z"
     },
     {
       "id": "esporte-live-SZAZMyQVQvA",
@@ -122,6 +122,19 @@
       "startedAt": "2026-10-23T09:34:43Z"
     },
     {
+      "id": "esporte-live-8tGo6qGjw74",
+      "name": "ABEL PREPARA ELENCO PARA MAIS UMA FINAL! VERDÃO TEM INTERESSE EM JOGADORES DO BOTAFOGO E INTER!",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "8tGo6qGjw74",
+      "source": "youtube",
+      "channel": "LINK ALVIVERDE",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/8tGo6qGjw74/hqdefault.jpg",
+      "startedAt": "2026-12-04T15:33:14Z"
+    },
+    {
       "id": "esporte-live-odM5RtzPBLU",
       "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
       "category": "Programas Esportivos",
@@ -135,17 +148,30 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
-      "id": "esporte-live-NRvGqpq699c",
-      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
+      "id": "esporte-live-f2hMAA4VX54",
+      "name": "AO VIVO: ESPORTE SEM FIRULA - 04/12/2026",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "NRvGqpq699c",
+      "videoId": "f2hMAA4VX54",
       "source": "youtube",
-      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
+      "channel": "Oeste Esporte",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
-      "startedAt": "2026-09-18T11:03:24Z"
+      "thumbnail": "https://i.ytimg.com/vi/f2hMAA4VX54/hqdefault.jpg",
+      "startedAt": "2026-12-04T14:54:11Z"
+    },
+    {
+      "id": "esporte-live-Bu9dXqKxK1w",
+      "name": "MAIS SAÍDAS NO MARINGÁ, E DIRETORIA PROMETE NOVIDADES / MELHORES DO BRASILEIRÃO E CRISE NO TIMÃO",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "Bu9dXqKxK1w",
+      "source": "youtube",
+      "channel": "Pinga Fogo FM",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/Bu9dXqKxK1w/hqdefault.jpg",
+      "startedAt": "2026-12-04T16:18:44Z"
     },
     {
       "id": "esporte-live-03ZNQ6ET_Bg",
@@ -159,6 +185,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
+    },
+    {
+      "id": "esporte-live-A0v3j1swMFY",
+      "name": "CAMPO NEUTRO 04/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "A0v3j1swMFY",
+      "source": "youtube",
+      "channel": "Rádio Caxias Esportes",
+      "modality": "Basquete",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/A0v3j1swMFY/hqdefault.jpg",
+      "startedAt": "2026-12-04T16:01:29Z"
     },
     {
       "id": "esporte-live-PMDQ82w1pAE",
