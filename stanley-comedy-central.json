@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-02T14:55:36.289527+00:00",
+  "updatedAt": "2026-12-04T08:07:44.623827+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,76 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6437,
+  "count": 6441,
   "items": [
+    {
+      "id": "comedy-sA9a9ae-LrM",
+      "name": "POV: o vale caiu #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "sA9a9ae-LrM",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sA9a9ae-LrM/hqdefault.jpg",
+      "publishedAt": "2026-12-04T01:00:25Z"
+    },
+    {
+      "id": "comedy-De9_V05xl1I",
+      "name": "Jogo | Família do Zaralho",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "De9_V05xl1I",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3cF3JNYqDbDtaKEx3uwdht",
+          "name": "Família Do Zaralho"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/De9_V05xl1I/hqdefault.jpg",
+      "publishedAt": "2026-12-04T00:00:24Z"
+    },
+    {
+      "id": "comedy-wkzR3Tk2fi4",
+      "name": "Caixa  | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "wkzR3Tk2fi4",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wkzR3Tk2fi4/hqdefault.jpg",
+      "publishedAt": "2026-12-03T21:00:27Z"
+    },
+    {
+      "id": "comedy-rSm9-cN0Ne0",
+      "name": "Eu tendo que mudar de personalidade no trabalho #ReiDoBairro #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "rSm9-cN0Ne0",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rSm9-cN0Ne0/hqdefault.jpg",
+      "publishedAt": "2026-12-03T18:08:37Z"
+    },
     {
       "id": "comedy-KX_sTrwfWn8",
       "name": "O segredo | Fantasmas",
