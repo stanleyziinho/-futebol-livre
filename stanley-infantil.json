@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T08:10:09.255100+00:00",
-  "count": 76,
+  "updatedAt": "2026-12-04T21:13:05.719874+00:00",
+  "count": 77,
   "items": [
+    {
+      "id": "infantil-xkeaETgAqPA",
+      "name": "Os fails mais épicos de O Incrível Mundo de Gumball | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "xkeaETgAqPA",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-04T20:00:34Z"
+    },
+    {
+      "id": "infantil-IAaiK0nGnh8",
+      "name": "O pior presente que a Masami já ganhou 🎁O Incrível Mundo de Gumball | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "IAaiK0nGnh8",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-04T20:00:29Z"
+    },
     {
       "id": "infantil-E5t05qAce0U",
       "name": "Para onde foi o museu? 🤖🦾 | Compilado | Homem de Ferro e seus Amigos Incríveis",
@@ -692,16 +712,6 @@
       "source": "youtube",
       "channel": "Cartoon Network Brasil",
       "publishedAt": "2026-09-16T20:00:16Z"
-    },
-    {
-      "id": "infantil-vSZuGJjYCvM",
-      "name": "🐠 EPISÓDIOS COMPLETOS! | Mais Missões no Fundo do Mar | Big Blue 🫧 | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "vSZuGJjYCvM",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-14T20:00:10Z"
     },
     {
       "id": "infantil-PcgHS-g8yZg",
