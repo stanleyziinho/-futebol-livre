@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-04T21:09:09.791921+00:00",
+  "updatedAt": "2026-12-05T20:50:59.782795+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,25 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6442,
+  "count": 6443,
   "items": [
+    {
+      "id": "comedy-efnY3cdoqMg",
+      "name": "Preferia estar dormindo #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "efnY3cdoqMg",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/efnY3cdoqMg/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:00:25Z"
+    },
     {
       "id": "comedy-XfF8msUsPHI",
       "name": "Roubo  | Todo Mundo Odeia o Chris",
