@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T21:13:05.719874+00:00",
-  "count": 77,
+  "updatedAt": "2026-12-05T20:55:17.617068+00:00",
+  "count": 76,
   "items": [
     {
       "id": "infantil-xkeaETgAqPA",
@@ -762,16 +762,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-02T15:20:53Z"
-    },
-    {
-      "id": "infantil-8PQD-vLHA54",
-      "name": "Spidey e Seus Amigos Espetaculares | EPISÓDIO COMPLETO da 5ª Temporada",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "8PQD-vLHA54",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-08-28T03:00:31Z"
     }
   ]
 }
