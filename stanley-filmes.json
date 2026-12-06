@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-05T19:23:14.001181+00:00",
-  "count": 201,
+  "updatedAt": "2026-12-06T19:22:41.112043+00:00",
+  "count": 202,
   "items": [
+    {
+      "id": "adrenalina-Anh2wkIGdHw",
+      "name": "Diários de um Vigilante - Filme Completo Dublado - Filme de Suspense | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "Anh2wkIGdHw",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/Anh2wkIGdHw/hqdefault.jpg",
+      "durationSeconds": 6374,
+      "publishedAt": "2026-12-05T22:00:07Z"
+    },
     {
       "id": "adrenalina-19lMoHIW30U",
       "name": "Terra Selvagem - Filme Completo Dublado - Filme de Suspense | Sessão Adrenalina Pura+",
@@ -19,7 +31,7 @@
     },
     {
       "id": "adrenalina-ANqtrGDp-9o",
-      "name": "A Força da Natureza - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "name": "A Força da Natureza - Filme Completo Dublado - Filme de Suspense Policial | Adrenalina Pura TV",
       "category": "Filmes",
       "type": "youtube",
       "videoId": "ANqtrGDp-9o",
