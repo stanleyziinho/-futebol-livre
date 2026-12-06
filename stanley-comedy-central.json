@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-05T20:50:59.782795+00:00",
+  "updatedAt": "2026-12-06T20:53:10.419912+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6443,
+  "count": 6446,
   "items": [
+    {
+      "id": "comedy-0gKs9HQTzGM",
+      "name": "Eu se tentasse negociar com meu chefe #TodoMundoOdeiaOChris #ParamountPlus #TãNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "0gKs9HQTzGM",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0gKs9HQTzGM/hqdefault.jpg",
+      "publishedAt": "2026-12-06T13:00:25Z"
+    },
+    {
+      "id": "comedy-XRz_9ykyNNE",
+      "name": "Casa Nova | A Boa Vizinhança",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "XRz_9ykyNNE",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q0rFt6WcLrh1dF0bHqliTGg",
+          "name": "A Boa Vizinhança no Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XRz_9ykyNNE/hqdefault.jpg",
+      "publishedAt": "2026-12-06T00:00:28Z"
+    },
+    {
+      "id": "comedy--Sz9nbI-Qik",
+      "name": "Presidente  | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "-Sz9nbI-Qik",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-Sz9nbI-Qik/hqdefault.jpg",
+      "publishedAt": "2026-12-05T21:00:29Z"
+    },
     {
       "id": "comedy-efnY3cdoqMg",
       "name": "Preferia estar dormindo #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
