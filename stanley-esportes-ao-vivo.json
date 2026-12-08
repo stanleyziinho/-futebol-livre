@@ -1,86 +1,47 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-07T15:19:08.462226+00:00",
-  "count": 23,
+  "updatedAt": "2026-12-08T05:00:30.796900+00:00",
+  "count": 16,
   "items": [
     {
-      "id": "esporte-live-lOKMbdfqir4",
-      "name": "JOGO ABERTO BA - 07/12/2026 | FUTEBOL É PRA QUEM ENTENDE!",
+      "id": "esporte-live-YNljthdHvFk",
+      "name": "Italy U17 vs Brazil U17 Live: FIFA U17 World Cup 2026 | Live Football Score & Commentary| ITA vs BRA",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "lOKMbdfqir4",
+      "videoId": "YNljthdHvFk",
       "source": "youtube",
-      "channel": "Band Bahia Oficial",
+      "channel": "Blink Sports",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/lOKMbdfqir4/hqdefault.jpg",
-      "startedAt": "2026-12-07T14:56:27Z"
+      "thumbnail": "https://i.ytimg.com/vi/YNljthdHvFk/hqdefault.jpg",
+      "startedAt": "2026-12-07T13:33:02Z"
     },
     {
-      "id": "esporte-live-J-rwCxt6wqg",
-      "name": "JOGO ABERTO PARÁ 07/12/2026 • RBATV AO VIVO.",
+      "id": "esporte-live--ZZjLcdYT2I",
+      "name": "🔴 LIVE! - JOGANDO RANKEADA E JOGO DE TERROR MAIS TARDE - PHZIN7 LIVE ON FREE FIRE 🔴",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "J-rwCxt6wqg",
+      "videoId": "-ZZjLcdYT2I",
       "source": "youtube",
-      "channel": "DOL - Diário Online",
+      "channel": "PHZIN7 LIVES",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/J-rwCxt6wqg/hqdefault.jpg",
-      "startedAt": "2026-12-07T14:50:12Z"
+      "thumbnail": "https://i.ytimg.com/vi/-ZZjLcdYT2I/hqdefault.jpg",
+      "startedAt": "2026-12-07T21:53:50Z"
     },
     {
-      "id": "esporte-live-4TmndTjDYns",
-      "name": "AO VIVO | Sub9 - SEMIFINAL - Coari Futsal x Amazon City - Barezinho 2026 (Jogo da Volta)",
+      "id": "esporte-live-Z1SCUfMxYlo",
+      "name": "Programa Abrindo o Jogo - AO VIVO | 07/09/2025",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "4TmndTjDYns",
+      "videoId": "Z1SCUfMxYlo",
       "source": "youtube",
-      "channel": "JandecoTV",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/4TmndTjDYns/hqdefault.jpg",
-      "startedAt": "2026-12-07T14:29:02Z"
-    },
-    {
-      "id": "esporte-live-jr3VH7p5jdA",
-      "name": "AO VIVO: MIRASSOL NC X BAHIA NC BRASILEIRÃO GOLKIPER 2026 | 7º RODADA | JOGO 1º",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "jr3VH7p5jdA",
-      "source": "youtube",
-      "channel": "NC TRAINING - UNIDADE STADIUM",
+      "channel": "Programa Abrindo o Jogo",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/jr3VH7p5jdA/hqdefault.jpg",
-      "startedAt": "2026-12-07T09:58:55Z"
-    },
-    {
-      "id": "esporte-live-QkzA1Xx7vjs",
-      "name": "Resultado do jogo do bicho ao vivo PTM RIO 11HS dia 07/12/2026 - Segunda - Feira",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "QkzA1Xx7vjs",
-      "source": "youtube",
-      "channel": "Palpites Xande JB",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/QkzA1Xx7vjs/hqdefault.jpg",
-      "startedAt": "2026-12-07T14:07:38Z"
-    },
-    {
-      "id": "esporte-live-7aMAc_FOauE",
-      "name": "Resultado do jogo do bicho ao vivo -  PTM  11:20 06/12/2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "7aMAc_FOauE",
-      "source": "youtube",
-      "channel": "Palpites do Xerifão jb",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/7aMAc_FOauE/hqdefault.jpg",
-      "startedAt": "2026-12-07T13:52:50Z"
+      "thumbnail": "https://i.ytimg.com/vi/Z1SCUfMxYlo/hqdefault.jpg",
+      "startedAt": "2026-12-07T23:18:07Z"
     },
     {
       "id": "esporte-live--W5k-EQFNPM",
@@ -94,19 +55,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/-W5k-EQFNPM/hqdefault.jpg",
       "startedAt": "2026-10-21T14:12:07Z"
-    },
-    {
-      "id": "esporte-live-LQKTOr8d0cY",
-      "name": "🏆 PALMEIRAS PENTACAMPEÃO DA COPA DO BRASIL 2026! O BRASIL É VERDE! 💚 É DIA DE FESTA!",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "LQKTOr8d0cY",
-      "source": "youtube",
-      "channel": "AMICI 1914",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/LQKTOr8d0cY/hqdefault.jpg",
-      "startedAt": "2026-12-07T15:00:32Z"
     },
     {
       "id": "esporte-live-BxFszmyUrXE",
@@ -148,30 +96,30 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-z2Ntmt3cKdQ",
-      "name": "🚨 PLANTÃO URGENTE! FLAMENGO FECHA CONTRATAÇÃO DE ATACANTE! CHEGANDO DE GRAÇA! TÉCNICO FECHADO! E+",
+      "id": "esporte-live-fCJJcqe0Dsg",
+      "name": "⚽ 2ª Copa de Futebol Society de Cáceres - MT (Dia 02 - 07/12/2026)",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "z2Ntmt3cKdQ",
+      "videoId": "fCJJcqe0Dsg",
+      "source": "youtube",
+      "channel": "CONEXÃO ESPORTIVA MT",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/fCJJcqe0Dsg/hqdefault.jpg",
+      "startedAt": "2026-12-07T23:14:01Z"
+    },
+    {
+      "id": "esporte-live-u-Beb91XFYc",
+      "name": "🚨 PLANTÃO URGENTE! FLAMENGO FECHA CONTRATAÇÃO DE GABIGOL! ACABOU DE FECHAR! DANILO NO FLAMENGO! E+",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "u-Beb91XFYc",
       "source": "youtube",
       "channel": "Central FLA",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/z2Ntmt3cKdQ/hqdefault.jpg",
-      "startedAt": "2026-12-06T22:09:08Z"
-    },
-    {
-      "id": "esporte-live-xvl2mu9Sw0Q",
-      "name": "TUDO DO PALMEIRAS CAMPEÃO DA COPA DO BRASIL, SANTOS NO MERCADO E MAIS | FALA A FONTE",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "xvl2mu9Sw0Q",
-      "source": "youtube",
-      "channel": "ESPN Brasil",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/xvl2mu9Sw0Q/hqdefault.jpg",
-      "startedAt": "2026-12-07T14:24:28Z"
+      "thumbnail": "https://i.ytimg.com/vi/u-Beb91XFYc/hqdefault.jpg",
+      "startedAt": "2026-12-08T01:18:42Z"
     },
     {
       "id": "esporte-live-ADWI_yx6WxM",
@@ -200,19 +148,6 @@
       "startedAt": "2025-12-15T03:37:41Z"
     },
     {
-      "id": "esporte-live-hT66w6ma1M0",
-      "name": "AO VIVO E COM IMAGENS | SSL COPA DO MUNDO DE VELA - Dia 1 / Quartas de final",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "hT66w6ma1M0",
-      "source": "youtube",
-      "channel": "Lance!",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/hT66w6ma1M0/hqdefault.jpg",
-      "startedAt": "2026-12-07T13:49:03Z"
-    },
-    {
       "id": "esporte-live-odM5RtzPBLU",
       "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
       "category": "Programas Esportivos",
@@ -224,6 +159,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/odM5RtzPBLU/hqdefault.jpg",
       "startedAt": "2026-11-17T22:25:12Z"
+    },
+    {
+      "id": "esporte-live-NRvGqpq699c",
+      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "NRvGqpq699c",
+      "source": "youtube",
+      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
+      "startedAt": "2026-09-18T11:03:24Z"
     },
     {
       "id": "esporte-live-03ZNQ6ET_Bg",
@@ -239,19 +187,6 @@
       "startedAt": "2026-11-29T13:00:09Z"
     },
     {
-      "id": "esporte-live-xRFnOsvaeMA",
-      "name": "AO VIVO ONZE EM CAMPO- CRUZEIRO SEGUE O REI DA COPA DO BRASIL/DIRIGENTE NA BERLINDA NO GALO",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "xRFnOsvaeMA",
-      "source": "youtube",
-      "channel": "Rádio Fã 91.7",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/xRFnOsvaeMA/hqdefault.jpg",
-      "startedAt": "2026-12-07T13:58:11Z"
-    },
-    {
       "id": "esporte-live-WLQ-9AQfxro",
       "name": "CVLLP (Clube de Voo Livre do Litoral Paulista) Moro do Itararé, São Vicente e Santos ao vivo Web Cam",
       "category": "Programas Esportivos",
@@ -263,32 +198,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/WLQ-9AQfxro/hqdefault.jpg",
       "startedAt": "2026-10-30T20:15:57Z"
-    },
-    {
-      "id": "esporte-live-EYY_7lDljAI",
-      "name": "⚽🤾🏼‍♂️🏈TH+ ESPORTES 07/12/2026",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "EYY_7lDljAI",
-      "source": "youtube",
-      "channel": "THATHI ESPORTE",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/EYY_7lDljAI/hqdefault.jpg",
-      "startedAt": "2026-12-07T15:01:14Z"
-    },
-    {
-      "id": "esporte-live-PMDQ82w1pAE",
-      "name": "Official Yahoo Sports Network: 24/7 Live Stream 🔴",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "PMDQ82w1pAE",
-      "source": "youtube",
-      "channel": "Yahoo! Sports",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/PMDQ82w1pAE/hqdefault.jpg",
-      "startedAt": "2025-11-07T16:23:06Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
