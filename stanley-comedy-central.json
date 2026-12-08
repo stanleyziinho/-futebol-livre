@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-08T02:31:45.396294+00:00",
+  "updatedAt": "2026-12-08T23:44:50.698657+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6451,
+  "count": 6453,
   "items": [
+    {
+      "id": "comedy-27Gf4AJJLy8",
+      "name": "Amizade  | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "27Gf4AJJLy8",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/27Gf4AJJLy8/hqdefault.jpg",
+      "publishedAt": "2026-12-08T21:00:52Z"
+    },
+    {
+      "id": "comedy-0d4NTBrjX_0",
+      "name": "Todo mundo odeia o Chris (literalmente) #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "0d4NTBrjX_0",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0d4NTBrjX_0/hqdefault.jpg",
+      "publishedAt": "2026-12-08T13:00:18Z"
+    },
     {
       "id": "comedy-pYayimGdGc4",
       "name": "História  | Fantasmas",
