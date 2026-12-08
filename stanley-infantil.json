@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T20:56:32.616784+00:00",
+  "updatedAt": "2026-12-08T02:36:25.106574+00:00",
   "count": 76,
   "items": [
+    {
+      "id": "infantil-_hR30LV0DgA",
+      "name": "O ano está acabando e você não fez nada do que prometeu 😭 Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "_hR30LV0DgA",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-07T20:00:13Z"
+    },
     {
       "id": "infantil-xkeaETgAqPA",
       "name": "Os fails mais épicos de O Incrível Mundo de Gumball | Cartoon Network Brasil",
@@ -702,16 +712,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-17T19:24:24Z"
-    },
-    {
-      "id": "infantil-elgK28bCmlc",
-      "name": "A Grande Missão de Finn 🏰  Hora de Aventura | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "elgK28bCmlc",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-16T20:00:16Z"
     },
     {
       "id": "infantil-PcgHS-g8yZg",
