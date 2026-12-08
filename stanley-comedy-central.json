@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-06T20:53:10.419912+00:00",
+  "updatedAt": "2026-12-08T02:31:45.396294+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,93 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6446,
+  "count": 6451,
   "items": [
+    {
+      "id": "comedy-pYayimGdGc4",
+      "name": "História  | Fantasmas",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "pYayimGdGc4",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q2eWVtU7yZfxOPqjHUwkSxe",
+          "name": "Fantasmas No Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pYayimGdGc4/hqdefault.jpg",
+      "publishedAt": "2026-12-08T00:00:27Z"
+    },
+    {
+      "id": "comedy-sQaYCLRzKKI",
+      "name": "Suspeito  | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "sQaYCLRzKKI",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sQaYCLRzKKI/hqdefault.jpg",
+      "publishedAt": "2026-12-07T21:00:39Z"
+    },
+    {
+      "id": "comedy-YXho-fz0cJk",
+      "name": "Usando o livre arbítrio da melhor forma possível #ReiDoBairro #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "YXho-fz0cJk",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YXho-fz0cJk/hqdefault.jpg",
+      "publishedAt": "2026-12-07T13:00:26Z"
+    },
+    {
+      "id": "comedy-zROn0q4-HD8",
+      "name": "Flerte | Kenan e Kel",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "zROn0q4-HD8",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3RRU5C0xyO4nN2XEevbLsP",
+          "name": "Kenan & Kel"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zROn0q4-HD8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T00:00:34Z"
+    },
+    {
+      "id": "comedy-fy9n6KbQeog",
+      "name": "Basquete  | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "fy9n6KbQeog",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fy9n6KbQeog/hqdefault.jpg",
+      "publishedAt": "2026-12-06T21:00:34Z"
+    },
     {
       "id": "comedy-0gKs9HQTzGM",
       "name": "Eu se tentasse negociar com meu chefe #TodoMundoOdeiaOChris #ParamountPlus #TãNaPlutoTV",
