@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T23:47:43.435558+00:00",
+  "updatedAt": "2026-12-10T03:41:50.707787+00:00",
   "count": 77,
   "items": [
+    {
+      "id": "infantil-siq33v8AXcM",
+      "name": "O Melhor Presente de Todos 🎅 Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "siq33v8AXcM",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-09T20:00:14Z"
+    },
     {
       "id": "infantil-ExJ5_C2SHMg",
       "name": "Um labirinto dentro de casa 🐶💙 | Episódio | Bluey 🐾",
@@ -762,16 +772,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-05T03:00:03Z"
-    },
-    {
-      "id": "infantil-LKYb_pvVhzk",
-      "name": "As Melhores Aventuras de SPIDER e seus amigos! | Compilado | Spidey e Seu Amigos Espetaculares",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "LKYb_pvVhzk",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-02T15:20:53Z"
     }
   ]
 }
