@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-08T23:44:50.698657+00:00",
+  "updatedAt": "2026-12-10T03:33:32.953545+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6453,
+  "count": 6455,
   "items": [
+    {
+      "id": "comedy-q_jw9h7xLEo",
+      "name": "Cheinha | Rei do Bairro",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "q_jw9h7xLEo",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/q_jw9h7xLEo/hqdefault.jpg",
+      "publishedAt": "2026-12-10T00:00:43Z"
+    },
+    {
+      "id": "comedy-ZNt-VtFXg_A",
+      "name": "Eu e a galera no dia de perna #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "ZNt-VtFXg_A",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZNt-VtFXg_A/hqdefault.jpg",
+      "publishedAt": "2026-12-09T13:00:20Z"
+    },
     {
       "id": "comedy-27Gf4AJJLy8",
       "name": "Amizade  | Todo Mundo Odeia o Chris",
