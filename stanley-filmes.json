@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-08T22:28:16.942921+00:00",
-  "count": 202,
+  "updatedAt": "2026-12-10T01:34:52.879502+00:00",
+  "count": 203,
   "items": [
+    {
+      "id": "adrenalina--mgYbKkLOKo",
+      "name": "Fúria da Natureza - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "-mgYbKkLOKo",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/-mgYbKkLOKo/hqdefault.jpg",
+      "durationSeconds": 8892,
+      "publishedAt": "2026-12-08T22:00:08Z"
+    },
     {
       "id": "adrenalina-Anh2wkIGdHw",
       "name": "Diários de um Vigilante - Filme Completo Dublado - Filme de Suspense | Adrenalina Pura TV",
