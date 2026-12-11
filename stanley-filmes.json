@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-10T01:34:52.879502+00:00",
-  "count": 203,
+  "updatedAt": "2026-12-11T04:30:21.008998+00:00",
+  "count": 204,
   "items": [
+    {
+      "id": "adrenalina-BmeJ7uOts7s",
+      "name": "O Ritual: Presença Maligna - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "BmeJ7uOts7s",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/BmeJ7uOts7s/hqdefault.jpg",
+      "durationSeconds": 5795,
+      "publishedAt": "2026-12-10T22:00:08Z"
+    },
     {
       "id": "adrenalina--mgYbKkLOKo",
       "name": "Fúria da Natureza - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
