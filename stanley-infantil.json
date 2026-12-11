@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:41:50.707787+00:00",
-  "count": 77,
+  "updatedAt": "2026-12-11T06:11:27.921774+00:00",
+  "count": 76,
   "items": [
     {
       "id": "infantil-siq33v8AXcM",
@@ -762,16 +762,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-09T15:00:01Z"
-    },
-    {
-      "id": "infantil-QJfwYYeXCto",
-      "name": "Carros: 20 anos, 20 grandes momentos | Pixar Carros",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "QJfwYYeXCto",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-05T03:00:03Z"
     }
   ]
 }
