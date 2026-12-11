@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-10T03:33:32.953545+00:00",
+  "updatedAt": "2026-12-11T06:07:43.107770+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6455,
+  "count": 6458,
   "items": [
+    {
+      "id": "comedy-Rt-ciBPHCaw",
+      "name": "Calma | Key e Peele",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "Rt-ciBPHCaw",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1IFwuNx8L5rd9ixb0-KQ-f",
+          "name": "Key & Peele"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Rt-ciBPHCaw/hqdefault.jpg",
+      "publishedAt": "2026-12-11T00:00:20Z"
+    },
+    {
+      "id": "comedy-t16YOCE7suc",
+      "name": "Privacidade | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "t16YOCE7suc",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/t16YOCE7suc/hqdefault.jpg",
+      "publishedAt": "2026-12-10T21:00:32Z"
+    },
+    {
+      "id": "comedy-Cq7OSkllV_c",
+      "name": "Trabalhando em dois empregos pra sustentar meu gosto caro #ABoaVizinhança #ParamountPlus",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "Cq7OSkllV_c",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q0rFt6WcLrh1dF0bHqliTGg",
+          "name": "A Boa Vizinhança no Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Cq7OSkllV_c/hqdefault.jpg",
+      "publishedAt": "2026-12-10T13:00:25Z"
+    },
     {
       "id": "comedy-q_jw9h7xLEo",
       "name": "Cheinha | Rei do Bairro",
