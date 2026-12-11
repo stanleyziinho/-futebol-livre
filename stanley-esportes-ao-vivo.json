@@ -1,100 +1,9 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-10T19:41:16.257953+00:00",
-  "count": 19,
+  "updatedAt": "2026-12-11T10:14:47.726779+00:00",
+  "count": 12,
   "items": [
-    {
-      "id": "esporte-live-ayJX9rMsAL4",
-      "name": "FINAL JOGO 1 SBO x VALINHOS",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "ayJX9rMsAL4",
-      "source": "youtube",
-      "channel": "Base Vôlei 019",
-      "modality": "Volei",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/ayJX9rMsAL4/hqdefault.jpg",
-      "startedAt": "2026-12-10T19:14:05Z"
-    },
-    {
-      "id": "esporte-live-7imf_Bkbjq4",
-      "name": "Taça Brasil Fem. Divisão Especial | APCEF ADEF x Conceito Estrelas | Quartas de Final | Ao Vivo",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "7imf_Bkbjq4",
-      "source": "youtube",
-      "channel": "Confederação Brasileira de Futebol de Salão (CBFS)",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/7imf_Bkbjq4/hqdefault.jpg",
-      "startedAt": "2026-12-10T18:36:18Z"
-    },
-    {
-      "id": "esporte-live-26XMDljIjFw",
-      "name": "Resultado do jogo do bicho ao vivo - PTV- RJ - 16:20   10/12/2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "26XMDljIjFw",
-      "source": "youtube",
-      "channel": "Felipe JB",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/26XMDljIjFw/hqdefault.jpg",
-      "startedAt": "2026-12-10T19:09:36Z"
-    },
-    {
-      "id": "esporte-live-L-kKeZP9jgk",
-      "name": "🔴 AO VIVO | GRANDE FINAL: TEAL RISING ACADEMY x AEC MARÍLIA | Regional Feminino Sub15 2026 | LBF",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "L-kKeZP9jgk",
-      "source": "youtube",
-      "channel": "LIGA BRODOWSKIANA",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/L-kKeZP9jgk/hqdefault.jpg",
-      "startedAt": "2026-12-10T17:49:32Z"
-    },
-    {
-      "id": "esporte-live-0_yOcf9GJs8",
-      "name": "🔴 MILAN X SUNDERLAND | AO VIVO | EUROPA LEAGUE | JOGO AO VIVO COM IMAGENS DO SAN SIRO",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "0_yOcf9GJs8",
-      "source": "youtube",
-      "channel": "Na Rede Oficial",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/0_yOcf9GJs8/hqdefault.jpg",
-      "startedAt": "2026-12-10T18:36:39Z"
-    },
-    {
-      "id": "esporte-live-7GrdAejvoZw",
-      "name": "NARRAÇÃO AO VIVO | REAL SOCIEDAD X TORREENSE | LIGA EUROPA  - 10/12/2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "7GrdAejvoZw",
-      "source": "youtube",
-      "channel": "RKS NO ESPORTE",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/7GrdAejvoZw/hqdefault.jpg",
-      "startedAt": "2026-12-10T19:40:18Z"
-    },
-    {
-      "id": "esporte-live-9u_pTyWVXXI",
-      "name": "AO VIVO - EUROPA LEAGUE: LEVERKUSEN-ALE X BESIKTAS-TUR",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "9u_pTyWVXXI",
-      "source": "youtube",
-      "channel": "Rádio Futebol na Canela",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/9u_pTyWVXXI/hqdefault.jpg",
-      "startedAt": "2026-12-10T19:37:24Z"
-    },
     {
       "id": "esporte-live-YBdHZK3o34o",
       "name": "🔴 AO VIVO - O GRANDE SHOW DE FUTEBOL! 🔴 Torneio Mundial Supa Strikas ⚽ Maratona de Futebol",
@@ -135,6 +44,19 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
+      "id": "esporte-live-ddPQG8p-lMM",
+      "name": "AGORA É OFICIAL! DORIVAL JÚNIOR É O NOVO TÉCNICO DO FLAMENGO! ACABOU DE FECHAR! NOVO ATACANTE! E+",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "ddPQG8p-lMM",
+      "source": "youtube",
+      "channel": "Central FLA",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/ddPQG8p-lMM/hqdefault.jpg",
+      "startedAt": "2026-12-10T19:46:26Z"
+    },
+    {
       "id": "esporte-live-ADWI_yx6WxM",
       "name": "🔴 AO VIVO: Jogos Divertidos e Futebol para Crianças! ⚽",
       "category": "Programas Esportivos",
@@ -161,17 +83,17 @@
       "startedAt": "2025-12-15T03:37:41Z"
     },
     {
-      "id": "esporte-live-K8bknATKVPY",
-      "name": "🔴 AO VIVO | JOGOS DE HOJE (QUI 10/12) ⚽ Europa League, Conference, Sub-17 | onde assistir",
+      "id": "esporte-live-NCQxKh98T3w",
+      "name": "🔴 AO VIVO | JOGOS DE HOJE (SEX 11/12) ⚽ LaLiga, Serie A, Championship | onde assistir",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "K8bknATKVPY",
+      "videoId": "NCQxKh98T3w",
       "source": "youtube",
       "channel": "JOGO NO RADAR",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/K8bknATKVPY/hqdefault.jpg",
-      "startedAt": "2026-12-10T18:56:16Z"
+      "thumbnail": "https://i.ytimg.com/vi/NCQxKh98T3w/hqdefault.jpg",
+      "startedAt": "2026-12-11T09:00:23Z"
     },
     {
       "id": "esporte-live-odM5RtzPBLU",
@@ -185,19 +107,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/odM5RtzPBLU/hqdefault.jpg",
       "startedAt": "2026-11-17T22:25:12Z"
-    },
-    {
-      "id": "esporte-live-G890-6vpAYc",
-      "name": "GALO: QUEM DEVE DEIXAR O ATLÉTICO EM 2027? | MESA #130",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "G890-6vpAYc",
-      "source": "youtube",
-      "channel": "O TEMPO",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/G890-6vpAYc/hqdefault.jpg",
-      "startedAt": "2026-12-10T19:20:27Z"
     },
     {
       "id": "esporte-live-NRvGqpq699c",
