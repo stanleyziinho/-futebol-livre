@@ -2,8 +2,8 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-11T04:30:21.008998+00:00",
-  "count": 204,
+  "updatedAt": "2026-12-12T04:19:54.872247+00:00",
+  "count": 206,
   "items": [
     {
       "id": "adrenalina-BmeJ7uOts7s",
@@ -19,7 +19,7 @@
     },
     {
       "id": "adrenalina--mgYbKkLOKo",
-      "name": "Fúria da Natureza - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "name": "Fúria da Natureza - Filme Completo Dublado - Filme de Suspense | Adrenalina Pura TV",
       "category": "Filmes",
       "type": "youtube",
       "videoId": "-mgYbKkLOKo",
@@ -688,6 +688,18 @@
       "thumbnail": "https://i.ytimg.com/vi/XjWxLfKHj58/hqdefault.jpg",
       "durationSeconds": 6233,
       "publishedAt": "2026-05-28T22:00:06Z"
+    },
+    {
+      "id": "adrenalina-skLjPs2TLUM",
+      "name": "Inimigo Invisível com ALEXANDER LUDWIG - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "skLjPs2TLUM",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/skLjPs2TLUM/hqdefault.jpg",
+      "durationSeconds": 5718,
+      "publishedAt": "2026-05-23T22:00:06Z"
     },
     {
       "id": "adrenalina-myri4EjM-Ek",
@@ -1396,6 +1408,18 @@
       "thumbnail": "https://i.ytimg.com/vi/y4dBABEa9FQ/hqdefault.jpg",
       "durationSeconds": 5459,
       "publishedAt": "2024-07-04T22:00:07Z"
+    },
+    {
+      "id": "adrenalina-qUi6pk3P_zc",
+      "name": "Ring 2: O Chamado - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "qUi6pk3P_zc",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/qUi6pk3P_zc/hqdefault.jpg",
+      "durationSeconds": 5758,
+      "publishedAt": "2024-06-27T22:00:06Z"
     },
     {
       "id": "adrenalina-wYcAt_SUa30",
