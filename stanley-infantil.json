@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:11:27.921774+00:00",
-  "count": 76,
+  "updatedAt": "2026-12-12T06:10:30.470915+00:00",
+  "count": 75,
   "items": [
+    {
+      "id": "infantil-SOgxp7v44Gg",
+      "name": "Benson no Comando 💼 Apenas um Show | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "SOgxp7v44Gg",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-11T20:00:32Z"
+    },
     {
       "id": "infantil-siq33v8AXcM",
       "name": "O Melhor Presente de Todos 🎅 Cartoon Network Brasil",
@@ -692,26 +702,6 @@
       "source": "youtube",
       "channel": "Cartoon Network Brasil",
       "publishedAt": "2026-09-21T20:00:07Z"
-    },
-    {
-      "id": "infantil-1OtJQ-f8GxI",
-      "name": "Batman Rouba o Show 🤩 Jovens Titãs em Ação! | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "1OtJQ-f8GxI",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-20T20:00:27Z"
-    },
-    {
-      "id": "infantil-VF_3hapzqvM",
-      "name": "Todos Voltam para Salvar o Parque! 🌳 Apenas um Show | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "VF_3hapzqvM",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-18T20:00:12Z"
     },
     {
       "id": "infantil-3AFjjf6metA",
