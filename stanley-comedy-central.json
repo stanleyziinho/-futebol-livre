@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-11T06:07:43.107770+00:00",
+  "updatedAt": "2026-12-12T06:05:57.175221+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6458,
+  "count": 6460,
   "items": [
+    {
+      "id": "comedy-sob4MB9XqPQ",
+      "name": "Parceiro | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "sob4MB9XqPQ",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sob4MB9XqPQ/hqdefault.jpg",
+      "publishedAt": "2026-12-11T21:01:33Z"
+    },
+    {
+      "id": "comedy-NP_L4xUmbQ8",
+      "name": "Quando quero culpar alguém, mas sei que a culpa é minha #ReiDoBairro #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "NP_L4xUmbQ8",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NP_L4xUmbQ8/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:00:23Z"
+    },
     {
       "id": "comedy-Rt-ciBPHCaw",
       "name": "Calma | Key e Peele",
