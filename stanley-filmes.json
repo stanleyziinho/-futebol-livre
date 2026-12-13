@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-12T04:19:54.872247+00:00",
-  "count": 206,
+  "updatedAt": "2026-12-13T03:02:21.317224+00:00",
+  "count": 204,
   "items": [
+    {
+      "id": "adrenalina-jq0xQAzRzxY",
+      "name": "Rastros do Além - Filme Completo Dublado - Filme de Suspense | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "jq0xQAzRzxY",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/jq0xQAzRzxY/hqdefault.jpg",
+      "durationSeconds": 5866,
+      "publishedAt": "2026-12-12T22:00:08Z"
+    },
     {
       "id": "adrenalina-BmeJ7uOts7s",
       "name": "O Ritual: Presença Maligna - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
@@ -678,18 +690,6 @@
       "publishedAt": "2026-05-30T22:00:06Z"
     },
     {
-      "id": "adrenalina-XjWxLfKHj58",
-      "name": "Roubo a Máfia com ANDY GARCIA - Filme Completo Dublado - Filme de Suspense | Adrenalina Pura TV",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "XjWxLfKHj58",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/XjWxLfKHj58/hqdefault.jpg",
-      "durationSeconds": 6233,
-      "publishedAt": "2026-05-28T22:00:06Z"
-    },
-    {
       "id": "adrenalina-skLjPs2TLUM",
       "name": "Inimigo Invisível com ALEXANDER LUDWIG - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
       "category": "Filmes",
@@ -858,30 +858,6 @@
       "publishedAt": "2025-12-25T22:00:06Z"
     },
     {
-      "id": "adrenalina-mx4AdK5vKNE",
-      "name": "O Imperador - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "mx4AdK5vKNE",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/mx4AdK5vKNE/hqdefault.jpg",
-      "durationSeconds": 6448,
-      "publishedAt": "2025-10-16T21:59:06Z"
-    },
-    {
-      "id": "adrenalina-kdke6cIy2CQ",
-      "name": "Bodyguard: Resgate de Risco - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "kdke6cIy2CQ",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/kdke6cIy2CQ/hqdefault.jpg",
-      "durationSeconds": 5341,
-      "publishedAt": "2025-10-02T21:59:06Z"
-    },
-    {
       "id": "adrenalina-x1VaagH1XS0",
       "name": "Lukas - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
       "category": "Filmes",
@@ -976,18 +952,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eay2vmppuEc/hqdefault.jpg",
       "durationSeconds": 6725,
       "publishedAt": "2025-03-27T22:00:25Z"
-    },
-    {
-      "id": "adrenalina-l9Ya-7d9GD0",
-      "name": "A Conquista do Império - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "l9Ya-7d9GD0",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/l9Ya-7d9GD0/hqdefault.jpg",
-      "durationSeconds": 6527,
-      "publishedAt": "2025-03-18T22:00:06Z"
     },
     {
       "id": "adrenalina-k_SankM9E_s",
@@ -1816,6 +1780,18 @@
       "thumbnail": "https://i.ytimg.com/vi/mUD1YeIph7w/hqdefault.jpg",
       "durationSeconds": 8435,
       "publishedAt": "2023-03-02T22:00:08Z"
+    },
+    {
+      "id": "adrenalina-pdD7AJEYouk",
+      "name": "Os Intrusos - Filme Completo Dublado - Filme de Terror | Adrenalina Freezone",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "pdD7AJEYouk",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/pdD7AJEYouk/hqdefault.jpg",
+      "durationSeconds": 5520,
+      "publishedAt": "2023-02-23T22:00:10Z"
     },
     {
       "id": "adrenalina-0d5pX2Saz84",
