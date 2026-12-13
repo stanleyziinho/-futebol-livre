@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-12T06:05:57.175221+00:00",
+  "updatedAt": "2026-12-13T04:51:39.913349+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6460,
+  "count": 6463,
   "items": [
+    {
+      "id": "comedy-I9S4s8mm_RM",
+      "name": "Receita | Rei do Bairro",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "I9S4s8mm_RM",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/I9S4s8mm_RM/hqdefault.jpg",
+      "publishedAt": "2026-12-13T00:00:35Z"
+    },
+    {
+      "id": "comedy-KfNNyRi5sJA",
+      "name": "Visita | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "KfNNyRi5sJA",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/KfNNyRi5sJA/hqdefault.jpg",
+      "publishedAt": "2026-12-12T21:02:52Z"
+    },
+    {
+      "id": "comedy-cG1MkO_kXcs",
+      "name": "O emprego dele custou a paz da família #TodoMundoOdeiaOChris #ParamountPlus #TãNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "cG1MkO_kXcs",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cG1MkO_kXcs/hqdefault.jpg",
+      "publishedAt": "2026-12-12T13:01:14Z"
+    },
     {
       "id": "comedy-sob4MB9XqPQ",
       "name": "Parceiro | Todo Mundo Odeia o Chris",
