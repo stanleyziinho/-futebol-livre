@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-13T04:51:39.913349+00:00",
+  "updatedAt": "2026-12-14T03:59:04.791614+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6463,
+  "count": 6466,
   "items": [
+    {
+      "id": "comedy-qabFN2alkMk",
+      "name": "Dieta | A Casa Animada",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "qabFN2alkMk",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1thYKIkdYv4UUQ_7HUeC-H",
+          "name": "A Casa Animada"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qabFN2alkMk/hqdefault.jpg",
+      "publishedAt": "2026-12-14T00:05:32Z"
+    },
+    {
+      "id": "comedy-CZP0mfS5_gU",
+      "name": "Mudanças | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "CZP0mfS5_gU",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CZP0mfS5_gU/hqdefault.jpg",
+      "publishedAt": "2026-12-13T21:06:08Z"
+    },
+    {
+      "id": "comedy-Z0dBy9izmj4",
+      "name": "Tentando tomar as rédeas da minha vida #TodoMundoOdeiaOChris #ParamountPlus #TãNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "Z0dBy9izmj4",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Z0dBy9izmj4/hqdefault.jpg",
+      "publishedAt": "2026-12-13T13:05:00Z"
+    },
     {
       "id": "comedy-I9S4s8mm_RM",
       "name": "Receita | Rei do Bairro",
