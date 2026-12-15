@@ -2,8 +2,8 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-14T02:32:22.141769+00:00",
-  "count": 204,
+  "updatedAt": "2026-12-15T08:46:01.174169+00:00",
+  "count": 205,
   "items": [
     {
       "id": "adrenalina-jq0xQAzRzxY",
@@ -859,7 +859,7 @@
     },
     {
       "id": "adrenalina-x1VaagH1XS0",
-      "name": "Lukas - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "name": "Lukas com JEAN-CLAUDE VAN DAMME - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
       "category": "Filmes",
       "type": "youtube",
       "videoId": "x1VaagH1XS0",
@@ -1060,6 +1060,18 @@
       "thumbnail": "https://i.ytimg.com/vi/sr0NNae-_Pw/hqdefault.jpg",
       "durationSeconds": 5461,
       "publishedAt": "2025-01-16T22:00:06Z"
+    },
+    {
+      "id": "adrenalina-UHt8tG5Ws3g",
+      "name": "Sem Controle - Filme Completo Dublado - Filme de Suspense | Adrenalina Freezone",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "UHt8tG5Ws3g",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/UHt8tG5Ws3g/hqdefault.jpg",
+      "durationSeconds": 5671,
+      "publishedAt": "2025-01-14T22:00:06Z"
     },
     {
       "id": "adrenalina-CCMzN3Axaa4",
