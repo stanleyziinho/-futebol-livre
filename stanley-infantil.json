@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T03:59:17.230154+00:00",
-  "count": 74,
+  "updatedAt": "2026-12-15T10:20:53.312233+00:00",
+  "count": 76,
   "items": [
+    {
+      "id": "infantil-hbRh9UCVrVQ",
+      "name": "O Balé da Princesa | Episódio Completo | Princesinha Sofia",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "hbRh9UCVrVQ",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-15T03:00:16Z"
+    },
+    {
+      "id": "infantil-q3UIye0fdjg",
+      "name": "Tem comidas que nunca deveriam estar na ceia de Natal! 🤢 | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "q3UIye0fdjg",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-14T20:00:34Z"
+    },
+    {
+      "id": "infantil-kWLpjj6Lar4",
+      "name": "Os Titãs têm uma missão: salvar o Natal! 🦸 Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "kWLpjj6Lar4",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-14T20:00:15Z"
+    },
+    {
+      "id": "infantil-0QP0OaTDdgU",
+      "name": "Peter e Miles constroem uma Aranha-Robô 🕷 | Compilado | Spidey e Seus Amigos Espetaculares",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "0QP0OaTDdgU",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-14T16:46:50Z"
+    },
     {
       "id": "infantil-SOgxp7v44Gg",
       "name": "Benson no Comando 💼 Apenas um Show | Cartoon Network Brasil",
@@ -674,16 +714,6 @@
       "publishedAt": "2026-09-25T20:00:14Z"
     },
     {
-      "id": "infantil-HJ31tzIjYxM",
-      "name": "Os desejos mais malucos de Gumball e Darwin 🍕 Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "HJ31tzIjYxM",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-23T20:00:30Z"
-    },
-    {
       "id": "infantil-nROyaGEQPWw",
       "name": "A Biblioteca Secreta | Episódio Completo | Princesinha Sofia",
       "category": "Infantil",
@@ -732,16 +762,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-10T15:00:29Z"
-    },
-    {
-      "id": "infantil-cbzok7JHNlg",
-      "name": "Uma Jornada Através do Zola / Inimigos dos Namorados | Spidey e Seus Amigos Espetaculares",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "cbzok7JHNlg",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-09T15:00:01Z"
     }
   ]
 }
