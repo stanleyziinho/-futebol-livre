@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-14T03:59:04.791614+00:00",
+  "updatedAt": "2026-12-15T10:17:40.811598+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6466,
+  "count": 6468,
   "items": [
+    {
+      "id": "comedy-eoMPlp_nJwU",
+      "name": "Apresentação | South Park",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "eoMPlp_nJwU",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3ouGdlHGkZk-wW0EU6jCI2",
+          "name": "South Park No Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eoMPlp_nJwU/hqdefault.jpg",
+      "publishedAt": "2026-12-15T00:06:26Z"
+    },
+    {
+      "id": "comedy-G7VyVzf0uQQ",
+      "name": "As brincadeiras saudáveis da minha época #KeyEPeele #ComedyCentral",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "G7VyVzf0uQQ",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1IFwuNx8L5rd9ixb0-KQ-f",
+          "name": "Key & Peele"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/G7VyVzf0uQQ/hqdefault.jpg",
+      "publishedAt": "2026-12-14T13:09:20Z"
+    },
     {
       "id": "comedy-qabFN2alkMk",
       "name": "Dieta | A Casa Animada",
