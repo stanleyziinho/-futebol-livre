@@ -1,8 +1,8 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-14T06:26:21.537277+00:00",
-  "count": 18,
+  "updatedAt": "2026-12-15T05:05:17.886621+00:00",
+  "count": 17,
   "items": [
     {
       "id": "esporte-live-yLWzl5MjBXI",
@@ -18,6 +18,19 @@
       "startedAt": "2026-11-29T14:20:24Z"
     },
     {
+      "id": "esporte-live-0c7rmVUV6Pk",
+      "name": "RESULTADO AO VIVO JOGO DO BICHO CORUJA RIO 21:30 horas hoje ao vivo 14/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "0c7rmVUV6Pk",
+      "source": "youtube",
+      "channel": "Felipe JB",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/0c7rmVUV6Pk/hqdefault.jpg",
+      "startedAt": "2026-12-15T00:12:59Z"
+    },
+    {
       "id": "esporte-live-YBdHZK3o34o",
       "name": "🔴 AO VIVO - O GRANDE SHOW DE FUTEBOL! 🔴 Torneio Mundial Supa Strikas ⚽ Maratona de Futebol",
       "category": "Jogos ao Vivo",
@@ -29,19 +42,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/YBdHZK3o34o/hqdefault.jpg",
       "startedAt": "2026-12-09T17:10:28Z"
-    },
-    {
-      "id": "esporte-live-uLXaCB19Bs8",
-      "name": "🔴 CHIVAS VS CRUZ AZUL EN VIVO | FINAL LIGA MX 2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "uLXaCB19Bs8",
-      "source": "youtube",
-      "channel": "VERDOLAGA TV",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/uLXaCB19Bs8/hqdefault.jpg",
-      "startedAt": "2026-12-14T01:41:09Z"
     },
     {
       "id": "esporte-live-BxFszmyUrXE",
@@ -70,30 +70,56 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-jm9LDaZymP0",
-      "name": "AGORA É OFICIAL! FLAMENGO FECHA CONTRATAÇÃO DE YURI ALBERTO! ACABOU DE ACERTAR! NOVO CAMISA 9! E+",
+      "id": "esporte-live-CWB_8lRHCnI",
+      "name": "⚽2ª Copa de Futebol Society de Rosário Oeste MT  (Dia 01- 14/12/2026)",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "jm9LDaZymP0",
+      "videoId": "CWB_8lRHCnI",
+      "source": "youtube",
+      "channel": "CONEXÃO ESPORTIVA MT",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/CWB_8lRHCnI/hqdefault.jpg",
+      "startedAt": "2026-12-14T23:47:45Z"
+    },
+    {
+      "id": "esporte-live-sn1BlwAT4rE",
+      "name": "🔥O GALO TEM FUTURO? O CRUZEIRO VAI BRIGAR POR TÍTULOS EM 2027? O MERCADO DA BOLA ESTÁ PEGANDO FOGO!",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "sn1BlwAT4rE",
+      "source": "youtube",
+      "channel": "Camarote Mineiro",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/sn1BlwAT4rE/hqdefault.jpg",
+      "startedAt": "2026-12-14T22:09:49Z"
+    },
+    {
+      "id": "esporte-live-iTw0etqhiQk",
+      "name": "AGORA É OFICIAL! FLAMENGO FECHA CONTRATAÇÃO SURPRESA! 1º REFORÇO DE JOAQUÍN PAPA! R$ 127 MILHÕES! E+",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "iTw0etqhiQk",
       "source": "youtube",
       "channel": "Central FLA",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/jm9LDaZymP0/hqdefault.jpg",
-      "startedAt": "2026-12-13T19:34:40Z"
+      "thumbnail": "https://i.ytimg.com/vi/iTw0etqhiQk/hqdefault.jpg",
+      "startedAt": "2026-12-15T00:10:29Z"
     },
     {
-      "id": "esporte-live-uTlGtEJ1So0",
-      "name": "GTA 6 AO VIVO! LIVE DA MADRUGADAL!!! PARTE 8! 🔥 | DANTV GAMES",
+      "id": "esporte-live-rMFYUfXlxns",
+      "name": "GTA 6 AO VIVO! 50% JOGADO. EXPLORANDO O CAP 3 !!! PARTE 9! 🔥 | DANTV GAMES",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "uTlGtEJ1So0",
+      "videoId": "rMFYUfXlxns",
       "source": "youtube",
       "channel": "DanTV Esporte",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/uTlGtEJ1So0/hqdefault.jpg",
-      "startedAt": "2026-12-14T02:58:21Z"
+      "thumbnail": "https://i.ytimg.com/vi/rMFYUfXlxns/hqdefault.jpg",
+      "startedAt": "2026-12-15T02:15:51Z"
     },
     {
       "id": "esporte-live-ADWI_yx6WxM",
@@ -109,19 +135,6 @@
       "startedAt": "2026-10-23T09:34:43Z"
     },
     {
-      "id": "esporte-live-xIGazTP_UvU",
-      "name": "24/7 CRAZIEST NBA Moments Livestream - HoopFlix TV - With Live Chat",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "xIGazTP_UvU",
-      "source": "youtube",
-      "channel": "HoopFlix",
-      "modality": "Basquete",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/xIGazTP_UvU/hqdefault.jpg",
-      "startedAt": "2025-12-15T03:37:41Z"
-    },
-    {
       "id": "esporte-live-MzsDJ7HAaCI",
       "name": "COMPLETO - GRANDE FINAL COPA DO MUNDO DE FREE FIRE - FLUXO, LOUD, LOS , LYON BUSCANDO O TITULO!",
       "category": "Programas Esportivos",
@@ -135,56 +148,17 @@
       "startedAt": "2026-12-02T18:13:38Z"
     },
     {
-      "id": "esporte-live-odM5RtzPBLU",
-      "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
+      "id": "esporte-live-vMcTzq502GM",
+      "name": "🔴 LIVE! - JOGANDO RANKEADA E JOGO DE TERROR + REACT - PHZIN7 LIVE ON FREE FIRE 🔴",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "odM5RtzPBLU",
+      "videoId": "vMcTzq502GM",
       "source": "youtube",
-      "channel": "MatchRadar - World football live",
+      "channel": "PHZIN7 LIVES",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/odM5RtzPBLU/hqdefault.jpg",
-      "startedAt": "2026-11-17T22:25:12Z"
-    },
-    {
-      "id": "esporte-live-rspU-srsDb8",
-      "name": "BOMBA EM PLENO DOMINGO!! BOTAFOGO LIBERA DANILO! VOLTA FOI CONFIRMADA! RECADO PARA TORCIDA!",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "rspU-srsDb8",
-      "source": "youtube",
-      "channel": "PLANTÃO DO PALMEIRAS",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/rspU-srsDb8/hqdefault.jpg",
-      "startedAt": "2026-12-13T21:20:31Z"
-    },
-    {
-      "id": "esporte-live--04_OlS11nk",
-      "name": "SEMIFINAIS AO VIVO:  parte 2/ 4 JOGOS | Futebol Amador de Capoeiras-PE | Povo Nosso TV",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "-04_OlS11nk",
-      "source": "youtube",
-      "channel": "POVO NOSSO TV",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/-04_OlS11nk/hqdefault.jpg",
-      "startedAt": "2026-12-13T21:47:56Z"
-    },
-    {
-      "id": "esporte-live-EBtxsY98xMw",
-      "name": "SEMIFINAIS AO VIVO:  parte1/ 4 JOGOS | Futebol Amador de Capoeiras-PE | Povo Nosso TV",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "EBtxsY98xMw",
-      "source": "youtube",
-      "channel": "POVO NOSSO TV",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/EBtxsY98xMw/hqdefault.jpg",
-      "startedAt": "2026-12-13T17:56:33Z"
+      "thumbnail": "https://i.ytimg.com/vi/vMcTzq502GM/hqdefault.jpg",
+      "startedAt": "2026-12-14T21:43:48Z"
     },
     {
       "id": "esporte-live-NRvGqpq699c",
@@ -224,6 +198,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/WLQ-9AQfxro/hqdefault.jpg",
       "startedAt": "2026-10-30T20:15:57Z"
+    },
+    {
+      "id": "esporte-live-nn0IhV79_Nc",
+      "name": "AO VIVO - COPA COXINHA DA VILA SÃO JOSÉ | 1° PRÉ-SEMIFINAL | FUTEBOL SOCIETY",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "nn0IhV79_Nc",
+      "source": "youtube",
+      "channel": "TV Polo - Cubatão",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/nn0IhV79_Nc/hqdefault.jpg",
+      "startedAt": "2026-12-14T23:16:43Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
