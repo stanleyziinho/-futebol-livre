@@ -1,9 +1,35 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-16T03:43:48.798295+00:00",
-  "count": 18,
+  "updatedAt": "2026-12-16T15:23:45.933144+00:00",
+  "count": 28,
   "items": [
+    {
+      "id": "esporte-live-r9nlL9iBsXc",
+      "name": "PSG X MAMELODI SUNDOWNS | AO VIVO | CAZÉ TV | PSG AO VIVO MUNDIAL | JOGO AO VIVO COM IMAGEM DO AHMAD",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "r9nlL9iBsXc",
+      "source": "youtube",
+      "channel": "BTB SPORTS OFICIAL",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/r9nlL9iBsXc/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:51:57Z"
+    },
+    {
+      "id": "esporte-live-625O3ccSorI",
+      "name": "JOGO ABERTO BA - 16/12/2026 | FUTEBOL É PRA QUEM ENTENDE!",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "625O3ccSorI",
+      "source": "youtube",
+      "channel": "Band Bahia Oficial",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/625O3ccSorI/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:57:10Z"
+    },
     {
       "id": "esporte-live-yLWzl5MjBXI",
       "name": "Arsenal vs Manchester City LIVE |Premier League Live Match Today | live football updates |watchalong",
@@ -18,30 +44,121 @@
       "startedAt": "2026-11-29T14:20:24Z"
     },
     {
-      "id": "esporte-live-bePVIBRQoCw",
-      "name": "AO VIVO: AMÉRICA DE CALI X ONCE CALDAS - FINAL COPA DA COLÔMBIA | NARRAÇÃO: WILTON BITTENCOURT 15/12",
+      "id": "esporte-live-PqALe41I5IU",
+      "name": "Barcelona vs Manchester City LIVE | Haaland, Doku | UEFA Champions League | Live FAootball Updates",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "bePVIBRQoCw",
+      "videoId": "PqALe41I5IU",
       "source": "youtube",
-      "channel": "Paródias FC",
+      "channel": "Blink Sports",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/bePVIBRQoCw/hqdefault.jpg",
-      "startedAt": "2026-12-16T00:26:30Z"
+      "thumbnail": "https://i.ytimg.com/vi/PqALe41I5IU/hqdefault.jpg",
+      "startedAt": "2026-12-08T10:20:37Z"
     },
     {
-      "id": "esporte-live-mzfGZ6SRmlM",
-      "name": "ZARAGOZA X BARCELONA AO VIVO COM IMAGENS - COPA DO REI 2026",
+      "id": "esporte-live-Ko8dZWAkr8Q",
+      "name": "🔴 PSG x MAMELODI SUNDOWNS | JOGO AO VIVO | COM IMAGENS DA CATAR | FINAL DO MUNDIAL DE CLUBES 2026",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "mzfGZ6SRmlM",
+      "videoId": "Ko8dZWAkr8Q",
       "source": "youtube",
-      "channel": "Pass Proctored",
+      "channel": "Coluna do Fla",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/mzfGZ6SRmlM/hqdefault.jpg",
-      "startedAt": "2026-12-15T19:34:40Z"
+      "thumbnail": "https://i.ytimg.com/vi/Ko8dZWAkr8Q/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:07:48Z"
+    },
+    {
+      "id": "esporte-live-cN9fxdCD7lY",
+      "name": "AO VIVO: PSG X MAMELODI SUNDOWNS MUNDIAL DE CLUBES DIRETO DO AHMED BIN ALI STADIUM | PRÉ-JOGO",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "cN9fxdCD7lY",
+      "source": "youtube",
+      "channel": "Dibrou Sports Brasil",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/cN9fxdCD7lY/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:00:30Z"
+    },
+    {
+      "id": "esporte-live-S2l0JIJttlg",
+      "name": "RÁDIO ENERGIA 97FM APRESENTA: TEMPO DE JOGO | 16/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "S2l0JIJttlg",
+      "source": "youtube",
+      "channel": "Energia 97 FM",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/S2l0JIJttlg/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:56:17Z"
+    },
+    {
+      "id": "esporte-live-tDdOS7se1BM",
+      "name": "🔴 PSG X MAMELODI SUNDOWNS | AO VIVO | FINAL INTERCONTINENTAL | JOGO AO VIVO COM IMAGENS DO BIN ALI",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "tDdOS7se1BM",
+      "source": "youtube",
+      "channel": "Na Rede Oficial",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/tDdOS7se1BM/hqdefault.jpg",
+      "startedAt": "2026-12-16T13:29:44Z"
+    },
+    {
+      "id": "esporte-live-ayr_3_ni1tE",
+      "name": "Resultado do jogo do bicho ao vivo PTM RIO 11HS dia 16/12/2026 - Quarta - Feira",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "ayr_3_ni1tE",
+      "source": "youtube",
+      "channel": "Palpites Xande JB",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/ayr_3_ni1tE/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:07:22Z"
+    },
+    {
+      "id": "esporte-live-bk7135eG4KE",
+      "name": "Resultado do jogo do bicho ao vivo - PTM 11:20 - 16/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "bk7135eG4KE",
+      "source": "youtube",
+      "channel": "Palpites do Xerifão jb",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/bk7135eG4KE/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:09:24Z"
+    },
+    {
+      "id": "esporte-live-xZTN40imWCE",
+      "name": "VÔLEI RENATA CAMPINAS x FOOLAD SIRJAN | AO VIVO | Mundial de Clubes de Vôlei 2026 | Narração",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "xZTN40imWCE",
+      "source": "youtube",
+      "channel": "Pgol",
+      "modality": "Volei",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/xZTN40imWCE/hqdefault.jpg",
+      "startedAt": "2026-12-16T14:50:19Z"
+    },
+    {
+      "id": "esporte-live-KLK2lWnhsvs",
+      "name": "🏆 PSG VS MAMELODI SUNDOWNS [ EN VIVO ] ⚽️ 🚨 FINAL COPA INTERCONTIENTAL 🚨 [ FUTBOL HOY ]",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "KLK2lWnhsvs",
+      "source": "youtube",
+      "channel": "SALIMOS POR ABAJO PLUS",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/KLK2lWnhsvs/hqdefault.jpg",
+      "startedAt": "2026-12-16T15:20:28Z"
     },
     {
       "id": "esporte-live-YBdHZK3o34o",
@@ -55,32 +172,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/YBdHZK3o34o/hqdefault.jpg",
       "startedAt": "2026-12-09T17:10:28Z"
-    },
-    {
-      "id": "esporte-live-YxinYNFS1zc",
-      "name": "FLAMENGO X CORINTHIANS AO VIVO COM IMAGENS | NBB AO VIVO 2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "YxinYNFS1zc",
-      "source": "youtube",
-      "channel": "Whispering Frames",
-      "modality": "Basquete",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/YxinYNFS1zc/hqdefault.jpg",
-      "startedAt": "2026-12-15T22:57:39Z"
-    },
-    {
-      "id": "esporte-live-cUKAHfluYuw",
-      "name": "FLAMENGO X CORINTHIANS AO VIVO COM IMAGENS | NBB AO VIVO 2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "cUKAHfluYuw",
-      "source": "youtube",
-      "channel": "Wooden Hypercars",
-      "modality": "Basquete",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/cUKAHfluYuw/hqdefault.jpg",
-      "startedAt": "2026-12-15T22:58:03Z"
     },
     {
       "id": "esporte-live-BxFszmyUrXE",
@@ -109,32 +200,6 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-Dmxe4jOd9X0",
-      "name": "⚽AO VIVO: 2ª Copa de Futebol Society de Rosário Oeste - MT (Dia 02 - 15/12/2026)",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "Dmxe4jOd9X0",
-      "source": "youtube",
-      "channel": "CONEXÃO ESPORTIVA MT",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/Dmxe4jOd9X0/hqdefault.jpg",
-      "startedAt": "2026-12-15T23:11:06Z"
-    },
-    {
-      "id": "esporte-live-oIP-jR6R4tw",
-      "name": "🚨 SUPER PLANTÃO URGENTE! FLAMENGO FECHA CONTRATAÇÃO SURPRESA! NOVO GOLEIRO! GABIGOL ACERTADO! E+",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "oIP-jR6R4tw",
-      "source": "youtube",
-      "channel": "Central FLA",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/oIP-jR6R4tw/hqdefault.jpg",
-      "startedAt": "2026-12-16T01:15:17Z"
-    },
-    {
       "id": "esporte-live-ADWI_yx6WxM",
       "name": "🔴 AO VIVO: Jogos Divertidos e Futebol para Crianças! ⚽",
       "category": "Programas Esportivos",
@@ -146,6 +211,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/ADWI_yx6WxM/hqdefault.jpg",
       "startedAt": "2026-10-23T09:34:43Z"
+    },
+    {
+      "id": "esporte-live-lqf2M2lGooI",
+      "name": "COPA DEL REY & EFL CUP POST MATCH ANALYSIS w/🎙️THOMAS HOLMES",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "lqf2M2lGooI",
+      "source": "youtube",
+      "channel": "FootballcomTV",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/lqf2M2lGooI/hqdefault.jpg",
+      "startedAt": "2026-10-19T06:21:15Z"
     },
     {
       "id": "esporte-live-xIGazTP_UvU",
@@ -161,6 +239,19 @@
       "startedAt": "2025-12-15T03:37:41Z"
     },
     {
+      "id": "esporte-live-DyFOA5R4_yc",
+      "name": "🔴 AO VIVO | JOGOS DE HOJE (QUA 16/12) ⚽ Copa do Rei, Copa Itália | onde assistir",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "DyFOA5R4_yc",
+      "source": "youtube",
+      "channel": "JOGO NO RADAR",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/DyFOA5R4_yc/hqdefault.jpg",
+      "startedAt": "2026-12-16T09:00:24Z"
+    },
+    {
       "id": "esporte-live-MzsDJ7HAaCI",
       "name": "COMPLETO - GRANDE FINAL COPA DO MUNDO DE FREE FIRE - FLUXO, LOUD, LOS , LYON BUSCANDO O TITULO!",
       "category": "Programas Esportivos",
@@ -174,30 +265,17 @@
       "startedAt": "2026-12-02T18:13:38Z"
     },
     {
-      "id": "esporte-live-odM5RtzPBLU",
-      "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
+      "id": "esporte-live-JN9OwsXjp68",
+      "name": "PALMEIRAS TENTA DANILO E MARTINELLI! BESIKTAS QUER LÉO PEREIRA DE NOVO! Placar Aberto | 16/12",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "odM5RtzPBLU",
+      "videoId": "JN9OwsXjp68",
       "source": "youtube",
-      "channel": "MatchRadar - World football live",
+      "channel": "Placar",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/odM5RtzPBLU/hqdefault.jpg",
-      "startedAt": "2026-11-17T22:25:12Z"
-    },
-    {
-      "id": "esporte-live-NRvGqpq699c",
-      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "NRvGqpq699c",
-      "source": "youtube",
-      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
-      "startedAt": "2026-09-18T11:03:24Z"
+      "thumbnail": "https://i.ytimg.com/vi/JN9OwsXjp68/hqdefault.jpg",
+      "startedAt": "2026-12-16T15:00:30Z"
     },
     {
       "id": "esporte-live-03ZNQ6ET_Bg",
@@ -213,6 +291,32 @@
       "startedAt": "2026-11-29T13:00:09Z"
     },
     {
+      "id": "esporte-live-fs97_vn265A",
+      "name": "AO VIVO - ONZE EM CAMPO- CRUZEIRO TEM IMPASSE POR BR9/ GALO PODE TER NOVO DIRETOR",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "fs97_vn265A",
+      "source": "youtube",
+      "channel": "Rádio Fã 91.7",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/fs97_vn265A/hqdefault.jpg",
+      "startedAt": "2026-12-16T13:57:58Z"
+    },
+    {
+      "id": "esporte-live-f-Y07BRHsss",
+      "name": "🔴 FUTSAL AO VIVO COM IMAGENS | 6 JOGOS | SUB-10, SUB-12, SUB-14 E SUB-16 | SPORTS SHOW",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "f-Y07BRHsss",
+      "source": "youtube",
+      "channel": "Sports Show",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/f-Y07BRHsss/hqdefault.jpg",
+      "startedAt": "2026-12-16T11:43:52Z"
+    },
+    {
       "id": "esporte-live-WLQ-9AQfxro",
       "name": "CVLLP (Clube de Voo Livre do Litoral Paulista) Moro do Itararé, São Vicente e Santos ao vivo Web Cam",
       "category": "Programas Esportivos",
@@ -224,6 +328,32 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/WLQ-9AQfxro/hqdefault.jpg",
       "startedAt": "2026-10-30T20:15:57Z"
+    },
+    {
+      "id": "esporte-live-u8f9vXzqtRA",
+      "name": "Porto de Santos, Monte Serrat, Terminal de Cruzeiros, Navios, Centro, Túnel Novo e Santuário 360º",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "u8f9vXzqtRA",
+      "source": "youtube",
+      "channel": "Surfistafotografo",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/u8f9vXzqtRA/hqdefault.jpg",
+      "startedAt": "2026-10-26T23:50:41Z"
+    },
+    {
+      "id": "esporte-live-0lbaePQ2CCs",
+      "name": "⚽🤾🏼‍♂️🏈TH+ ESPORTES 16/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "0lbaePQ2CCs",
+      "source": "youtube",
+      "channel": "THATHI ESPORTE",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/0lbaePQ2CCs/hqdefault.jpg",
+      "startedAt": "2026-12-16T15:06:15Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
