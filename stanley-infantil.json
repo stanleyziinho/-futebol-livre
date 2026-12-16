@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:20:53.312233+00:00",
+  "updatedAt": "2026-12-16T06:07:52.725760+00:00",
   "count": 76,
   "items": [
+    {
+      "id": "infantil-RXl2q8i_dOY",
+      "name": "Especial de Natal 🎄 Irmão do Jorel ✨ Cartoon Network Brasil 🎅🏽",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "RXl2q8i_dOY",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-15T20:00:04Z"
+    },
     {
       "id": "infantil-hbRh9UCVrVQ",
       "name": "O Balé da Princesa | Episódio Completo | Princesinha Sofia",
@@ -752,16 +762,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-12T03:00:13Z"
-    },
-    {
-      "id": "infantil-PD2fFMlVLLc",
-      "name": "Vamos comemorar o Dia do Relâmpago McQueen! 🚗🎉 | Histórias da Disney Jr. | Carros",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "PD2fFMlVLLc",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-10T15:00:29Z"
     }
   ]
 }
