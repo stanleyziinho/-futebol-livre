@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-16T06:06:16.465444+00:00",
+  "updatedAt": "2026-12-16T21:22:20.830247+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6470,
+  "count": 6472,
   "items": [
+    {
+      "id": "comedy-HFiRxzjpiqA",
+      "name": "Promessas | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "HFiRxzjpiqA",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/HFiRxzjpiqA/hqdefault.jpg",
+      "publishedAt": "2026-12-16T21:00:47Z"
+    },
+    {
+      "id": "comedy-3o5lx2X199o",
+      "name": "Culpa | A Boa Vizinhança",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "3o5lx2X199o",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q0rFt6WcLrh1dF0bHqliTGg",
+          "name": "A Boa Vizinhança no Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3o5lx2X199o/hqdefault.jpg",
+      "publishedAt": "2026-12-16T13:00:37Z"
+    },
     {
       "id": "comedy-e3xkIjCCKfQ",
       "name": "Influencer | A Boa Vizinhança",
