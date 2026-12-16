@@ -1,8 +1,8 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-15T05:05:17.886621+00:00",
-  "count": 17,
+  "updatedAt": "2026-12-16T03:43:48.798295+00:00",
+  "count": 18,
   "items": [
     {
       "id": "esporte-live-yLWzl5MjBXI",
@@ -18,17 +18,30 @@
       "startedAt": "2026-11-29T14:20:24Z"
     },
     {
-      "id": "esporte-live-0c7rmVUV6Pk",
-      "name": "RESULTADO AO VIVO JOGO DO BICHO CORUJA RIO 21:30 horas hoje ao vivo 14/12/2026",
+      "id": "esporte-live-bePVIBRQoCw",
+      "name": "AO VIVO: AMÉRICA DE CALI X ONCE CALDAS - FINAL COPA DA COLÔMBIA | NARRAÇÃO: WILTON BITTENCOURT 15/12",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "0c7rmVUV6Pk",
+      "videoId": "bePVIBRQoCw",
       "source": "youtube",
-      "channel": "Felipe JB",
+      "channel": "Paródias FC",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/0c7rmVUV6Pk/hqdefault.jpg",
-      "startedAt": "2026-12-15T00:12:59Z"
+      "thumbnail": "https://i.ytimg.com/vi/bePVIBRQoCw/hqdefault.jpg",
+      "startedAt": "2026-12-16T00:26:30Z"
+    },
+    {
+      "id": "esporte-live-mzfGZ6SRmlM",
+      "name": "ZARAGOZA X BARCELONA AO VIVO COM IMAGENS - COPA DO REI 2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "mzfGZ6SRmlM",
+      "source": "youtube",
+      "channel": "Pass Proctored",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/mzfGZ6SRmlM/hqdefault.jpg",
+      "startedAt": "2026-12-15T19:34:40Z"
     },
     {
       "id": "esporte-live-YBdHZK3o34o",
@@ -42,6 +55,32 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/YBdHZK3o34o/hqdefault.jpg",
       "startedAt": "2026-12-09T17:10:28Z"
+    },
+    {
+      "id": "esporte-live-YxinYNFS1zc",
+      "name": "FLAMENGO X CORINTHIANS AO VIVO COM IMAGENS | NBB AO VIVO 2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "YxinYNFS1zc",
+      "source": "youtube",
+      "channel": "Whispering Frames",
+      "modality": "Basquete",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/YxinYNFS1zc/hqdefault.jpg",
+      "startedAt": "2026-12-15T22:57:39Z"
+    },
+    {
+      "id": "esporte-live-cUKAHfluYuw",
+      "name": "FLAMENGO X CORINTHIANS AO VIVO COM IMAGENS | NBB AO VIVO 2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "cUKAHfluYuw",
+      "source": "youtube",
+      "channel": "Wooden Hypercars",
+      "modality": "Basquete",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/cUKAHfluYuw/hqdefault.jpg",
+      "startedAt": "2026-12-15T22:58:03Z"
     },
     {
       "id": "esporte-live-BxFszmyUrXE",
@@ -70,56 +109,30 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-CWB_8lRHCnI",
-      "name": "⚽2ª Copa de Futebol Society de Rosário Oeste MT  (Dia 01- 14/12/2026)",
+      "id": "esporte-live-Dmxe4jOd9X0",
+      "name": "⚽AO VIVO: 2ª Copa de Futebol Society de Rosário Oeste - MT (Dia 02 - 15/12/2026)",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "CWB_8lRHCnI",
+      "videoId": "Dmxe4jOd9X0",
       "source": "youtube",
       "channel": "CONEXÃO ESPORTIVA MT",
-      "modality": "Futebol",
+      "modality": "Futsal",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/CWB_8lRHCnI/hqdefault.jpg",
-      "startedAt": "2026-12-14T23:47:45Z"
+      "thumbnail": "https://i.ytimg.com/vi/Dmxe4jOd9X0/hqdefault.jpg",
+      "startedAt": "2026-12-15T23:11:06Z"
     },
     {
-      "id": "esporte-live-sn1BlwAT4rE",
-      "name": "🔥O GALO TEM FUTURO? O CRUZEIRO VAI BRIGAR POR TÍTULOS EM 2027? O MERCADO DA BOLA ESTÁ PEGANDO FOGO!",
+      "id": "esporte-live-oIP-jR6R4tw",
+      "name": "🚨 SUPER PLANTÃO URGENTE! FLAMENGO FECHA CONTRATAÇÃO SURPRESA! NOVO GOLEIRO! GABIGOL ACERTADO! E+",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "sn1BlwAT4rE",
-      "source": "youtube",
-      "channel": "Camarote Mineiro",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/sn1BlwAT4rE/hqdefault.jpg",
-      "startedAt": "2026-12-14T22:09:49Z"
-    },
-    {
-      "id": "esporte-live-iTw0etqhiQk",
-      "name": "AGORA É OFICIAL! FLAMENGO FECHA CONTRATAÇÃO SURPRESA! 1º REFORÇO DE JOAQUÍN PAPA! R$ 127 MILHÕES! E+",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "iTw0etqhiQk",
+      "videoId": "oIP-jR6R4tw",
       "source": "youtube",
       "channel": "Central FLA",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/iTw0etqhiQk/hqdefault.jpg",
-      "startedAt": "2026-12-15T00:10:29Z"
-    },
-    {
-      "id": "esporte-live-rMFYUfXlxns",
-      "name": "GTA 6 AO VIVO! 50% JOGADO. EXPLORANDO O CAP 3 !!! PARTE 9! 🔥 | DANTV GAMES",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "rMFYUfXlxns",
-      "source": "youtube",
-      "channel": "DanTV Esporte",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/rMFYUfXlxns/hqdefault.jpg",
-      "startedAt": "2026-12-15T02:15:51Z"
+      "thumbnail": "https://i.ytimg.com/vi/oIP-jR6R4tw/hqdefault.jpg",
+      "startedAt": "2026-12-16T01:15:17Z"
     },
     {
       "id": "esporte-live-ADWI_yx6WxM",
@@ -135,6 +148,19 @@
       "startedAt": "2026-10-23T09:34:43Z"
     },
     {
+      "id": "esporte-live-xIGazTP_UvU",
+      "name": "24/7 CRAZIEST NBA Moments Livestream - HoopFlix TV - With Live Chat",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "xIGazTP_UvU",
+      "source": "youtube",
+      "channel": "HoopFlix",
+      "modality": "Basquete",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/xIGazTP_UvU/hqdefault.jpg",
+      "startedAt": "2025-12-15T03:37:41Z"
+    },
+    {
       "id": "esporte-live-MzsDJ7HAaCI",
       "name": "COMPLETO - GRANDE FINAL COPA DO MUNDO DE FREE FIRE - FLUXO, LOUD, LOS , LYON BUSCANDO O TITULO!",
       "category": "Programas Esportivos",
@@ -148,17 +174,17 @@
       "startedAt": "2026-12-02T18:13:38Z"
     },
     {
-      "id": "esporte-live-vMcTzq502GM",
-      "name": "🔴 LIVE! - JOGANDO RANKEADA E JOGO DE TERROR + REACT - PHZIN7 LIVE ON FREE FIRE 🔴",
+      "id": "esporte-live-odM5RtzPBLU",
+      "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "vMcTzq502GM",
+      "videoId": "odM5RtzPBLU",
       "source": "youtube",
-      "channel": "PHZIN7 LIVES",
+      "channel": "MatchRadar - World football live",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/vMcTzq502GM/hqdefault.jpg",
-      "startedAt": "2026-12-14T21:43:48Z"
+      "thumbnail": "https://i.ytimg.com/vi/odM5RtzPBLU/hqdefault.jpg",
+      "startedAt": "2026-11-17T22:25:12Z"
     },
     {
       "id": "esporte-live-NRvGqpq699c",
@@ -198,19 +224,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/WLQ-9AQfxro/hqdefault.jpg",
       "startedAt": "2026-10-30T20:15:57Z"
-    },
-    {
-      "id": "esporte-live-nn0IhV79_Nc",
-      "name": "AO VIVO - COPA COXINHA DA VILA SÃO JOSÉ | 1° PRÉ-SEMIFINAL | FUTEBOL SOCIETY",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "nn0IhV79_Nc",
-      "source": "youtube",
-      "channel": "TV Polo - Cubatão",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/nn0IhV79_Nc/hqdefault.jpg",
-      "startedAt": "2026-12-14T23:16:43Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
