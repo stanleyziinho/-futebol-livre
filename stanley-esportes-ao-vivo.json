@@ -1,9 +1,22 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-17T05:50:41.496435+00:00",
-  "count": 17,
+  "updatedAt": "2026-12-17T15:04:46.713562+00:00",
+  "count": 23,
   "items": [
+    {
+      "id": "esporte-live-VbHAm4N_ZwM",
+      "name": "JOGO ABERTO BA - 17/12/2026 | FUTEBOL É PRA QUEM ENTENDE!",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "VbHAm4N_ZwM",
+      "source": "youtube",
+      "channel": "Band Bahia Oficial",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/VbHAm4N_ZwM/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:59:16Z"
+    },
     {
       "id": "esporte-live-yLWzl5MjBXI",
       "name": "Arsenal vs Manchester City LIVE |Premier League Live Match Today | live football updates |watchalong",
@@ -29,6 +42,45 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/PqALe41I5IU/hqdefault.jpg",
       "startedAt": "2026-12-08T10:20:37Z"
+    },
+    {
+      "id": "esporte-live-FLTZUkz70v0",
+      "name": "JOGO ABERTO PARÁ 17/12/2026 • RBATV AO VIVO.",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "FLTZUkz70v0",
+      "source": "youtube",
+      "channel": "DOL - Diário Online",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/FLTZUkz70v0/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:50:23Z"
+    },
+    {
+      "id": "esporte-live-_lXGKiYr7WI",
+      "name": "RÁDIO ENERGIA 97FM APRESENTA: TEMPO DE JOGO | 17/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "_lXGKiYr7WI",
+      "source": "youtube",
+      "channel": "Energia 97 FM",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/_lXGKiYr7WI/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:56:00Z"
+    },
+    {
+      "id": "esporte-live-diQ2t0ds_HA",
+      "name": "Resultado do jogo do bicho ao vivo - PTM 11:20 - 17/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "diQ2t0ds_HA",
+      "source": "youtube",
+      "channel": "Palpites do Xerifão jb",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/diQ2t0ds_HA/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:06:08Z"
     },
     {
       "id": "esporte-live-YBdHZK3o34o",
@@ -83,43 +135,17 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-7RuoU9jIKxA",
-      "name": "⚽AO VIVO: 2ª Copa de Futebol Society de Rosário Oeste MT  (Dia 03- 16/12/2026)",
+      "id": "esporte-live-NnEnzELLg68",
+      "name": "TUDO DE GUANAES NO SÃO PAULO, MERCADO DO VASCO, JORGINHO SUSPENSO POR DOPING E MAIS | FALA A FONTE",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "7RuoU9jIKxA",
+      "videoId": "NnEnzELLg68",
       "source": "youtube",
-      "channel": "CONEXÃO ESPORTIVA MT",
+      "channel": "ESPN Brasil",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/7RuoU9jIKxA/hqdefault.jpg",
-      "startedAt": "2026-12-16T23:10:32Z"
-    },
-    {
-      "id": "esporte-live-ijZX9_OpQB0",
-      "name": "🚨 PLANTÃO URGENTE! FLAMENGO FECHA CONTRATAÇÃO DE LUIZ HENRIQUE! É OFICIAL! PEDIDO DE JOAQUÍN PAPA",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "ijZX9_OpQB0",
-      "source": "youtube",
-      "channel": "Central FLA",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/ijZX9_OpQB0/hqdefault.jpg",
-      "startedAt": "2026-12-16T20:45:08Z"
-    },
-    {
-      "id": "esporte-live-ADWI_yx6WxM",
-      "name": "🔴 AO VIVO: Jogos Divertidos e Futebol para Crianças! ⚽",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "ADWI_yx6WxM",
-      "source": "youtube",
-      "channel": "Esportes e Jogos!",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/ADWI_yx6WxM/hqdefault.jpg",
-      "startedAt": "2026-10-23T09:34:43Z"
+      "thumbnail": "https://i.ytimg.com/vi/NnEnzELLg68/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:25:00Z"
     },
     {
       "id": "esporte-live-xIGazTP_UvU",
@@ -148,6 +174,45 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
+      "id": "esporte-live-GWXKl1H9rts",
+      "name": "GALO PROCURA LATERAL-ESQUERDO?🤔 CRUZEIRO MANDA LATERAL PARA O FLAMENGO | RESENHA O TEMPO SPORTS🔴",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "GWXKl1H9rts",
+      "source": "youtube",
+      "channel": "O TEMPO",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/GWXKl1H9rts/hqdefault.jpg",
+      "startedAt": "2026-12-17T13:55:11Z"
+    },
+    {
+      "id": "esporte-live-dQWn0QL91bI",
+      "name": "CRUZEIRO MANDA LATERAL PARA O FLAMENGO! GALO PROCURA LATERAL-ESQUERDO?🤔  | RESENHA O TEMPO SPORTS🔴",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "dQWn0QL91bI",
+      "source": "youtube",
+      "channel": "O TEMPO Sports",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/dQWn0QL91bI/hqdefault.jpg",
+      "startedAt": "2026-12-17T13:55:12Z"
+    },
+    {
+      "id": "esporte-live-WSpk-X3xx-Y",
+      "name": "AO VIVO: ESPORTE SEM FIRULA - 17/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "WSpk-X3xx-Y",
+      "source": "youtube",
+      "channel": "Oeste Esporte",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/WSpk-X3xx-Y/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:52:16Z"
+    },
+    {
       "id": "esporte-live-NRvGqpq699c",
       "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
       "category": "Programas Esportivos",
@@ -161,6 +226,19 @@
       "startedAt": "2026-09-18T11:03:24Z"
     },
     {
+      "id": "esporte-live-PsgDljrRn3k",
+      "name": "PSG VENCE O MUNDIAL! CORINTHIANS E A CRISE FINANCEIRA. RAFINHA FALA SOBRE CRESPO|DEBATE PLACAR 17/12",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "PsgDljrRn3k",
+      "source": "youtube",
+      "channel": "Placar",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/PsgDljrRn3k/hqdefault.jpg",
+      "startedAt": "2026-12-17T14:01:19Z"
+    },
+    {
       "id": "esporte-live-03ZNQ6ET_Bg",
       "name": "🔴 AO VIVO 24/7: Pocoyo nos Esportes 🏀🎾 Basquete, Tênis, Golfe e Mais | Episódios Completos",
       "category": "Programas Esportivos",
@@ -172,6 +250,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
+    },
+    {
+      "id": "esporte-live-rB5qssPKDz0",
+      "name": "AO VIVO- ONZE EM CAMPO CRUZEIRO APERTA O CINTO NAS CONTAS/ CAMPEÃO DO MUNDO NO GALO?",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "rB5qssPKDz0",
+      "source": "youtube",
+      "channel": "Rádio Fã 91.7",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/rB5qssPKDz0/hqdefault.jpg",
+      "startedAt": "2026-12-17T13:58:16Z"
     },
     {
       "id": "esporte-live-WLQ-9AQfxro",
@@ -198,19 +289,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/u8f9vXzqtRA/hqdefault.jpg",
       "startedAt": "2026-10-26T23:50:41Z"
-    },
-    {
-      "id": "esporte-live-g9XBb1XhqU0",
-      "name": "AO VIVO - COPA COXINHA DA VILA SÃO JOSÉ | 2° SEMIFINAL | FUTEBOL SOCIETY",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "g9XBb1XhqU0",
-      "source": "youtube",
-      "channel": "TV Polo - Cubatão",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/g9XBb1XhqU0/hqdefault.jpg",
-      "startedAt": "2026-12-16T23:06:35Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
