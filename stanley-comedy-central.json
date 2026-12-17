@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-16T21:22:20.830247+00:00",
+  "updatedAt": "2026-12-17T18:02:32.042032+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,25 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6472,
+  "count": 6473,
   "items": [
+    {
+      "id": "comedy-WO9ytMdUq2c",
+      "name": "Doente | Família do Zaralho",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "WO9ytMdUq2c",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3cF3JNYqDbDtaKEx3uwdht",
+          "name": "Família Do Zaralho"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WO9ytMdUq2c/hqdefault.jpg",
+      "publishedAt": "2026-12-17T00:00:27Z"
+    },
     {
       "id": "comedy-HFiRxzjpiqA",
       "name": "Promessas | Todo Mundo Odeia o Chris",
