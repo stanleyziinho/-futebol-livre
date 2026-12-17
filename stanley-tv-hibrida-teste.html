@@ -1250,6 +1250,430 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       diagnostic('Faixa nativa alterada');
     } else diagnostic('Nenhuma faixa alternativa disponivel');
   };
+  
+// STANLEY TV HIBRIDA V2.0
+// HOME PREMIUM
+
+var homeAtiva = true;
+var renderOriginal = render;
+var historico = [];
+
+try {
+  historico = JSON.parse(
+    localStorage.getItem('stanley-tv-historico') || '[]'
+  );
+  if (!Array.isArray(historico)) historico = [];
+} catch(e) {
+  historico = [];
+}
+
+var estiloHome = document.createElement('style');
+
+estiloHome.textContent = `
+.home-section {
+  margin: 0 0 28px;
+  min-width: 0;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.home-header h2 {
+  font-size: 20px;
+  margin: 0;
+  padding-left: 10px;
+  border-left: 3px solid #48ff92;
+}
+
+.home-header button {
+  background: transparent;
+  color: #48ff92;
+  font-size: 12px;
+  border: 0;
+}
+
+.home-row {
+  display: flex;
+  overflow-x: auto;
+  padding: 7px 5px 15px;
+  scrollbar-width: thin;
+}
+
+.home-row .card {
+  flex: 0 0 210px;
+  width: 210px;
+  margin-right: 14px;
+}
+
+.home-row .cover {
+  height: 118px;
+  aspect-ratio: 16/9;
+}
+
+.home-row .logo-image {
+  padding: 16px;
+}
+
+.home-row .name {
+  font-size: 14px;
+}
+
+#cards.home-grid {
+  display: block;
+}
+
+.home-banner {
+  padding: 24px;
+  margin-bottom: 28px;
+  border: 1px solid #32875a;
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,#123e28,#071a13
+  );
+}
+
+.home-banner h2 {
+  margin: 8px 0;
+  font-size: 26px;
+}
+
+.home-banner p {
+  color: #a5bfb0;
+  margin-bottom: 0;
+}
+
+.home-banner small {
+  color: #48ff92;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.cover {
+  aspect-ratio: 16/9;
+}
+
+.card:focus .cover {
+  border: 2px solid #48ff92;
+  box-shadow: 0 0 18px #48ff9255;
+}
+
+@media(max-width:750px) {
+  .home-row .card {
+    flex: 0 0 155px;
+    width: 155px;
+    margin-right: 10px;
+  }
+
+  .home-row .cover {
+    height: 88px;
+  }
+
+  .home-header h2 {
+    font-size: 17px;
+  }
+
+  .home-banner {
+    padding: 18px;
+  }
+
+  .home-banner h2 {
+    font-size: 22px;
+  }
+
+  .home-row .name {
+    font-size: 12px;
+  }
+}
+`;
+
+document.head.appendChild(estiloHome);
+
+document.title =
+  'STANLEY TV HÍBRIDA V2.0';
+
+document.querySelector('.brand small')
+  .textContent = 'HÍBRIDA · V2.0';
+
+var homeBtn = makeButton('Início', function(){
+  homeAtiva = true;
+  category = 'Lista';
+  section = 'all';
+  sub = 'Todos';
+  query = '';
+  $('search').value = '';
+  render();
+});
+
+homeBtn.id = 'homeTab';
+
+document.querySelector('.tabs')
+  .insertBefore(homeBtn, $('popular'));
+
+var playOriginal = play;
+
+play = function(c) {
+  if (!c) return;
+
+  historico = historico.filter(function(id){
+    return id !== c.id;
+  });
+
+  historico.unshift(c.id);
+  historico = historico.slice(0, 20);
+
+  try {
+    localStorage.setItem(
+      'stanley-tv-historico',
+      JSON.stringify(historico)
+    );
+  } catch(e) {}
+
+  playOriginal(c);
+};
+
+var setViewOriginal = setView;
+
+setView = function(sec, cat) {
+  homeAtiva = false;
+  setViewOriginal(sec, cat);
+};
+
+var menuOriginal = renderMenu;
+
+renderMenu = function(){
+  menuOriginal();
+
+  var inicio = makeButton(
+    '⌂ Início',
+    function(){
+      homeBtn.click();
+    },
+    homeAtiva ? 'active' : ''
+  );
+
+  $('menu').insertBefore(
+    inicio,
+    $('menu').firstChild
+  );
+};
+
+function criarCardHome(c) {
+  var b = makeButton('', function(){
+    play(c);
+  }, 'card');
+
+  b.setAttribute(
+    'aria-label',
+    'Assistir ' + c.name
+  );
+
+  if (current && current.id === c.id) {
+    b.classList.add('selected');
+  }
+
+  var cv = document.createElement('div');
+  cv.className = 'cover';
+
+  var pic = thumb(c);
+
+  function fallback(){
+    var f = document.createElement('span');
+    f.className = 'fallback';
+    f.textContent = '▶';
+    cv.appendChild(f);
+  }
+
+  if (pic) {
+    var img = document.createElement('img');
+
+    img.alt = '';
+    img.loading = 'lazy';
+    img.className = c.type === 'youtube'
+      ? 'yt-image' : 'logo-image';
+
+    img.onerror = function(){
+      img.remove();
+      fallback();
+    };
+
+    img.src = pic;
+    cv.appendChild(img);
+
+  } else {
+    fallback();
+  }
+
+  var tag = document.createElement('span');
+  tag.className = 'tag';
+  tag.textContent = c.type === 'youtube'
+    ? 'YouTube' : 'IPTV';
+
+  cv.appendChild(tag);
+
+  var nome = document.createElement('span');
+  nome.className = 'name';
+  nome.textContent = c.name;
+
+  var info = document.createElement('span');
+  info.className = 'sub';
+  info.textContent = c.category +
+    (saved.favs.includes(c.id) ? ' · ★' : '');
+
+  b.append(cv, nome, info);
+
+  return b;
+}
+
+function secaoHome(titulo, lista, acao) {
+  if (!lista.length) return;
+
+  var bloco = document.createElement('section');
+  bloco.className = 'home-section';
+
+  var header = document.createElement('div');
+  header.className = 'home-header';
+
+  var h = document.createElement('h2');
+  h.textContent = titulo;
+
+  header.appendChild(h);
+
+  if (acao) {
+    header.appendChild(
+      makeButton('Ver todos ›', acao)
+    );
+  }
+
+  var row = document.createElement('div');
+  row.className = 'home-row';
+
+  lista.slice(0, 12).forEach(function(c){
+    row.appendChild(criarCardHome(c));
+  });
+
+  bloco.append(header, row);
+  $('cards').appendChild(bloco);
+}
+
+render = function(){
+
+  var grid = $('cards');
+
+  var inicio = homeAtiva &&
+    !query &&
+    category === 'Lista';
+
+  grid.classList.toggle('home-grid', inicio);
+
+  homeBtn.classList.toggle('active', inicio);
+
+  if (!inicio) {
+    renderOriginal();
+    return;
+  }
+
+  renderMenu();
+
+  var todos = items();
+  shown = todos;
+
+  $('heading').textContent = 'Início';
+
+  $('count').textContent =
+    todos.length + ' conteúdos';
+
+  $('popular').classList.remove('active');
+  $('favoritesTab').classList.remove('active');
+  $('more').classList.add('hidden');
+
+  grid.replaceChildren();
+
+  var banner = document.createElement('div');
+  banner.className = 'home-banner';
+
+  banner.innerHTML =
+    '<small>STANLEY ENTERTAINMENT</small>' +
+    '<h2>Seu universo de entretenimento</h2>' +
+    '<p>TV, esportes, filmes e muito mais.</p>';
+
+  grid.appendChild(banner);
+
+  var recentes = historico.map(function(id){
+    return todos.find(function(c){
+      return c.id === id;
+    });
+  }).filter(Boolean);
+
+  secaoHome('Continuar assistindo', recentes);
+
+  secaoHome(
+    'Meus favoritos',
+    todos.filter(function(c){
+      return saved.favs.includes(c.id);
+    }),
+    function(){
+      $('favoritesTab').click();
+    }
+  );
+
+  var categorias = [
+    'Jogos ao Vivo',
+    'TV ao vivo',
+    'Esportes',
+    'Programas Esportivos',
+    'Filmes',
+    'Séries',
+    'Infantis ao Vivo',
+    'Infantil',
+    'Anime',
+    'Notícias',
+    'Comedy Central',
+    'Música',
+    'Documentários',
+    'Entretenimento',
+    'Educação',
+    'Outros'
+  ];
+
+  categorias.forEach(function(cat){
+
+    var lista = todos.filter(function(c){
+      return c.category === cat;
+    });
+
+    secaoHome(cat, lista, function(){
+      setView('all', cat);
+    });
+
+  });
+};
+
+$('favoritesTab').onclick = function(){
+  homeAtiva = false;
+  category = 'Favoritos';
+  limit = 24;
+  render();
+};
+
+$('search').oninput = function(e){
+  query = e.target.value.trim();
+
+  if (homeAtiva) {
+    section = 'all';
+    sub = 'Todos';
+    category = 'Lista';
+  }
+
+  limit = 24;
+  render();
+};
+
+// FIM STANLEY TV HIBRIDA V2.0
+
   render();
   sync();
   carregarFilmesAutomaticos();
