@@ -1685,5 +1685,370 @@ $('search').oninput = function(e){
 
 <script defer src="stanley-pluto-tv.js?v=1.0"></script>
 
+<!-- STANLEY PLAYER PREMIUM V2.1 -->
+<style>
+.player {
+  background: #091510;
+  border: 1px solid #294c3b;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px #000a;
+}
+
+.player-head {
+  padding: 9px 12px;
+  background: #0b1c14;
+}
+
+.player-head strong {
+  font-size: 13px;
+}
+
+.player-head small {
+  font-size: 10px;
+}
+
+.player-head button {
+  background: transparent;
+  border: 0;
+  font-size: 18px;
+  padding: 5px 9px;
+}
+
+.player .live {
+  display: none;
+}
+
+.player .controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+  padding: 7px 10px;
+  background: #091510;
+}
+
+.player .controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  padding: 6px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #f0fff6;
+}
+
+.player .controls button.primary {
+  background: transparent;
+  color: #48ff92;
+}
+
+.player .controls button:hover,
+.player .controls button:focus {
+  background: #1a4932;
+  outline: 2px solid #48ff92;
+}
+
+.player .controls svg {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
+.player .diag {
+  display: none;
+}
+
+.player .premium-hidden {
+  display: none !important;
+}
+
+.player .premium-options {
+  display: none;
+  padding: 8px;
+  background: #10251b;
+  border-top: 1px solid #294c3b;
+}
+
+.player .premium-options.open {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.premium-options button {
+  flex: 1;
+  font-size: 11px;
+  padding: 9px;
+}
+
+.player.premium-mini .screen,
+.player.premium-mini .controls,
+.player.premium-mini .premium-options {
+  display: none !important;
+}
+
+@media(max-width:750px) {
+  .mini-on .player:not(.expanded) {
+    width: 76vw;
+    max-width: 340px;
+    bottom: 14px;
+    right: 10px;
+    border-radius: 14px;
+  }
+
+  .player:not(.expanded) .screen {
+    height: auto;
+    aspect-ratio: 16/9;
+  }
+
+  .player .controls button {
+    height: 34px;
+  }
+
+  .player .controls svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .player-head strong {
+    font-size: 12px;
+  }
+
+  .player-head small {
+    font-size: 9px;
+  }
+}
+
+.player.expanded {
+  width: auto !important;
+  max-width: none !important;
+}
+
+.player.expanded .screen {
+  height: auto;
+}
+
+</style>
+
+<script>
+(function(){
+
+  var player = document.getElementById('player');
+  var controls = player.querySelector('.controls');
+  var video = document.getElementById('video');
+  var youtube = document.getElementById('youtube');
+
+  var icons = {
+    prev:'<path d="M5 5v14M19 5L8 12l11 7z"/>',
+    next:'<path d="M19 5v14M5 5l11 7-11 7z"/>',
+    play:'<path d="M8 5l12 7-12 7z"/>',
+    pause:'<path d="M9 5v14M15 5v14"/>',
+    heart:'<path d="M20.8 8.6c0 4-8.8 10-8.8 10s-8.8-6-8.8-10a4.8 4.8 0 0 1 8.8-2.5 4.8 4.8 0 0 1 8.8 2.5z"/>',
+    full:'<path d="M9 3H3v6M15 3h6v6M3 15v6h6M21 15v6h-6"/>',
+    volume:'<path d="M3 9v6h4l5 4V5L7 9zM16 9q4 3 0 6M19 5q8 7 0 14"/>',
+    mute:'<path d="M3 9v6h4l5 4V5L7 9zM16 9l6 6M22 9l-6 6"/>',
+    more:'<circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/>'
+  };
+
+  function svg(name){
+    return '<svg viewBox="0 0 24 24" '+
+    'fill="none" stroke="currentColor" '+
+    'stroke-width="1.8" stroke-linecap="round" '+
+    'stroke-linejoin="round">'+
+    icons[name]+'</svg>';
+  }
+
+  function paint(b,name,label){
+    var html = svg(name);
+
+    if(b.innerHTML !== html){
+      b.innerHTML = html;
+    }
+
+    b.title = label;
+    b.setAttribute('aria-label',label);
+  }
+
+  function button(id){
+    return document.getElementById(id);
+  }
+
+  function create(id){
+    var b = document.createElement('button');
+    b.id = id;
+    b.type = 'button';
+    return b;
+  }
+
+  var prev = button('prev');
+  var next = button('next');
+  var fav = button('favorite');
+  var full = button('expand');
+  var engine = button('switchEngine');
+  var track = button('audioTrack');
+  var retry = button('retry');
+
+  var play = create('premiumPlay');
+  var audio = create('premiumAudio');
+  var more = create('premiumMore');
+
+  var options = document.createElement('div');
+  options.className = 'premium-options';
+
+  options.appendChild(engine);
+  options.appendChild(track);
+  options.appendChild(retry);
+
+  player.appendChild(options);
+
+  controls.appendChild(prev);
+  controls.appendChild(play);
+  controls.appendChild(next);
+  controls.appendChild(audio);
+  controls.appendChild(fav);
+  controls.appendChild(full);
+  controls.appendChild(more);
+
+  paint(prev,'prev','Anterior');
+  paint(next,'next','Próximo');
+  paint(more,'more','Mais opções');
+
+  play.onclick = function(){
+    if(video.paused){
+      var p = video.play();
+      if(p && p.catch){
+        p.catch(function(){});
+      }
+    }else{
+      video.pause();
+    }
+    update();
+  };
+
+  audio.onclick = function(){
+    video.muted = !video.muted;
+    update();
+  };
+
+  more.onclick = function(){
+    options.classList.toggle('open');
+  };
+
+  var minimize = button('minimize');
+
+  minimize.onclick = function(){
+    if(player.classList.contains('expanded')){
+      full.click();
+      return;
+    }
+
+    player.classList.toggle('premium-mini');
+
+    minimize.textContent =
+      player.classList.contains('premium-mini')
+      ? '+' : '−';
+  };
+
+  button('close').addEventListener('click',function(){
+    player.classList.remove('premium-mini');
+    options.classList.remove('open');
+    minimize.textContent = '−';
+  });
+
+  var lastTitle = '';
+  var favoriteState = false;
+
+  function update(){
+
+    var title = button('playing').textContent;
+
+    if(title !== lastTitle){
+      lastTitle = title;
+      player.classList.remove('premium-mini');
+      options.classList.remove('open');
+      minimize.textContent = '−';
+    }
+
+    var isYoutube =
+      !youtube.classList.contains('hidden');
+
+    play.classList.toggle(
+      'premium-hidden',isYoutube
+    );
+
+    audio.classList.toggle(
+      'premium-hidden',isYoutube
+    );
+
+    engine.classList.toggle(
+      'premium-hidden',isYoutube
+    );
+
+    track.classList.toggle(
+      'premium-hidden',isYoutube
+    );
+
+    paint(
+      play,
+      video.paused?'play':'pause',
+      video.paused?'Reproduzir':'Pausar'
+    );
+
+    paint(
+      audio,
+      video.muted?'mute':'volume',
+      video.muted?'Ativar som':'Silenciar'
+    );
+
+    var txt = fav.textContent;
+
+    if(txt.indexOf('Favorito') !== -1){
+      favoriteState = txt.indexOf('♥') !== -1;
+    }
+
+    paint(fav,'heart','Favorito');
+
+    fav.style.color = favoriteState
+      ? '#48ff92' : '#f0fff6';
+
+    var heart = fav.querySelector('svg');
+
+    if(heart){
+      heart.setAttribute(
+        'fill',
+        favoriteState?'currentColor':'none'
+      );
+    }
+
+    paint(full,'full','Expandir ou reduzir');
+  }
+
+  fav.addEventListener('click',function(){
+    setTimeout(update,50);
+  });
+
+  video.addEventListener('play',update);
+  video.addEventListener('pause',update);
+  video.addEventListener('volumechange',update);
+
+  document.title = 'STANLEY TV HÍBRIDA V2.1';
+
+  var version = document.querySelector('.brand small');
+
+  if(version){
+    version.textContent = 'HÍBRIDA · V2.1';
+  }
+
+  setInterval(update,500);
+  update();
+
+})();
+</script>
+<!-- FIM PLAYER PREMIUM V2.1 -->
+
 </body>
 </html>
