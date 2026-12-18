@@ -1,22 +1,9 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-17T20:33:59.236222+00:00",
-  "count": 29,
+  "updatedAt": "2026-12-18T05:21:06.800888+00:00",
+  "count": 18,
   "items": [
-    {
-      "id": "esporte-live-6O3QwmpG0ZI",
-      "name": "FC ANDORRA X TENERIFE AO VIVO DO ESTADI NACIONAL D'ANDORRA | COPA DO REI 26/27",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "6O3QwmpG0ZI",
-      "source": "youtube",
-      "channel": "+3 Minutos",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/6O3QwmpG0ZI/hqdefault.jpg",
-      "startedAt": "2026-12-17T17:53:22Z"
-    },
     {
       "id": "esporte-live-yLWzl5MjBXI",
       "name": "Arsenal vs Manchester City LIVE |Premier League Live Match Today | live football updates |watchalong",
@@ -44,147 +31,30 @@
       "startedAt": "2026-12-08T10:20:37Z"
     },
     {
-      "id": "esporte-live-qxu--ytIoTw",
-      "name": "AO VIVO: REAL ÁVILA X REAL MADRID COPA DO REI DIRETO DO ESTÁDIO ADOLFO SUAREZ | NARRAÇÃO",
+      "id": "esporte-live-MY-htluEXeU",
+      "name": "FLAMENGO X PAULISTANO - NBB AO VIVO COM IMAGENS",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "qxu--ytIoTw",
+      "videoId": "MY-htluEXeU",
       "source": "youtube",
-      "channel": "Dibrou Sports Brasil",
-      "modality": "Futebol",
+      "channel": "FEARLESS",
+      "modality": "Basquete",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/qxu--ytIoTw/hqdefault.jpg",
-      "startedAt": "2026-12-17T17:33:57Z"
+      "thumbnail": "https://i.ytimg.com/vi/MY-htluEXeU/hqdefault.jpg",
+      "startedAt": "2026-12-17T23:10:37Z"
     },
     {
-      "id": "esporte-live-lqf2M2lGooI",
-      "name": "REAL ÁVILA VS REAL MADRID! COPA DEL REY MATCH WATCHALONG | FOOTBALL.COM TV LIVE 🔴",
+      "id": "esporte-live-6O7NP0xvXDQ",
+      "name": "🔴 CEARÁ X ABC/UNIÃO AO VIVO | COPA MARIA BONITA 2026 | FUTEBOL FEMININO",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "lqf2M2lGooI",
+      "videoId": "6O7NP0xvXDQ",
       "source": "youtube",
-      "channel": "FootballcomTV",
+      "channel": "Rádio Zona Esportiva",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/lqf2M2lGooI/hqdefault.jpg",
-      "startedAt": "2026-10-19T06:21:15Z"
-    },
-    {
-      "id": "esporte-live-Wmqq2sEOtGw",
-      "name": "✅ REAL ÁVILA vs REAL MADRID [EN VIVO] 🏆 COPA DEL REY - RONDA DE 32",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "Wmqq2sEOtGw",
-      "source": "youtube",
-      "channel": "La Casaca Futbol",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/Wmqq2sEOtGw/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:22:18Z"
-    },
-    {
-      "id": "esporte-live-D96O5vZwf0g",
-      "name": "REAL ÁVILA X REAL MADRID AO VIVO | NARRAÇÃO EM PORTUGUÊS | COPA DO REI",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "D96O5vZwf0g",
-      "source": "youtube",
-      "channel": "MATCHDAY TV",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/D96O5vZwf0g/hqdefault.jpg",
-      "startedAt": "2026-12-17T18:52:41Z"
-    },
-    {
-      "id": "esporte-live-zYkFDW793Yk",
-      "name": "REAL AVILA X REAL MADRID AO VIVO COM IMAGENS | COPA DO REI 2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "zYkFDW793Yk",
-      "source": "youtube",
-      "channel": "Matheus Perverso",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/zYkFDW793Yk/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:57:44Z"
-    },
-    {
-      "id": "esporte-live-Cq2wlkfoNl0",
-      "name": "REAL AVILA X REAL MADRID AO VIVO COM IMAGENS | COPA DO REI 26/27",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "Cq2wlkfoNl0",
-      "source": "youtube",
-      "channel": "Matheus Perverso",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/Cq2wlkfoNl0/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:10:51Z"
-    },
-    {
-      "id": "esporte-live-bh5UzQCn6wA",
-      "name": "REAL AVILA X REAL MADRID AO VIVO COM IMAGENS | COPA DO REI 26/27",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "bh5UzQCn6wA",
-      "source": "youtube",
-      "channel": "Melina Mendes",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/bh5UzQCn6wA/hqdefault.jpg",
-      "startedAt": "2026-12-17T20:20:36Z"
-    },
-    {
-      "id": "esporte-live-E5RCt6xMH-E",
-      "name": "🔴 Real Ávila vs Real Madrid EN VIVO 🏆 Copa del Rey - 16avos",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "E5RCt6xMH-E",
-      "source": "youtube",
-      "channel": "NOTICIAS DEL VERDE TV",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/E5RCt6xMH-E/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:15:28Z"
-    },
-    {
-      "id": "esporte-live-SAGYiu1lcfU",
-      "name": "🔴 REAL ÁVILA X REAL MADRID | AO VIVO | COPA DO REI | JOGO AO VIVO COM IMAGENS DO ADOLFO SUÁREZ",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "SAGYiu1lcfU",
-      "source": "youtube",
-      "channel": "Na Rede Oficial",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/SAGYiu1lcfU/hqdefault.jpg",
-      "startedAt": "2026-12-17T17:45:26Z"
-    },
-    {
-      "id": "esporte-live-wJ4Z2CA1X70",
-      "name": "AO VIVO: REAL ÁVILA x REAL MADRID | COPA DO REI 2026/27 | DIRETO DO ESTÁDIO ADOLFO SUÁREZ",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "wJ4Z2CA1X70",
-      "source": "youtube",
-      "channel": "O Tikitaka Sports",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/wJ4Z2CA1X70/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:31:02Z"
-    },
-    {
-      "id": "esporte-live-aNnNX-QPXII",
-      "name": "Resultado do jogo do bicho ao vivo - PTV 16:20 - 17/12/2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "aNnNX-QPXII",
-      "source": "youtube",
-      "channel": "Palpites do Xerifão jb",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/aNnNX-QPXII/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:10:04Z"
+      "thumbnail": "https://i.ytimg.com/vi/6O7NP0xvXDQ/hqdefault.jpg",
+      "startedAt": "2026-12-17T22:59:12Z"
     },
     {
       "id": "esporte-live-YBdHZK3o34o",
@@ -198,32 +68,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/YBdHZK3o34o/hqdefault.jpg",
       "startedAt": "2026-12-09T17:10:28Z"
-    },
-    {
-      "id": "esporte-live-hNwQ_bQS-zE",
-      "name": "🔴AO VIVO: LEIRIA VS PORTO | TAÇA DE PORTUGAL 2026/27 | JOGO DE HOJE SIMULAÇÃO",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "hNwQ_bQS-zE",
-      "source": "youtube",
-      "channel": "Torcida Gamers",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/hNwQ_bQS-zE/hqdefault.jpg",
-      "startedAt": "2026-12-17T18:55:14Z"
-    },
-    {
-      "id": "esporte-live-tYCw64-SQZA",
-      "name": "AO VIVO | ARENA IRANZIN X VENTUROSO - QUARTAS DE FINAL - COPÃO DA LIGA ITAPIPOQUENSE 2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "tYCw64-SQZA",
-      "source": "youtube",
-      "channel": "Tv_amigos do ts divulgação",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/tYCw64-SQZA/hqdefault.jpg",
-      "startedAt": "2026-12-17T19:47:23Z"
     },
     {
       "id": "esporte-live-kJJfmkRf2wg",
@@ -265,6 +109,45 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
+      "id": "esporte-live-jFR_NvUEa1s",
+      "name": "⚽2ª Copa de Futebol Society de Rosário Oeste - MT (Dia 04 - 17/12/2026)",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "jFR_NvUEa1s",
+      "source": "youtube",
+      "channel": "CONEXÃO ESPORTIVA MT",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/jFR_NvUEa1s/hqdefault.jpg",
+      "startedAt": "2026-12-17T23:09:48Z"
+    },
+    {
+      "id": "esporte-live-iGDsDEUhMAk",
+      "name": "🚨 PLANTÃO URGENTE! CHEGADA DE GABIGOL NO FLAMENGO! ACABOU DE ACERTAR! JOGADOR CHEGANDO DE GRAÇA! E+",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "iGDsDEUhMAk",
+      "source": "youtube",
+      "channel": "Central FLA",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/iGDsDEUhMAk/hqdefault.jpg",
+      "startedAt": "2026-12-17T22:30:23Z"
+    },
+    {
+      "id": "esporte-live--dZ4lyH9Qk4",
+      "name": "FUTEFOZ 3ª EDIÇÃO | Futebol 100% beneficente",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "-dZ4lyH9Qk4",
+      "source": "youtube",
+      "channel": "Foz FC TV Joog",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/-dZ4lyH9Qk4/hqdefault.jpg",
+      "startedAt": "2026-12-17T22:39:06Z"
+    },
+    {
       "id": "esporte-live-xIGazTP_UvU",
       "name": "24/7 CRAZIEST NBA Moments Livestream - HoopFlix TV - With Live Chat",
       "category": "Programas Esportivos",
@@ -276,19 +159,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/xIGazTP_UvU/hqdefault.jpg",
       "startedAt": "2025-12-15T03:37:41Z"
-    },
-    {
-      "id": "esporte-live-XhTO8yH401s",
-      "name": "🔴 REAL ÁVILA X REAL MADRID AO VIVO | COPA DO REI 2026/27 | IFTV SPORTS",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "XhTO8yH401s",
-      "source": "youtube",
-      "channel": "IFTV SPORTS",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/XhTO8yH401s/hqdefault.jpg",
-      "startedAt": "2026-12-17T18:42:42Z"
     },
     {
       "id": "esporte-live-odM5RtzPBLU",
@@ -304,30 +174,17 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
-      "id": "esporte-live-WuHyym2AMeA",
-      "name": "🐓🐺 NOVELA CAETANO VAI TER FINAL FELIZ? | CRIA DO CRUZEIRO PODE PARAR NO PALMEIRAS",
+      "id": "esporte-live-NRvGqpq699c",
+      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "WuHyym2AMeA",
+      "videoId": "NRvGqpq699c",
       "source": "youtube",
-      "channel": "O TEMPO",
+      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/WuHyym2AMeA/hqdefault.jpg",
-      "startedAt": "2026-12-17T20:03:00Z"
-    },
-    {
-      "id": "esporte-live-ASvvR8WyIjs",
-      "name": "🐓🐺 NOVELA CAETANO VAI TER FINAL FELIZ? | CRIA DO CRUZEIRO PODE PARAR NO PALMEIRAS",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "ASvvR8WyIjs",
-      "source": "youtube",
-      "channel": "O TEMPO Sports",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/ASvvR8WyIjs/hqdefault.jpg",
-      "startedAt": "2026-12-17T20:03:01Z"
+      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
+      "startedAt": "2026-09-18T11:03:24Z"
     },
     {
       "id": "esporte-live-03ZNQ6ET_Bg",
@@ -343,19 +200,6 @@
       "startedAt": "2026-11-29T13:00:09Z"
     },
     {
-      "id": "esporte-live-mup_Hy4Zbio",
-      "name": "🔴 FUTSAL AO VIVO COM IMAGENS | TARDE DE DECISÕES E SEMIFINAL | 5 JOGOS | SPORTS SHOW",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "mup_Hy4Zbio",
-      "source": "youtube",
-      "channel": "Sports Show",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/mup_Hy4Zbio/hqdefault.jpg",
-      "startedAt": "2026-12-17T16:29:37Z"
-    },
-    {
       "id": "esporte-live-WLQ-9AQfxro",
       "name": "CVLLP (Clube de Voo Livre do Litoral Paulista) Moro do Itararé, São Vicente e Santos ao vivo Web Cam",
       "category": "Programas Esportivos",
@@ -367,6 +211,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/WLQ-9AQfxro/hqdefault.jpg",
       "startedAt": "2026-10-30T20:15:57Z"
+    },
+    {
+      "id": "esporte-live-u8f9vXzqtRA",
+      "name": "Porto de Santos, Monte Serrat, Terminal de Cruzeiros, Navios, Centro, Túnel Novo e Santuário 360º",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "u8f9vXzqtRA",
+      "source": "youtube",
+      "channel": "Surfistafotografo",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/u8f9vXzqtRA/hqdefault.jpg",
+      "startedAt": "2026-10-26T23:50:41Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
