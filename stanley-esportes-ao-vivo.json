@@ -1,9 +1,35 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-18T05:21:06.800888+00:00",
-  "count": 18,
+  "updatedAt": "2026-12-18T15:00:16.265219+00:00",
+  "count": 27,
   "items": [
+    {
+      "id": "esporte-live-KZhbVdwsVZE",
+      "name": "FC LUANDA X BRAVOS DO MAQUIS AO VIVO DO FRANÇA N'DALU | GIRABOLA - CAMPEONATO ANGOLANO 26/27",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "KZhbVdwsVZE",
+      "source": "youtube",
+      "channel": "+3 Minutos",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/KZhbVdwsVZE/hqdefault.jpg",
+      "startedAt": "2026-12-18T14:23:43Z"
+    },
+    {
+      "id": "esporte-live-PAQpXBpFuog",
+      "name": "JOGO ABERTO BA - 18/12/2026 | FUTEBOL É PRA QUEM ENTENDE!",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "PAQpXBpFuog",
+      "source": "youtube",
+      "channel": "Band Bahia Oficial",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/PAQpXBpFuog/hqdefault.jpg",
+      "startedAt": "2026-12-18T14:57:15Z"
+    },
     {
       "id": "esporte-live-yLWzl5MjBXI",
       "name": "Arsenal vs Manchester City LIVE |Premier League Live Match Today | live football updates |watchalong",
@@ -31,30 +57,56 @@
       "startedAt": "2026-12-08T10:20:37Z"
     },
     {
-      "id": "esporte-live-MY-htluEXeU",
-      "name": "FLAMENGO X PAULISTANO - NBB AO VIVO COM IMAGENS",
+      "id": "esporte-live-br9QExwO4OY",
+      "name": "RÁDIO ENERGIA 97FM APRESENTA: TEMPO DE JOGO | 18/12/2026",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "MY-htluEXeU",
+      "videoId": "br9QExwO4OY",
       "source": "youtube",
-      "channel": "FEARLESS",
-      "modality": "Basquete",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/MY-htluEXeU/hqdefault.jpg",
-      "startedAt": "2026-12-17T23:10:37Z"
-    },
-    {
-      "id": "esporte-live-6O7NP0xvXDQ",
-      "name": "🔴 CEARÁ X ABC/UNIÃO AO VIVO | COPA MARIA BONITA 2026 | FUTEBOL FEMININO",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "6O7NP0xvXDQ",
-      "source": "youtube",
-      "channel": "Rádio Zona Esportiva",
+      "channel": "Energia 97 FM",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/6O7NP0xvXDQ/hqdefault.jpg",
-      "startedAt": "2026-12-17T22:59:12Z"
+      "thumbnail": "https://i.ytimg.com/vi/br9QExwO4OY/hqdefault.jpg",
+      "startedAt": "2026-12-18T14:55:25Z"
+    },
+    {
+      "id": "esporte-live-5HfS0vTpTHU",
+      "name": "Aliança x São José do Inhacorá e Sarandi x Asesp - Copa Brasileira Sub-11 de Futsal",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "5HfS0vTpTHU",
+      "source": "youtube",
+      "channel": "Invadindo a Área",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/5HfS0vTpTHU/hqdefault.jpg",
+      "startedAt": "2026-12-18T13:09:37Z"
+    },
+    {
+      "id": "esporte-live-dyOdOdZEsOQ",
+      "name": "Resultado do jogo do bicho ao vivo - PTM 11:20 - 18/12/2026",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "dyOdOdZEsOQ",
+      "source": "youtube",
+      "channel": "Palpites do Xerifão jb",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/dyOdOdZEsOQ/hqdefault.jpg",
+      "startedAt": "2026-12-18T14:09:03Z"
+    },
+    {
+      "id": "esporte-live-iJZL3_ZW7kc",
+      "name": "RESULTADO AO VIVO JOGO DO BICHO PTM RIO 11:20 18/12/26",
+      "category": "Jogos ao Vivo",
+      "type": "youtube",
+      "videoId": "iJZL3_ZW7kc",
+      "source": "youtube",
+      "channel": "SANTOS JB",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/iJZL3_ZW7kc/hqdefault.jpg",
+      "startedAt": "2026-12-18T13:57:20Z"
     },
     {
       "id": "esporte-live-YBdHZK3o34o",
@@ -96,6 +148,32 @@
       "startedAt": "2026-11-19T11:33:13Z"
     },
     {
+      "id": "esporte-live-6UQGUfJe0zU",
+      "name": "2ª Copa Nacional Quilombola de Futebol | Masculino e Feminino  | CAMPO 1 | AO VIVO",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "6UQGUfJe0zU",
+      "source": "youtube",
+      "channel": "BIG-GI SEU EVENTO AQUI",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/6UQGUfJe0zU/hqdefault.jpg",
+      "startedAt": "2026-12-18T10:39:42Z"
+    },
+    {
+      "id": "esporte-live-vXq7_Iv4Kws",
+      "name": "2ª Copa Nacional Quilombola de Futebol | Masculino e Feminino | CAMPO 2  | AO VIVO",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "vXq7_Iv4Kws",
+      "source": "youtube",
+      "channel": "BIG-GI SEU EVENTO AQUI",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/vXq7_Iv4Kws/hqdefault.jpg",
+      "startedAt": "2026-12-18T10:38:41Z"
+    },
+    {
       "id": "esporte-live-7ZuJ3NrGrHY",
       "name": "2026-27 NBA Live Scoreboard Emirates NBA Cup 2026",
       "category": "Programas Esportivos",
@@ -107,19 +185,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/7ZuJ3NrGrHY/hqdefault.jpg",
       "startedAt": "2026-11-09T16:03:18Z"
-    },
-    {
-      "id": "esporte-live-jFR_NvUEa1s",
-      "name": "⚽2ª Copa de Futebol Society de Rosário Oeste - MT (Dia 04 - 17/12/2026)",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "jFR_NvUEa1s",
-      "source": "youtube",
-      "channel": "CONEXÃO ESPORTIVA MT",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/jFR_NvUEa1s/hqdefault.jpg",
-      "startedAt": "2026-12-17T23:09:48Z"
     },
     {
       "id": "esporte-live-iGDsDEUhMAk",
@@ -135,17 +200,17 @@
       "startedAt": "2026-12-17T22:30:23Z"
     },
     {
-      "id": "esporte-live--dZ4lyH9Qk4",
-      "name": "FUTEFOZ 3ª EDIÇÃO | Futebol 100% beneficente",
+      "id": "esporte-live-lqf2M2lGooI",
+      "name": "WHO WILL WIN THE COPA DEL REY? | 🎙️SARA PORARIA | 🔴 FOOTBALL.COM TV LIVE",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "-dZ4lyH9Qk4",
+      "videoId": "lqf2M2lGooI",
       "source": "youtube",
-      "channel": "Foz FC TV Joog",
+      "channel": "FootballcomTV",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/-dZ4lyH9Qk4/hqdefault.jpg",
-      "startedAt": "2026-12-17T22:39:06Z"
+      "thumbnail": "https://i.ytimg.com/vi/lqf2M2lGooI/hqdefault.jpg",
+      "startedAt": "2026-10-19T06:21:15Z"
     },
     {
       "id": "esporte-live-xIGazTP_UvU",
@@ -174,6 +239,45 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
+      "id": "esporte-live-DcfKAAs4R7g",
+      "name": "CRUZEIRO PERDE JOIAS OU GANHA COM VENDAS? GALO SOB PRESSÃO POR CAETANO | RESENHA O TEMPO SPORTS🔴",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "DcfKAAs4R7g",
+      "source": "youtube",
+      "channel": "O TEMPO",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/DcfKAAs4R7g/hqdefault.jpg",
+      "startedAt": "2026-12-18T13:55:59Z"
+    },
+    {
+      "id": "esporte-live-JRrniozDoJA",
+      "name": "GALO VIVE PRESSÃO POR RODRIGO CAETANO + CRUZEIRO COM PROPOSTAS | RESENHA O TEMPO SPORTS🔴",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "JRrniozDoJA",
+      "source": "youtube",
+      "channel": "O TEMPO Sports",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/JRrniozDoJA/hqdefault.jpg",
+      "startedAt": "2026-12-18T13:56:00Z"
+    },
+    {
+      "id": "esporte-live-tJTk1dRqGZg",
+      "name": "ESPORTE SEM FIRULA - 18/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "tJTk1dRqGZg",
+      "source": "youtube",
+      "channel": "Oeste Esporte",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/tJTk1dRqGZg/hqdefault.jpg",
+      "startedAt": "2026-12-18T14:53:44Z"
+    },
+    {
       "id": "esporte-live-NRvGqpq699c",
       "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
       "category": "Programas Esportivos",
@@ -198,6 +302,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
+    },
+    {
+      "id": "esporte-live-jqrDWlH96VU",
+      "name": "AO VIVO- ONZE EM CAMPO CRUZEIRO DE OLHO NO MINEIRO 2027/ GALO PODE PERDER ZAGUEIRO E GANHAR DIRETOR",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "jqrDWlH96VU",
+      "source": "youtube",
+      "channel": "Rádio Fã 91.7",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/jqrDWlH96VU/hqdefault.jpg",
+      "startedAt": "2026-12-18T13:58:27Z"
     },
     {
       "id": "esporte-live-WLQ-9AQfxro",
