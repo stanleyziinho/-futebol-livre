@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-17T18:02:32.042032+00:00",
+  "updatedAt": "2026-12-18T17:52:23.060546+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6473,
+  "count": 6476,
   "items": [
+    {
+      "id": "comedy-ZnjteFduhFQ",
+      "name": "Humor de hoje #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TãNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "ZnjteFduhFQ",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZnjteFduhFQ/hqdefault.jpg",
+      "publishedAt": "2026-12-18T13:00:26Z"
+    },
+    {
+      "id": "comedy-JIp8_j-NeZM",
+      "name": "Passagem | Fantasmas",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "JIp8_j-NeZM",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q2eWVtU7yZfxOPqjHUwkSxe",
+          "name": "Fantasmas No Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/JIp8_j-NeZM/hqdefault.jpg",
+      "publishedAt": "2026-12-18T00:00:29Z"
+    },
+    {
+      "id": "comedy-GQdbF3uHh2A",
+      "name": "Tio Mike | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "GQdbF3uHh2A",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/GQdbF3uHh2A/hqdefault.jpg",
+      "publishedAt": "2026-12-17T21:00:44Z"
+    },
     {
       "id": "comedy-WO9ytMdUq2c",
       "name": "Doente | Família do Zaralho",
