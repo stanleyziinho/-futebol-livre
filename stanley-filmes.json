@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-17T17:15:24.333505+00:00",
+  "updatedAt": "2026-12-18T16:50:41.334565+00:00",
   "count": 206,
   "items": [
+    {
+      "id": "adrenalina-a_-NEkY94-U",
+      "name": "A Espiã Vermelha com JUDI DENCH - Filme Completo Dublado - Filme de Drama | Sessão Adrenalina Pura+",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "a_-NEkY94-U",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/a_-NEkY94-U/hqdefault.jpg",
+      "durationSeconds": 6042,
+      "publishedAt": "2026-12-17T22:00:08Z"
+    },
     {
       "id": "adrenalina-1srz5Hh7Gr0",
       "name": "Caçada Selvagem - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
@@ -124,18 +136,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0IGuWkQg7t4/hqdefault.jpg",
       "durationSeconds": 5336,
       "publishedAt": "2026-11-24T22:00:10Z"
-    },
-    {
-      "id": "adrenalina-7To0E4Zed9A",
-      "name": "Até o Limite com MEL GIBSON - Filme Completo Dublado - Filme de Ação | Sessão Adrenalina Pura+",
-      "category": "Filmes",
-      "type": "youtube",
-      "videoId": "7To0E4Zed9A",
-      "source": "youtube",
-      "channel": "Adrenalina Pura TV BR",
-      "thumbnail": "https://i.ytimg.com/vi/7To0E4Zed9A/hqdefault.jpg",
-      "durationSeconds": 6254,
-      "publishedAt": "2026-11-19T22:00:07Z"
     },
     {
       "id": "adrenalina-nw9fU3gzWVM",
