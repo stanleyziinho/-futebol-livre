@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:04:38.737203+00:00",
+  "updatedAt": "2026-12-18T17:53:54.605124+00:00",
   "count": 77,
   "items": [
+    {
+      "id": "infantil-6sF7bdqNJQI",
+      "name": "Dedos Grudentos / Beisebol do Swarm | Episódio completo | Homem de Ferro e seus Amigos Incríveis",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "6sF7bdqNJQI",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-18T03:00:12Z"
+    },
     {
       "id": "infantil-ab_WcdWEYcA",
       "name": "Modo férias: ativado 😎 | Cartoon Network Brasil",
@@ -762,16 +772,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-17T19:24:24Z"
-    },
-    {
-      "id": "infantil-PcgHS-g8yZg",
-      "name": "Cavalo Novo na Área / O Monstro Esmeralda | Episódio Completo | Princesinha Sofia: Realeza Mágica",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "PcgHS-g8yZg",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-12T03:00:13Z"
     }
   ]
 }
