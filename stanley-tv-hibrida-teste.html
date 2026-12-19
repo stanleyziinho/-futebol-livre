@@ -619,10 +619,34 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
   let esportesAutomaticos = [];
   let comedyAutomaticos = [];
   let infantilAutomaticos = [];
+  let fastChannels = [];
+  // Catalogo gratuito curado: somente players oficiais (nenhum proxy ou retransmissao).
+  function readFastChannels(doc) {
+    const list = Array.isArray(doc.fastChannels) ? doc.fastChannels : [];
+    const allowedEmbeds = [
+      'https://culturaplay.tvcultura.com.br/embeds/13643-01-tv-cultura-ao-vivo/embed',
+      'https://www.camara.leg.br/tv/aovivo/embed',
+      'https://www.amazonsat.com/channels/9/embed'
+    ];
+    const ids = new Set(), sources = new Set();
+    return list.filter(c => {
+      if (!c || typeof c.name !== 'string' || !c.name.trim() || !/^fast-[a-z0-9-]+$/.test(c.id || '')) return false;
+      const key = c.type === 'youtube' && /^[A-Za-z0-9_-]{11}$/.test(c.videoId || '') ? 'yt:' + c.videoId : c.type === 'embed' && allowedEmbeds.includes(c.embedUrl) ? c.embedUrl : '';
+      if (!key || ids.has(c.id) || sources.has(key)) return false;
+      ids.add(c.id); sources.add(key); return true;
+    }).map(c => ({id:c.id, name:c.name, category:groups.includes(c.category)?c.category:'TV ao vivo', type:c.type, source:c.type==='youtube'?'youtube':'fast', videoId:c.videoId, embedUrl:c.embedUrl, fast:true, fastOnly:c.onlyFast===true}));
+  }
+  function fastList() { return items().filter(c => c.fast); }
   function items() {
     const manuais = saved.items.filter(x => x && x.type === 'youtube' && x.videoId && !fixed.some(f => f.videoId === x.videoId));
     const idsExistentes = new Set([...fixed.map(x => x.videoId).filter(Boolean), ...manuais.map(x => x.videoId).filter(Boolean)]);
-    return [...fixed, ...manuais, ...filmesAutomaticos.filter(x => !idsExistentes.has(x.videoId)), ...esportesAutomaticos.filter(x => !idsExistentes.has(x.videoId) && !filmesAutomaticos.some(f => f.videoId === x.videoId)), ...comedyAutomaticos.filter(x => !idsExistentes.has(x.videoId) && !filmesAutomaticos.some(f => f.videoId === x.videoId) && !esportesAutomaticos.some(e => e.videoId === x.videoId)), ...infantilAutomaticos.filter(x => !idsExistentes.has(x.videoId) && !filmesAutomaticos.some(f => f.videoId === x.videoId) && !esportesAutomaticos.some(e => e.videoId === x.videoId) && !comedyAutomaticos.some(c => c.videoId === x.videoId)), ...iptv.filter(x => !fixed.some(f => f.type === 'hls' && (f.urls || []).includes(x.url)))];
+    const base = [...fixed, ...manuais, ...filmesAutomaticos.filter(x => !idsExistentes.has(x.videoId)), ...esportesAutomaticos.filter(x => !idsExistentes.has(x.videoId) && !filmesAutomaticos.some(f => f.videoId === x.videoId)), ...comedyAutomaticos.filter(x => !idsExistentes.has(x.videoId) && !filmesAutomaticos.some(f => f.videoId === x.videoId) && !esportesAutomaticos.some(e => e.videoId === x.videoId)), ...infantilAutomaticos.filter(x => !idsExistentes.has(x.videoId) && !filmesAutomaticos.some(f => f.videoId === x.videoId) && !esportesAutomaticos.some(e => e.videoId === x.videoId) && !comedyAutomaticos.some(c => c.videoId === x.videoId)), ...iptv.filter(x => !fixed.some(f => f.type === 'hls' && (f.urls || []).includes(x.url)))];
+    // Preserva IDs, categorias e favoritos quando o mesmo video ja existe.
+    const merged = base.map(c => {
+      const match = c.videoId && fastChannels.find(f => f.type === 'youtube' && f.videoId === c.videoId);
+      return match ? Object.assign({}, c, {fast:true, fastCategory:match.category}) : c;
+    });
+    return merged.concat(fastChannels.filter(f => !merged.some(c => c.id === f.id || (f.videoId && c.videoId === f.videoId))));
   }
   async function carregarFilmesAutomaticos() {
     try {
@@ -728,8 +752,12 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       if (category === 'Favoritos' && !saved.favs.includes(c.id)) return false;
       if (category === 'Destaques' && !['monica', 'bob-esponja', 'amazon'].includes(c.id)) return false;
       if (category !== 'Destaques' && category !== 'Favoritos') {
-        if (section !== 'all' && c.source !== section) return false;
-        if (sub !== 'Todos' && c.category !== sub) return false;
+        if (section === 'fast') {
+          if (!c.fast || (sub !== 'Todos' && (c.fastCategory || c.category) !== sub)) return false;
+        } else {
+          if (c.fastOnly || (section !== 'all' && c.source !== section)) return false;
+          if (sub !== 'Todos' && c.category !== sub) return false;
+        }
       }
       return !q || norm(c.name).includes(q);
     });
@@ -789,6 +817,17 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     const div = document.createElement('div');
     div.className = 'sep';
     menu.append(div);
+    const fastBtn = makeButton('📡 STANLEY FAST TV', () => setView('fast', 'Todos'), 'parent' + (category === 'Lista' && section === 'fast' ? ' active' : ''));
+    fastBtn.dataset.fastKey = 'fast-menu';
+    menu.append(fastBtn);
+    if (section === 'fast' && category === 'Lista') {
+      const cats = ['Todos'].concat(groups.filter(cat => fastList().some(c => (c.fastCategory || c.category) === cat)));
+      cats.forEach(cat => {
+        const b = makeButton(cat === 'Todos' ? 'Todos os canais gratuitos' : cat, () => setView('fast', cat), 'child' + (sub === cat ? ' active' : ''));
+        b.dataset.fastKey = 'fast-category-' + cat;
+        menu.append(b);
+      });
+    }
     botaoPai('📺 IPTV', 'iptv');
     if (menusAbertos.iptv) {
       botaoFilho('Todos os canais', 'iptv', 'Todos');
@@ -817,23 +856,31 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     menu.append(makeButton('▦ Todos os conteúdos', () => setView('all', 'Todos'), section === 'all' && category === 'Lista' ? 'active' : ''));
   }
   function thumb(c) {
-    return c.type === 'youtube' ? 'https://i.ytimg.com/vi/' + encodeURIComponent(c.videoId) + '/hqdefault.jpg' : valid(c.logo);
+    return c.type === 'youtube' ? 'https://i.ytimg.com/vi/' + encodeURIComponent(c.videoId) + '/hqdefault.jpg' : c.logo ? valid(c.logo) : '';
   }
   function render() {
     renderMenu();
     shown = findList();
-    const title = category === 'Destaques' ? 'Destaques' : category === 'Favoritos' ? 'Favoritos' : (section === 'youtube' ? 'YouTube' : section === 'iptv' ? 'IPTV' : 'Todos') + (sub !== 'Todos' ? ' · ' + sub : '');
+    const title = category === 'Destaques' ? 'Destaques' : category === 'Favoritos' ? 'Favoritos' : (section === 'fast' ? 'STANLEY FAST TV' : section === 'youtube' ? 'YouTube' : section === 'iptv' ? 'IPTV' : 'Todos') + (sub !== 'Todos' ? ' · ' + sub : '');
     $('heading').textContent = title;
     $('count').textContent = shown.length + ' conteúdos';
     $('popular').classList.toggle('active', category !== 'Favoritos');
     $('favoritesTab').classList.toggle('active', category === 'Favoritos');
     const grid = $('cards');
+    grid.classList.toggle('fast-grid', section === 'fast' && category === 'Lista');
     grid.replaceChildren();
+    if (section === 'fast' && category === 'Lista' && !shown.length) {
+      const empty = document.createElement('p');
+      empty.className = 'status';
+      empty.textContent = query ? 'Nenhum canal gratuito encontrado.' : 'Catálogo gratuito indisponível. Use Atualizar IPTV para tentar novamente.';
+      grid.append(empty);
+    }
     const frag = document.createDocumentFragment();
     for (const c of shown.slice(0, limit)) {
       var _c$urls, _c$urls2;
       const b = makeButton('', () => play(c), 'card' + ((current === null || current === void 0 ? void 0 : current.id) === c.id ? ' selected' : ''));
       b.setAttribute('aria-label', 'Assistir ' + c.name);
+      if (c.fast) { b.classList.add('fast-card'); b.dataset.fastKey = 'fast-card-' + c.id; }
       const cv = document.createElement('div');
       cv.className = 'cover';
       const pic = thumb(c);
@@ -848,17 +895,17 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
           img.remove();
           cv.append(Object.assign(document.createElement('span'), {
             className: 'fallback',
-            textContent: '▣'
+            textContent: c.fast ? c.name.slice(0,2).toUpperCase() : '▣'
           }));
         };
         cv.append(img);
       } else cv.append(Object.assign(document.createElement('span'), {
         className: 'fallback',
-        textContent: '▣'
+        textContent: c.fast ? c.name.slice(0,2).toUpperCase() : '▣'
       }));
       const tag = document.createElement('span');
       tag.className = 'tag';
-      tag.textContent = c.type === 'youtube' ? 'YouTube' : 'IPTV';
+      tag.textContent = c.fast ? 'GRÁTIS' : c.type === 'youtube' ? 'YouTube' : 'IPTV';
       cv.append(tag);
       if (c.type === 'hls' && (_c$urls = c.urls) !== null && _c$urls !== void 0 && _c$urls.every(u => {
         var _failures$u;
@@ -929,11 +976,20 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     current = c;
     $('shell').classList.add('mini-on');
     $('playing').textContent = c.name;
-    $('playerSub').textContent = c.category + (c.type === 'youtube' ? ' · YouTube' : ' · IPTV');
-    $('liveBadge').textContent = c.type === 'youtube' ? 'VÍDEO' : 'AO VIVO';
+    $('playerSub').textContent = c.category + (c.fast ? ' · FAST TV' : c.type === 'youtube' ? ' · YouTube' : ' · IPTV');
+    $('liveBadge').textContent = c.fast ? 'TV' : c.type === 'youtube' ? 'VÍDEO' : 'AO VIVO';
     $('favorite').textContent = saved.favs.includes(c.id) ? '♥ Favorito' : '♡ Favorito';
     render();
+    if (c.type === 'embed') {
+      $('youtube').title = 'Player oficial de ' + c.name;
+      $('youtube').classList.remove('hidden');
+      $('youtube').src = c.embedUrl;
+      $('notice').classList.add('hidden');
+      diagnostic('Player oficial incorporado. Se necessário, pressione Play no próprio vídeo.');
+      return;
+    }
     if (c.type === 'youtube') {
+      $('youtube').title = 'Player oficial do YouTube';
       $('youtube').classList.remove('hidden');
       $('youtube').src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.videoId) + '?playsinline=1&rel=0&autoplay=1';
       $('notice').classList.add('hidden');
@@ -1132,6 +1188,8 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       if (!resp.ok) throw Error('HTTP ' + resp.status);
       const doc = await resp.json();
       if (!Array.isArray(doc.playlists)) throw Error('Catálogo inválido');
+      fastChannels = readFastChannels(doc);
+      render();
       const records = [];
       let failCount = 0;
       for (const p of doc.playlists) {
@@ -1475,6 +1533,7 @@ function criarCardHome(c) {
     b.classList.add('selected');
   }
 
+  if (c.fast) { b.classList.add('fast-card'); b.dataset.fastKey = 'fast-card-' + c.id; }
   var cv = document.createElement('div');
   cv.className = 'cover';
 
@@ -1483,7 +1542,7 @@ function criarCardHome(c) {
   function fallback(){
     var f = document.createElement('span');
     f.className = 'fallback';
-    f.textContent = '▶';
+    f.textContent = c.fast ? c.name.slice(0,2).toUpperCase() : '▶';
     cv.appendChild(f);
   }
 
@@ -1509,7 +1568,7 @@ function criarCardHome(c) {
 
   var tag = document.createElement('span');
   tag.className = 'tag';
-  tag.textContent = c.type === 'youtube'
+  tag.textContent = c.fast ? 'GRÁTIS' : c.type === 'youtube'
     ? 'YouTube' : 'IPTV';
 
   cv.appendChild(tag);
@@ -1568,6 +1627,7 @@ render = function(){
     category === 'Lista';
 
   grid.classList.toggle('home-grid', inicio);
+  if (inicio) grid.classList.remove('fast-grid');
 
   homeBtn.classList.toggle('active', inicio);
 
@@ -1620,6 +1680,8 @@ render = function(){
     }
   );
 
+  secaoHome('STANLEY FAST TV', todos.filter(function(c){ return c.fast; }), function(){ setView('fast','Todos'); });
+
   var categorias = [
     'Jogos ao Vivo',
     'TV ao vivo',
@@ -1642,7 +1704,7 @@ render = function(){
   categorias.forEach(function(cat){
 
     var lista = todos.filter(function(c){
-      return c.category === cat;
+      return !c.fastOnly && c.category === cat;
     });
 
     secaoHome(cat, lista, function(){
@@ -1672,6 +1734,19 @@ $('search').oninput = function(e){
   render();
 };
 
+// Mantem o foco do controle remoto quando o catalogo FAST redesenha.
+var renderFastBase = render;
+render = function(){
+  var active = document.activeElement;
+  var key = active && active.getAttribute('data-fast-key');
+  renderFastBase();
+  if (key && !document.documentElement.contains(active)) {
+    var buttons = document.querySelectorAll('[data-fast-key]');
+    for (var i=0;i<buttons.length;i++) {
+      if (buttons[i].getAttribute('data-fast-key') === key) { buttons[i].focus(); break; }
+    }
+  }
+};
 // FIM STANLEY TV HIBRIDA V2.0
 
   render();
@@ -2035,12 +2110,12 @@ $('search').oninput = function(e){
   video.addEventListener('pause',update);
   video.addEventListener('volumechange',update);
 
-  document.title = 'STANLEY TV HÍBRIDA V2.1';
+  document.title = 'STANLEY TV HÍBRIDA V2.2';
 
   var version = document.querySelector('.brand small');
 
   if(version){
-    version.textContent = 'HÍBRIDA · V2.1';
+    version.textContent = 'HÍBRIDA · V2.2';
   }
 
   setInterval(update,500);
@@ -2049,6 +2124,14 @@ $('search').oninput = function(e){
 })();
 </script>
 <!-- FIM PLAYER PREMIUM V2.1 -->
+<style>
+.fast-grid .cover,.home-row .fast-card .cover {aspect-ratio:16/9;background:linear-gradient(135deg,#164933,#071611);}
+.fast-card .fallback {font-size:clamp(22px,4vw,42px);font-weight:900;letter-spacing:1px;color:#c5ffdb;}
+.fast-card .tag {color:#c5ffdb;border-color:#33b87c;background:#09251ae8;}
+.fast-card .name {white-space:normal;}
+.fast-grid > .status {grid-column:1/-1;}
+@supports not (aspect-ratio:16/9){.fast-grid .cover,.home-row .fast-card .cover{height:115px;}}
+</style>
 
 </body>
 </html>
