@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#07120d">
-<title>STANLEY TV HÍBRIDA V1.6 | Catálogo Premium</title>
+<title>STANLEY TV HÍBRIDA V2.5 | Guia Esportivo</title>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#070e0c;--panel:#0d1c16;--accent:#24e99b;--text:#f4fff9;--muted:#a5bfb0;--line:#2a4f3e}
@@ -766,7 +766,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       const dados=await resposta.json();
       if(!Array.isArray(dados.items))throw Error('Catálogo esportivo inválido');
       sportsSnapshot=dados.updatedAt||null;
-      sportsNetworkMeta=(Array.isArray(dados.officialChannels)?dados.officialChannels:[]).filter(x=>x&&networkById(x.id)&&networkById(x.id).channelId===x.channelId).map(x=>({id:x.id,queryOk:x.queryOk===true,logo:networkLogo(x.logo)}));
+      sportsNetworkMeta=(Array.isArray(dados.officialChannels)?dados.officialChannels:[]).filter(x=>x&&networkById(x.id)&&networkById(x.id).channelId===x.channelId).map(x=>({id:x.id,queryOk:x.queryOk===true,scheduleQueryOk:x.scheduleQueryOk===true,logo:networkLogo(x.logo)}));
       const seen=new Set();
       esportesAutomaticos=dados.items.filter(x=>{
         if(!x||typeof x.name!=='string'||!x.name.trim()||!/^[a-zA-Z0-9_-]{11}$/.test(x.videoId||'')||seen.has(x.videoId))return false;
@@ -775,6 +775,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
         const network=networkByChannel(x.channelId);
         return {id:x.id||'esporte-live-'+x.videoId,name:x.name,category:x.category==='Jogos ao Vivo'?'Jogos ao Vivo':'Programas Esportivos',type:'youtube',videoId:x.videoId,source:'youtube',liveStatus:'live',networkId:network?network.id:'',networkName:network?network.name:''};
       });
+      sportsGuide=guideParse(dados);guideVersion=Array.isArray(dados.schedule)?4:3;
       sportsLoadState='ready';
       render();
       console.log('STANLEY SPORTS: '+esportesAutomaticos.length+' transmissões carregadas.');
@@ -885,7 +886,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     }
     botaoPai('⚽ Esportes', 'esportes');
     if (menusAbertos.esportes) {
-      const networkMenu=makeButton('Canais Esportivos',()=>{query='';$('search').value='';setView('sports-networks','Todos');},'child'+(category==='Lista'&&(section==='sports-networks'||section==='sports-network')?' active':''));
+      const networkMenu=makeButton('Programação Esportiva',()=>{query='';$('search').value='';guideNetwork='all';guideDay='today';guideSport='all';setView('sports-networks','Todos');},'child'+(category==='Lista'&&(section==='sports-networks'||section==='sports-network')?' active':''));
       networkMenu.dataset.fastKey='sports-networks-menu';
       menu.append(networkMenu);
       botaoFilho('Jogos ao Vivo', 'youtube', 'Jogos ao Vivo');
@@ -948,43 +949,149 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
   function thumb(c) {
     return c.logo ? valid(c.logo) : c.videoId ? 'https://i.ytimg.com/vi/' + encodeURIComponent(c.videoId) + '/hqdefault.jpg' : '';
   }
-  function openSportsNetwork(p){
-    query='';$('search').value='';
-    setView('sports-network',p.id);
-    const live=networkEvents(p.id);
-    const currentState=networkStatus(p.id);
-    // Reproduz imediatamente somente quando ha uma unica live de consulta recente.
-    if(live.length===1&&currentState.kind==='live')play(live[0]);
-    const target=$('cards').querySelector('.card')||$('cards').querySelector('button');
-    if(target)target.focus();
+  // GUIA ESPORTIVO: separado dos conteúdos ao vivo e atualizado pelo mesmo JSON.
+  let sportsGuide=[],guideVersion=0,guideNetwork='all',guideDay='today',guideSport='all';
+  const guideLinks={
+    sportynet:{name:'Grade TV (guia externo)',url:'https://www.livesoccertv.com/pt/channels/nosso-futebol/'},
+    xsports:{name:'Grade TV (guia externo)',url:'https://www.lineup-br.com/gdc.php?Guia=179'},
+    cazetv:{name:'Agenda CazéTV',url:'https://www.agendacazetv.com.br/'}
+  };
+  function guideParse(doc){
+    const isV4=Array.isArray(doc.schedule);
+    const seen=new Set();
+    return (isV4?doc.schedule:doc.items||[]).filter(x=>{
+      if(!x||typeof x.name!=='string'||!x.name.trim()||!networkByChannel(x.channelId)||!/^[a-zA-Z0-9_-]{11}$/.test(x.videoId||'')||seen.has(x.videoId))return false;
+      if(!['live','upcoming','ended'].includes(x.liveStatus)||!Number.isFinite(Date.parse(x.scheduledAt||x.startedAt||'')))return false;
+      seen.add(x.videoId);return true;
+    }).map(x=>{
+      const n=networkByChannel(x.channelId);
+      return {id:'esporte-live-'+x.videoId,name:x.name,networkId:n.id,networkName:n.name,videoId:x.videoId,
+        category:x.category==='Jogos ao Vivo'?'Jogos ao Vivo':'Programas Esportivos',
+        modality:String(x.modality||'Outros esportes'),liveStatus:x.liveStatus,scheduledAt:x.scheduledAt||null,
+        startedAt:x.startedAt||null,endedAt:x.endedAt||null,embeddable:x.embeddable===true||(!isV4&&x.liveStatus==='live')};
+    });
   }
-  function createNetworkCard(p){
-    const status=networkStatus(p.id),meta=sportsNetworkMeta.find(x=>x.id===p.id);
-    const b=makeButton('',()=>openSportsNetwork(p),'card network-card');
-    b.dataset.fastKey='sports-network-'+p.id;
-    b.setAttribute('aria-label','Abrir '+p.name+' · '+status.label);
-    const cover=document.createElement('div');cover.className='cover network-cover';
-    cover.style.background='linear-gradient(145deg,'+p.color+',#07140e)';
-    const mark=document.createElement('span');mark.className='network-wordmark';mark.textContent=p.name;
-    if(meta&&meta.logo){
-      const img=document.createElement('img');img.className='network-logo';img.src=meta.logo;img.alt='';img.loading='lazy';
-      img.onerror=()=>{img.remove();cover.append(mark);};cover.append(img);
-    }else cover.append(mark);
-    const chip=document.createElement('span');chip.className='network-status '+status.kind;chip.textContent=status.label;
-    cover.append(chip);
-    const name=document.createElement('span');name.className='name';name.textContent=p.name;
-    const info=document.createElement('span');info.className='sub';info.textContent=status.detail;
-    b.append(cover,name,info);return b;
+  // Horário de Brasília (UTC-03:00); formato sem dependência de Intl em TV Box antiga.
+  function guideDate(value){
+    const d=new Date((typeof value==='number'?value:Date.parse(value))-10800000);
+    if(!Number.isFinite(d.getTime()))return null;
+    const pad=n=>('0'+n).slice(-2);
+    return {key:d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate()),day:pad(d.getUTCDate())+'/'+pad(d.getUTCMonth()+1),
+      weekday:['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'][d.getUTCDay()],
+      time:pad(d.getUTCHours())+':'+pad(d.getUTCMinutes())};
+  }
+  function guideState(event,now){
+    const age=networkAge(),start=Date.parse(event.scheduledAt||event.startedAt||'');
+    if(event.liveStatus==='ended')return {kind:'ended',label:'Encerrado',action:null};
+    if(event.liveStatus==='live'){
+      return {kind:age<=20&&sportsLoadState!=='error'?'live':'unknown',label:age<=20&&sportsLoadState!=='error'?'AO VIVO':'Ao vivo na última consulta',action:event.embeddable?'Assistir':'YouTube oficial'};
+    }
+    if(start>now)return {kind:'upcoming',label:'Agendado',action:null};
+    return {kind:'unknown',label:'Início a confirmar',action:event.embeddable?'Verificar player':'YouTube oficial'};
+  }
+  function guideRows(day,network,sport,q,now){
+    const today=guideDate(now).key, tomorrow=guideDate(now+86400000).key, last=guideDate(now+7*86400000).key;
+    return sportsGuide.filter(e=>{
+      const d=guideDate(e.scheduledAt||e.startedAt);
+      if(!d)return false;
+      const key=e.liveStatus==='live'&&d.key<today?today:d.key;
+      if(day==='today'&&key!==today||day==='tomorrow'&&key!==tomorrow||day==='week'&&(key<=today||key>last))return false;
+      if(network!=='all'&&e.networkId!==network)return false;
+      if(sport!=='all'&&e.modality!==sport)return false;
+      return !q||norm(e.name+' '+e.networkName+' '+e.modality).includes(q);
+    }).sort((a,b)=>Date.parse(a.scheduledAt||a.startedAt)-Date.parse(b.scheduledAt||b.startedAt)||a.name.localeCompare(b.name));
+  }
+  function guideOpen(url){
+    // Links externos são opcionais: Voltar retorna à STANLEY TV.
+    window.location.href=url;
+  }
+  function guidePlayable(e){
+    return resolveChannel({id:e.id,name:e.name,category:e.category,type:'youtube',source:'youtube',
+      videoId:e.videoId,videoIds:[e.videoId],urls:[],embedUrls:[],sources:['youtube'],aliases:[],
+      networkId:e.networkId,networkName:e.networkName});
+  }
+  function guideButton(label,fn,key,active){
+    const b=makeButton(label,fn,'guide-filter'+(active?' active':''));
+    b.dataset.fastKey='guide-'+key;
+    b.setAttribute('aria-pressed',active?'true':'false');
+    return b;
+  }
+  function guideEl(tag,cls,text){
+    const n=document.createElement(tag);n.className=cls||'';if(text!=null)n.textContent=text;return n;
   }
   function renderSportsNetworks(){
-    shown=[];
-    $('heading').textContent='Canais Esportivos';
-    $('popular').classList.remove('active');$('favoritesTab').classList.remove('active');
-    const grid=$('cards');grid.replaceChildren();grid.classList.remove('fast-grid');grid.classList.add('network-grid');
-    const q=norm(query),list=sportsNetworks.filter(p=>!q||norm(p.name).includes(q));
-    $('count').textContent=list.length+' emissoras';$('more').classList.add('hidden');
-    list.forEach(p=>grid.append(createNetworkCard(p)));
-    if(!list.length){const empty=document.createElement('p');empty.className='status';empty.textContent='Nenhuma emissora encontrada.';grid.append(empty);}
+    const grid=$('cards'),now=Date.now();
+    grid.replaceChildren();grid.classList.remove('fast-grid','network-grid');grid.classList.add('guide-grid');
+    $('heading').textContent='Programação Esportiva';
+    $('popular').classList.remove('active');$('favoritesTab').classList.remove('active');$('more').classList.add('hidden');
+    const top=guideEl('div','guide-top');
+    const days=guideEl('div','guide-filters');
+    [['today','Hoje'],['tomorrow','Amanhã'],['week','Próximos 7 dias']].forEach(d=>{
+      days.append(guideButton(d[1],()=>{guideDay=d[0];guideSport='all';render();},'day-'+d[0],guideDay===d[0]));
+    });
+    const update=guideEl('span','guide-update',sportsSnapshot&&guideDate(sportsSnapshot)?'Consulta: '+guideDate(sportsSnapshot).day+' às '+guideDate(sportsSnapshot).time+' · Brasília':'Aguardando catálogo');
+    const refresh=guideButton('↻ Atualizar agenda',()=>carregarEsportesAutomaticos(),'refresh',false);
+    top.append(days,update,refresh);grid.append(top);
+    const filter=guideEl('div','guide-networks');
+    filter.append(guideButton('Todas as emissoras',()=>{guideNetwork='all';guideSport='all';render();},'network-all',guideNetwork==='all'));
+    sportsNetworks.forEach(n=>{
+      const b=guideButton(n.name,()=>{guideNetwork=n.id;guideSport='all';render();},'network-'+n.id,guideNetwork===n.id);
+      const meta=sportsNetworkMeta.find(x=>x.id===n.id);
+      if(meta&&meta.logo){const img=guideEl('img','guide-logo');img.src=meta.logo;img.alt='';img.onerror=()=>img.remove();b.insertBefore(img,b.firstChild);}
+      filter.append(b);
+    });
+    grid.append(filter);
+    const q=norm(query),base=guideRows(guideDay,guideNetwork,'all',q,now);
+    const sports=Array.from(new Set(base.map(e=>e.modality))).sort();
+    if(guideSport!=='all'&&!sports.includes(guideSport))guideSport='all';
+    if(sports.length>1){
+      const options=guideEl('div','guide-sports guide-filters');
+      options.append(guideButton('Todas as modalidades',()=>{guideSport='all';render();},'sport-all',guideSport==='all'));
+      sports.forEach((sport,i)=>options.append(guideButton(sport,()=>{guideSport=sport;render();},'sport-'+i,guideSport===sport)));
+      grid.append(options);
+    }
+    const rows=guideRows(guideDay,guideNetwork,guideSport,q,now);
+    shown=rows.filter(e=>guideState(e,now).action&&e.embeddable).map(guidePlayable);
+    $('count').textContent=rows.length+(rows.length===1?' evento':' eventos');
+    let message='Eventos anunciados nos canais oficiais do YouTube. Não é a grade integral das emissoras.';
+    if(sportsLoadState==='loading')message='Carregando programação...';
+    else if(sportsLoadState==='error')message='Consulta indisponível. A última programação recebida pode estar desatualizada.';
+    else if(guideVersion<4)message='Aguardando primeira atualização da automação V4. Por enquanto, exibindo apenas lives detectadas.';
+    else if(sportsNetworkMeta.some(m=>(guideNetwork==='all'||m.id===guideNetwork)&&(!m.queryOk||!m.scheduleQueryOk)))message+=' Consulta parcial; alguns eventos podem não aparecer.';
+    else if(networkAge()>240)message+=' Última consulta antiga; horários podem ter mudado.';
+    grid.append(guideEl('p','guide-message',message));
+    if(!rows.length){
+      const empty=guideEl('div','guide-empty');
+      empty.append(guideEl('strong','',sportsLoadState==='loading'?'Carregando agenda':'Nenhum evento encontrado'),guideEl('p','',''+(query?'Tente outro termo de busca.':'Nenhum evento publicado foi encontrado para este filtro. Consulte a grade completa da emissora abaixo.')));
+      grid.append(empty);
+    }
+    let last='';
+    rows.forEach(e=>{
+      const date=guideDate(e.scheduledAt||e.startedAt),key=e.liveStatus==='live'&&date.key<guideDate(now).key?guideDate(now).key:date.key;
+      if(key!==last){
+        last=key;
+        const title=key===guideDate(now).key?'Hoje · '+guideDate(now).day:date.weekday+' · '+date.day;
+        grid.append(guideEl('h2','guide-date',title));
+      }
+      const status=guideState(e,now),row=guideEl('article','guide-event '+status.kind);
+      row.append(guideEl('div','guide-time',date.time));
+      const body=guideEl('div','guide-event-body'),header=guideEl('div','guide-event-meta');
+      header.append(guideEl('span','guide-channel',e.networkName),guideEl('span','guide-modality',e.modality));
+      body.append(header,guideEl('strong','guide-event-title',e.name),guideEl('span','guide-state '+status.kind,status.label));row.append(body);
+      if(status.action){
+        const action=makeButton(status.action,()=>{if(e.embeddable)play(guidePlayable(e));else guideOpen('https://www.youtube.com/watch?v='+encodeURIComponent(e.videoId));},'guide-watch');
+        action.dataset.fastKey='guide-watch-'+e.videoId;action.setAttribute('aria-label',status.action+' '+e.name);row.append(action);
+      }
+      grid.append(row);
+    });
+    const links=guideEl('div','guide-sources');
+    links.append(guideEl('strong','','Grade completa e outros eventos'));
+    sportsNetworks.filter(n=>guideNetwork==='all'||guideNetwork===n.id).forEach(n=>{
+      const link=guideLinks[n.id];
+      const b=makeButton(n.name+' · '+link.name,()=>guideOpen(link.url),'guide-source');
+      b.dataset.fastKey='guide-source-'+n.id;links.append(b);
+    });
+    grid.append(links);
   }
   function render() {
     renderMenu();
@@ -996,7 +1103,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     $('popular').classList.toggle('active', category !== 'Favoritos');
     $('favoritesTab').classList.toggle('active', category === 'Favoritos');
     const grid = $('cards');
-    grid.classList.remove('network-grid');
+    grid.classList.remove('network-grid','guide-grid');
     grid.classList.toggle('fast-grid', section === 'fast' && category === 'Lista');
     grid.replaceChildren();
     if (section === 'fast' && category === 'Lista' && !shown.length) {
@@ -1791,7 +1898,7 @@ render = function(){
     category === 'Lista';
 
   grid.classList.toggle('home-grid', inicio);
-  if (inicio) {grid.classList.remove('fast-grid');grid.classList.remove('network-grid');}
+  if (inicio) {grid.classList.remove('fast-grid');grid.classList.remove('network-grid');grid.classList.remove('guide-grid');}
 
   homeBtn.classList.toggle('active', inicio);
 
@@ -1917,7 +2024,8 @@ render = function(){
   sync();
   carregarFilmesAutomaticos();
   carregarEsportesAutomaticos();
-  setInterval(function(){if(section==='sports-networks'||section==='sports-network')carregarEsportesAutomaticos();},300000);
+  setInterval(function(){if(section==='sports-networks'&&category==='Lista')carregarEsportesAutomaticos();},300000);
+  setInterval(function(){if(section==='sports-networks'&&category==='Lista')render();},60000);
   carregarComedyCentral();
   carregarInfantilAutomatico();
 })();</script>
@@ -2277,12 +2385,12 @@ render = function(){
   video.addEventListener('pause',update);
   video.addEventListener('volumechange',update);
 
-  document.title = 'STANLEY TV HÍBRIDA V2.4';
+  document.title = 'STANLEY TV HÍBRIDA V2.5';
 
   var version = document.querySelector('.brand small');
 
   if(version){
-    version.textContent = 'HÍBRIDA · V2.4';
+    version.textContent = 'HÍBRIDA · V2.5';
   }
 
   setInterval(update,500);
@@ -2314,5 +2422,38 @@ render = function(){
 @media(max-width:750px){#cards.network-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.network-status{font-size:9px}}
 @supports not (aspect-ratio:16/9){#cards.network-grid .network-cover{height:114px;}}
 </style>
+
+<style>
+#cards.guide-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start}
+.guide-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}
+.guide-filters,.guide-networks{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.guide-filter{display:inline-flex;gap:8px;align-items:center;justify-content:center;background:#0e251b;border:1px solid #315340;border-radius:10px;padding:10px 13px;min-height:40px;font-size:13px;font-weight:650;color:#cfe9db;white-space:normal;text-align:center}
+.guide-filter.active{border-color:#48f59c;background:#125537;color:#fff;box-shadow:inset 0 0 0 1px #48ff9230}
+.guide-networks .guide-filter{flex:1 1 105px;min-height:54px}
+.guide-logo{width:31px;height:31px;object-fit:contain;border-radius:6px}
+.guide-update{font-size:11px;color:var(--muted)}
+.guide-sports .guide-filter{padding:8px 12px;font-size:12px;min-height:36px}
+.guide-message{font-size:12px;line-height:1.5;color:#b0c6b9;margin:0 0 5px}
+.guide-date{font-size:15px;font-weight:700;margin:12px 0 0;color:#a4f5c1}
+.guide-event{border:1px solid #284839;background:linear-gradient(110deg,#112c21,#0a1a14);border-radius:13px;padding:12px;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:86px}
+.guide-event.live{border-color:#2b9b65;box-shadow:inset 3px 0 #48ff92}
+.guide-event.ended{background:#0c1b15}
+.guide-time{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#f4fff9;text-align:center}
+.guide-event-body{display:flex;flex-direction:column;gap:5px;min-width:0}
+.guide-event-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:#9ab9a8}
+.guide-channel{font-weight:700;color:#c4ffdf}
+.guide-event-title{font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.guide-state{font-size:11px;color:#b8d0c2;font-weight:700}
+.guide-state.live{color:#66ffa9}.guide-state.upcoming{color:#ffd182}.guide-state.unknown{color:#e7cfa9}.guide-state.ended{color:#8ca89a}
+.guide-watch{background:#17643e;color:white;border:1px solid #48ae76;border-radius:9px;padding:11px;font-size:12px;font-weight:800;max-width:130px}
+.guide-empty{border:1px dashed #315643;background:#0a2016;border-radius:12px;padding:22px;color:#d9efdf}.guide-empty p{font-size:13px;color:var(--muted);line-height:1.5;margin:8px 0 0}
+.guide-sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding-top:15px;border-top:1px solid var(--line)}
+.guide-sources strong{flex:1 0 100%;color:#bdd7c6;font-size:13px}
+.guide-source{font-size:11px;background:#10251b;padding:9px 12px}
+.guide-filter:focus,.guide-watch:focus,.guide-source:focus{outline:3px solid #75ffab!important;outline-offset:2px}
+@media(max-width:750px){.guide-event{grid-template-columns:50px minmax(0,1fr);gap:9px;padding:10px}.guide-time{font-size:17px}.guide-watch{grid-column:2;max-width:none;justify-self:start}.guide-networks .guide-filter{flex:1 1 42%}.guide-event-title{font-size:13px}.guide-top{justify-content:flex-start}}
+.mini-on .guide-event{grid-template-columns:50px minmax(0,1fr);gap:8px}.mini-on .guide-watch{grid-column:2;max-width:none;justify-self:start}
+</style>
 </body>
 </html>
+
