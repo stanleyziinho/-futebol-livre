@@ -3497,6 +3497,47 @@ const LEAGUES = [
     LEAGUES.push(league);
   }
 });
+
+/* STANLEY SPORTS V62.5
+   AMPLIACAO DE CAMPEONATOS
+   Preserva todas as competicoes existentes.
+*/
+
+[
+  {
+    slug:"ger.1",
+    name:"Bundesliga",
+    brazil:false
+  },
+  {
+    slug:"ita.1",
+    name:"Serie A Italiana",
+    brazil:false
+  },
+  {
+    slug:"eng.2",
+    name:"Championship",
+    brazil:false
+  },
+  {
+    slug:"fra.1",
+    name:"Ligue 1",
+    brazil:false
+  },
+  {
+    slug:"por.1",
+    name:"Liga Portugal",
+    brazil:false
+  }
+].forEach(league=>{
+  if(!LEAGUES.some(
+    atual=>atual.slug===league.slug
+  )){
+    LEAGUES.push(league);
+  }
+});
+
+/* FIM STANLEY SPORTS V62.5 */
   
 
 let allGames = [];
