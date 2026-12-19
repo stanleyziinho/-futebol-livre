@@ -1,34 +1,21 @@
 {
   "version": 2,
   "source": "YouTube Data API - esportes ao vivo",
-  "updatedAt": "2026-12-18T20:31:32.873236+00:00",
-  "count": 31,
+  "updatedAt": "2026-12-19T05:10:21.403173+00:00",
+  "count": 23,
   "items": [
     {
-      "id": "esporte-live-vWuD_8LBa0Y",
-      "name": "ESPÉRANCE X PETRO DE LUANDA AO VIVO DO ESTÁDIO DE RADÈS | LIGA DOS CAMPEÕES DA CAF 26/27",
+      "id": "esporte-live-fcoPqQgPyjw",
+      "name": "Semifinais Torneio de Gerações - Basquete Mococa",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "vWuD_8LBa0Y",
+      "videoId": "fcoPqQgPyjw",
       "source": "youtube",
-      "channel": "+3 Minutos",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/vWuD_8LBa0Y/hqdefault.jpg",
-      "startedAt": "2026-12-18T18:58:28Z"
-    },
-    {
-      "id": "esporte-live-pBnJBbLORCE",
-      "name": "IPAMINAS × CICLONE | JOGO 2 | SUB 14 | 15:30 | 17h | COPA ABAVA USIPA DE BASQUETE | 18/12/2026",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "pBnJBbLORCE",
-      "source": "youtube",
-      "channel": "AO VIVO NA SUA TELA",
+      "channel": "Basquete Mococa",
       "modality": "Basquete",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/pBnJBbLORCE/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:30:22Z"
+      "thumbnail": "https://i.ytimg.com/vi/fcoPqQgPyjw/hqdefault.jpg",
+      "startedAt": "2026-12-18T21:41:06Z"
     },
     {
       "id": "esporte-live-yLWzl5MjBXI",
@@ -57,134 +44,56 @@
       "startedAt": "2026-12-08T10:20:37Z"
     },
     {
-      "id": "esporte-live-pDyz6kN-ujQ",
-      "name": "Paris Saint-Germain vs Mamelodi Sundowns LIVE | FIFA Intercontinental Cup | Watchalong | PSG",
+      "id": "esporte-live-k1E0BLjRYlk",
+      "name": "🔴 AO VIVO | CAMPEONATO MUNICIPAL DE FUTSAL DE INHACORÁ | Rádio Ciranda 105.5 FM — Cobertura Completa",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "pDyz6kN-ujQ",
+      "videoId": "k1E0BLjRYlk",
       "source": "youtube",
-      "channel": "Blink Sports",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/pDyz6kN-ujQ/hqdefault.jpg",
-      "startedAt": "2026-12-16T13:28:38Z"
-    },
-    {
-      "id": "esporte-live-R7eB3UicW4o",
-      "name": "AO VIVO: INTER X O'PARRULO I LIGA ESPANHOLA DE FUTSAL I CANAL GOL BRASIL",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "R7eB3UicW4o",
-      "source": "youtube",
-      "channel": "Canal GoLBrasil",
+      "channel": "JuaresTV",
       "modality": "Futsal",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/R7eB3UicW4o/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:01:37Z"
+      "thumbnail": "https://i.ytimg.com/vi/k1E0BLjRYlk/hqdefault.jpg",
+      "startedAt": "2026-12-19T00:04:52Z"
     },
     {
-      "id": "esporte-live-6ATJdtaBRYk",
-      "name": "AO VIVO (SOM AMBIENTE): TÊNIS | EDUARDO RIBEIRO X ORIOL ROCA | ATP CHALLENGER DE BLUMENAU | QUARTAS",
+      "id": "esporte-live-7qQOg_CO5Wo",
+      "name": "AO VIVO: FLUMINENSE NC X MIRASSOL NC | COPA MFCLEAN DO BRASIL 2026 | JOGO DE IDA",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "6ATJdtaBRYk",
+      "videoId": "7qQOg_CO5Wo",
       "source": "youtube",
-      "channel": "CazéTV",
+      "channel": "NC TRAINING - UNIDADE STADIUM",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/6ATJdtaBRYk/hqdefault.jpg",
-      "startedAt": "2026-12-18T18:58:33Z"
+      "thumbnail": "https://i.ytimg.com/vi/7qQOg_CO5Wo/hqdefault.jpg",
+      "startedAt": "2026-12-18T22:17:27Z"
     },
     {
-      "id": "esporte-live-IaK4YXwYw5U",
-      "name": "AO VIVO: LECCE X INTER DE MILÃO SÉRIE A ITALIANA DIRETO DO ESTÁDIO VIA DEL MARE | NARRAÇÃO",
+      "id": "esporte-live-2jAjUSoJxbc",
+      "name": "🔴 LIVE! - JOGANDO RANKEADA E JOGO DE TERROR NATALINO! - PHZIN7 LIVE ON FREE FIRE 🔴",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "IaK4YXwYw5U",
+      "videoId": "2jAjUSoJxbc",
       "source": "youtube",
-      "channel": "Dibrou Sports Brasil",
+      "channel": "PHZIN7 LIVES",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/IaK4YXwYw5U/hqdefault.jpg",
-      "startedAt": "2026-12-18T19:22:36Z"
+      "thumbnail": "https://i.ytimg.com/vi/2jAjUSoJxbc/hqdefault.jpg",
+      "startedAt": "2026-12-18T21:55:46Z"
     },
     {
-      "id": "esporte-live-In6XcAzNUIc",
-      "name": "🔴LECCE X INTER DE MILÃO AO VIVO | SERIE A ITALIANA | JOGO AO VIVO COM IMAGENS DO VIA DEL MARE",
+      "id": "esporte-live-fbQ6fNmhQ_8",
+      "name": "🔴 JOGO DO AUCKLAND FC AO VIVO | WELLINGTON PHOENIX 1X2 AUCKLAND FC | A-LEAGUE MEN | HNRY STADIUM",
       "category": "Jogos ao Vivo",
       "type": "youtube",
-      "videoId": "In6XcAzNUIc",
+      "videoId": "fbQ6fNmhQ_8",
       "source": "youtube",
-      "channel": "GRENAL 360",
+      "channel": "Pellada-FC",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/In6XcAzNUIc/hqdefault.jpg",
-      "startedAt": "2026-12-18T19:35:37Z"
-    },
-    {
-      "id": "esporte-live-738Af04mISg",
-      "name": "Aliança x Sarandi Futsal - Copa Brasileira Sub-11 de Futsal",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "738Af04mISg",
-      "source": "youtube",
-      "channel": "Invadindo a Área",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/738Af04mISg/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:29:18Z"
-    },
-    {
-      "id": "esporte-live-GFUBjOlneRU",
-      "name": "Sarandi Futsal x AGEFF e Soberano x Vicentinos - Copa Brasileira Sub-13 de Futsal",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "GFUBjOlneRU",
-      "source": "youtube",
-      "channel": "Invadindo a Área",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/GFUBjOlneRU/hqdefault.jpg",
-      "startedAt": "2026-12-18T19:17:47Z"
-    },
-    {
-      "id": "esporte-live-Eo-bmiahGtA",
-      "name": "🔴 LECCE X INTER DE MILÃO | AO VIVO | SERIE A ITALIANA | JOGO AO VIVO COM IMAGENS DO VIA DEL MARE",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "Eo-bmiahGtA",
-      "source": "youtube",
-      "channel": "Na Rede Oficial",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/Eo-bmiahGtA/hqdefault.jpg",
-      "startedAt": "2026-12-18T18:49:57Z"
-    },
-    {
-      "id": "esporte-live-xaCPcFXByxU",
-      "name": "PROGRAMA FUTEBOL EM ALTA-18.12.26-AFRO ROCHA NA CBF/AMISTOSO BOTAFOGO/MERCADO BOLA-ALTA POTÊNCIA-17H",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "xaCPcFXByxU",
-      "source": "youtube",
-      "channel": "Radio Alta Potência",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/xaCPcFXByxU/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:10:00Z"
-    },
-    {
-      "id": "esporte-live-xBiWvUE6CPo",
-      "name": "🔴 AO VIVO: LECCE x INTER AO VIVO | SERIE A 2026/27",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "xBiWvUE6CPo",
-      "source": "youtube",
-      "channel": "Rodrigo Oliveira Sports",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/xBiWvUE6CPo/hqdefault.jpg",
-      "startedAt": "2026-12-18T19:27:48Z"
+      "thumbnail": "https://i.ytimg.com/vi/fbQ6fNmhQ_8/hqdefault.jpg",
+      "startedAt": "2026-12-19T03:09:43Z"
     },
     {
       "id": "esporte-live-YBdHZK3o34o",
@@ -198,19 +107,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/YBdHZK3o34o/hqdefault.jpg",
       "startedAt": "2026-12-09T17:10:28Z"
-    },
-    {
-      "id": "esporte-live-nwM_qWFL_po",
-      "name": "C. Paraense 2026 - Sub-16 - AP X TUNA - Jogo  Final",
-      "category": "Jogos ao Vivo",
-      "type": "youtube",
-      "videoId": "nwM_qWFL_po",
-      "source": "youtube",
-      "channel": "Volei Inoxidavel",
-      "modality": "Volei",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/nwM_qWFL_po/hqdefault.jpg",
-      "startedAt": "2026-12-18T19:55:47Z"
     },
     {
       "id": "esporte-live-kJJfmkRf2wg",
@@ -239,34 +135,8 @@
       "startedAt": "2026-11-19T11:33:13Z"
     },
     {
-      "id": "esporte-live-6UQGUfJe0zU",
-      "name": "2ª Copa Nacional Quilombola de Futebol | Masculino e Feminino  | CAMPO 1 | AO VIVO",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "6UQGUfJe0zU",
-      "source": "youtube",
-      "channel": "BIG-GI SEU EVENTO AQUI",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/6UQGUfJe0zU/hqdefault.jpg",
-      "startedAt": "2026-12-18T10:39:42Z"
-    },
-    {
-      "id": "esporte-live-vXq7_Iv4Kws",
-      "name": "2ª Copa Nacional Quilombola de Futebol | Masculino e Feminino | CAMPO 2  | AO VIVO",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "vXq7_Iv4Kws",
-      "source": "youtube",
-      "channel": "BIG-GI SEU EVENTO AQUI",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/vXq7_Iv4Kws/hqdefault.jpg",
-      "startedAt": "2026-12-18T10:38:41Z"
-    },
-    {
       "id": "esporte-live-7ZuJ3NrGrHY",
-      "name": "2026-27 NBA Live Scoreboard Emirates NBA Cup 2026",
+      "name": "2026-27 NBA Live Scoreboard",
       "category": "Programas Esportivos",
       "type": "youtube",
       "videoId": "7ZuJ3NrGrHY",
@@ -278,17 +148,43 @@
       "startedAt": "2026-11-09T16:03:18Z"
     },
     {
-      "id": "esporte-live-lqf2M2lGooI",
-      "name": "IS LA LIGA FINISHED??? | 🎙️RICHARD PARR | 🗓️ 18-12-26",
+      "id": "esporte-live-tAj07t0_0-4",
+      "name": "⚽QUARTAS DE FINAL: 2ª Copa de Futebol Society de Rosário Oeste MT  (Dia 05- 18/12/2026)",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "lqf2M2lGooI",
+      "videoId": "tAj07t0_0-4",
       "source": "youtube",
-      "channel": "FootballcomTV",
+      "channel": "CONEXÃO ESPORTIVA MT",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/lqf2M2lGooI/hqdefault.jpg",
-      "startedAt": "2026-10-19T06:21:15Z"
+      "thumbnail": "https://i.ytimg.com/vi/tAj07t0_0-4/hqdefault.jpg",
+      "startedAt": "2026-12-19T00:13:01Z"
+    },
+    {
+      "id": "esporte-live-8p2fioALH1Q",
+      "name": "AGORA É OFICIAL! FLAMENGO ACERTA CONTRATAÇÃO DE KAIO JORGE! SUBSTITUTO DE PEDRO! ACABOU DE FECHAR",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "8p2fioALH1Q",
+      "source": "youtube",
+      "channel": "Central FLA",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/8p2fioALH1Q/hqdefault.jpg",
+      "startedAt": "2026-12-18T23:10:33Z"
+    },
+    {
+      "id": "esporte-live-t2K_C4et1lw",
+      "name": "Jogos de Abertura | Liga dos Campeões do Futebol Society - Brasnorte/MT",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "t2K_C4et1lw",
+      "source": "youtube",
+      "channel": "Dal Ponte Produções",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/t2K_C4et1lw/hqdefault.jpg",
+      "startedAt": "2026-12-19T00:27:09Z"
     },
     {
       "id": "esporte-live-xIGazTP_UvU",
@@ -304,6 +200,19 @@
       "startedAt": "2025-12-15T03:37:41Z"
     },
     {
+      "id": "esporte-live-vmF9wsWoilQ",
+      "name": "TAFC International | Arraial do Cabo, Rio de Janeiro | DIA 2",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "vmF9wsWoilQ",
+      "source": "youtube",
+      "channel": "Liga Brasileira de Futevôlei | LBF",
+      "modality": "Futsal",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/vmF9wsWoilQ/hqdefault.jpg",
+      "startedAt": "2026-12-18T12:04:00Z"
+    },
+    {
       "id": "esporte-live-odM5RtzPBLU",
       "name": "🔴 MatchRadar 24/7 GOAL ALERTS ⚽Champions League ⚽Europa League ⚽Premier League ⚽La Liga etc.",
       "category": "Programas Esportivos",
@@ -317,30 +226,17 @@
       "startedAt": "2026-11-17T22:25:12Z"
     },
     {
-      "id": "esporte-live-GFd0kAnKrxQ",
-      "name": "🐓🐺 CRUZEIRO QUER KAUÃ PRATES DE VOLTA? RODRIGO CAETANO NO ATLÉTICO E MERCADO DA BOLA",
+      "id": "esporte-live-NRvGqpq699c",
+      "name": "Quem Vai Vencer A Corrida Suprema?! 🏁🏎️ | Patrulha Canina Patrulha Canina | PAW Patrol Temporada 12",
       "category": "Programas Esportivos",
       "type": "youtube",
-      "videoId": "GFd0kAnKrxQ",
+      "videoId": "NRvGqpq699c",
       "source": "youtube",
-      "channel": "O TEMPO",
+      "channel": "Patrulha Canina - PAW Patrol Portugues Brasil",
       "modality": "Futebol",
       "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/GFd0kAnKrxQ/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:04:05Z"
-    },
-    {
-      "id": "esporte-live-9t4PDVPoNus",
-      "name": "🐓🐺 CRUZEIRO QUER KAUÃ PRATES DE VOLTA? RODRIGO CAETANO NO ATLÉTICO E MERCADO DA BOLA",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "9t4PDVPoNus",
-      "source": "youtube",
-      "channel": "O TEMPO Sports",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/9t4PDVPoNus/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:04:10Z"
+      "thumbnail": "https://i.ytimg.com/vi/NRvGqpq699c/hqdefault.jpg",
+      "startedAt": "2026-09-18T11:03:24Z"
     },
     {
       "id": "esporte-live-03ZNQ6ET_Bg",
@@ -354,19 +250,6 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/03ZNQ6ET_Bg/hqdefault.jpg",
       "startedAt": "2026-11-29T13:00:09Z"
-    },
-    {
-      "id": "esporte-live-4lVXYK0QdfE",
-      "name": "AO VIVO RESENHA DA FÃ - KAUÃ DE VOLTA AO CRUZEIRO? / BOCA QUER VOLANTE DO GALO",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "videoId": "4lVXYK0QdfE",
-      "source": "youtube",
-      "channel": "Rádio Fã 91.7",
-      "modality": "Futebol",
-      "liveStatus": "live",
-      "thumbnail": "https://i.ytimg.com/vi/4lVXYK0QdfE/hqdefault.jpg",
-      "startedAt": "2026-12-18T20:01:28Z"
     },
     {
       "id": "esporte-live-WLQ-9AQfxro",
@@ -393,6 +276,19 @@
       "liveStatus": "live",
       "thumbnail": "https://i.ytimg.com/vi/u8f9vXzqtRA/hqdefault.jpg",
       "startedAt": "2026-10-26T23:50:41Z"
+    },
+    {
+      "id": "esporte-live-lHdBLNiDbFE",
+      "name": "🔴 SERÁ QUE EU AINDA SEI JOGAR FUTEBOL? | Futebol Freestyle 2",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "videoId": "lHdBLNiDbFE",
+      "source": "youtube",
+      "channel": "William LGZ",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "thumbnail": "https://i.ytimg.com/vi/lHdBLNiDbFE/hqdefault.jpg",
+      "startedAt": "2026-12-19T03:19:17Z"
     },
     {
       "id": "esporte-live-QXw3ryva6MI",
