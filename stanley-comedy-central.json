@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-18T17:52:23.060546+00:00",
+  "updatedAt": "2026-12-19T17:16:17.265539+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,76 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6476,
+  "count": 6480,
   "items": [
+    {
+      "id": "comedy-UKCSC6BqHrs",
+      "name": "Chris descobre o que os adultos fazem de noite #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "UKCSC6BqHrs",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UKCSC6BqHrs/hqdefault.jpg",
+      "publishedAt": "2026-12-19T13:00:31Z"
+    },
+    {
+      "id": "comedy-qiSQd9ui_tk",
+      "name": "Planos | Clarissa Sabe Tudo",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "qiSQd9ui_tk",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q17yJbRxT33-5SH1CTXfQQx",
+          "name": "Clarissa Sabe Tudo"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qiSQd9ui_tk/hqdefault.jpg",
+      "publishedAt": "2026-12-19T00:00:36Z"
+    },
+    {
+      "id": "comedy-8Tri_AB-65g",
+      "name": "Remédio | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "8Tri_AB-65g",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8Tri_AB-65g/hqdefault.jpg",
+      "publishedAt": "2026-12-18T21:00:37Z"
+    },
+    {
+      "id": "comedy-5cYjvaNmHlY",
+      "name": "Vingança | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "5cYjvaNmHlY",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5cYjvaNmHlY/hqdefault.jpg",
+      "publishedAt": "2026-12-18T19:18:25Z"
+    },
     {
       "id": "comedy-ZnjteFduhFQ",
       "name": "Humor de hoje #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TãNaPlutoTV",
