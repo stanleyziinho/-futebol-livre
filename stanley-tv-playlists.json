@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "playlists": [
     {
       "id": "iptv-brasil",
@@ -15,6 +15,57 @@
       "id": "br-alternativas",
       "name": "Brasil - Fontes Alternativas",
       "url": "https://iptv-org.github.io/iptv/raw/br.m3u"
+    }
+  ],
+  "fastChannels": [
+    {
+      "id": "fast-tv-cultura",
+      "name": "TV Cultura",
+      "category": "TV ao vivo",
+      "type": "embed",
+      "embedUrl": "https://culturaplay.tvcultura.com.br/embeds/13643-01-tv-cultura-ao-vivo/embed",
+      "officialPage": "https://culturaplay.tvcultura.com.br/embeds/13643-01-tv-cultura-ao-vivo"
+    },
+    {
+      "id": "fast-tv-camara",
+      "name": "TV Câmara",
+      "category": "Notícias",
+      "type": "embed",
+      "embedUrl": "https://www.camara.leg.br/tv/aovivo/embed",
+      "officialPage": "https://www.camara.leg.br/tv/como-sintonizar"
+    },
+    {
+      "id": "fast-diatv",
+      "name": "DiaTV",
+      "category": "Entretenimento",
+      "type": "youtube",
+      "videoId": "Df3g76Y25gs",
+      "officialPage": "https://www.youtube.com/watch?v=Df3g76Y25gs"
+    },
+    {
+      "id": "fast-giramille",
+      "name": "TV Giramille",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "kQybMBCotJs",
+      "officialPage": "https://www.youtube.com/watch?v=kQybMBCotJs"
+    },
+    {
+      "id": "fast-gol-brasil",
+      "name": "Canal Gol Brasil",
+      "category": "Esportes",
+      "type": "youtube",
+      "videoId": "goza3u6j5Qs",
+      "officialPage": "https://www.youtube.com/watch?v=goza3u6j5Qs"
+    },
+    {
+      "id": "fast-amazon-sat",
+      "name": "Amazon Sat",
+      "category": "Documentários",
+      "type": "embed",
+      "embedUrl": "https://www.amazonsat.com/channels/9/embed",
+      "officialPage": "https://www.amazonsat.com/channels/9",
+      "onlyFast": true
     }
   ]
 }
