@@ -62,12 +62,32 @@ jobs:
               ('volei jogo ao vivo', 'Volei'),
           ]
           candidatos = {}
+          oficiais = [
+              {'id': 'sportynet', 'name': 'SportyNet', 'channelId': 'UCMcc9elPZGpg6eU4i3YaCpA'},
+              {'id': 'xsports', 'name': 'XSports', 'channelId': 'UCH-BU-Os3JSo2L8lBQxE8KA'},
+              {'id': 'cazetv', 'name': 'CazéTV', 'channelId': 'UCZiYbVptd3PVPf4f6eR6UaQ'},
+          ]
+          por_canal = {c['channelId']: c for c in oficiais}
+          buscas_ok = 0
+          for c in oficiais:
+              c.update(queryOk=False, logo='', liveCount=0)
+          try:
+              dados_canais = consultar('channels', part='snippet',
+                                      id=','.join(por_canal), maxResults=50)
+              for canal in dados_canais.get('items', []):
+                  c = por_canal.get(canal.get('id'))
+                  if c:
+                      t = canal.get('snippet', {}).get('thumbnails', {})
+                      c['logo'] = (t.get('medium') or t.get('default') or {}).get('url', '')
+          except Exception as exc:
+              print('Logos oficiais indisponíveis:', type(exc).__name__)
 
           def buscar(termo, modalidade, channel_id=None):
+              global buscas_ok
               args = dict(part='snippet', type='video', eventType='live',
                           videoEmbeddable='true', maxResults=50,
                           order='relevance', relevanceLanguage='pt',
-                          safeSearch='moderate')
+                          safeSearch='moderate', regionCode='BR')
               if channel_id:
                   args['channelId'] = channel_id
               else:
@@ -76,15 +96,26 @@ jobs:
                   video_id = item.get('id', {}).get('videoId')
                   if video_id:
                       candidatos.setdefault(video_id, modalidade)
-              print('Busca realizada:', termo or 'CazeTV')
+              buscas_ok += 1
+              print('Busca realizada:', termo or por_canal[channel_id]['name'])
 
+          # Busca primeiro os tres canais oficiais por ID fixo, sem depender do nome.
+          for c in oficiais:
+              try:
+                  buscar('', 'Esportes', channel_id=c['channelId'])
+                  c['queryOk'] = True
+              except Exception as exc:
+                  print('Consulta oficial falhou:', c['name'], type(exc).__name__)
+
+          # Mantem as cinco buscas gerais ja existentes.
           for termo, modalidade in buscas:
-              buscar(termo, modalidade)
+              try:
+                  buscar(termo, modalidade)
+              except Exception as exc:
+                  print('Busca geral falhou:', termo, type(exc).__name__)
 
-          canal = consultar('channels', part='id', forHandle='@CazeTV')
-          canais = canal.get('items', [])
-          if canais:
-              buscar('', 'Esportes', channel_id=canais[0]['id'])
+          if not buscas_ok:
+              sys.exit('Nenhuma consulta funcionou; mantido o catálogo anterior.')
 
           bloqueios = re.compile(
               r'camera ao vivo|webcam|transito|tempo real.*cidade|'
@@ -113,7 +144,7 @@ jobs:
           ids = list(candidatos)
           for inicio in range(0, len(ids), 50):
               lote = ids[inicio:inicio+50]
-              dados = consultar('videos', part='snippet,status,liveStreamingDetails',
+              dados = consultar('videos', part='snippet,status,liveStreamingDetails,contentDetails',
                                 id=','.join(lote), maxResults=50)
               for video in dados.get('items', []):
                   sn = video.get('snippet', {})
@@ -128,11 +159,18 @@ jobs:
                       continue
                   titulo = sn.get('title', '').strip()
                   canal_nome = sn.get('channelTitle', '').strip()
+                  canal_id = sn.get('channelId', '')
+                  oficial = por_canal.get(canal_id)
+                  restricao = video.get('contentDetails', {}).get('regionRestriction', {})
+                  if 'allowed' in restricao and 'BR' not in restricao['allowed']:
+                      continue
+                  if 'BR' in restricao.get('blocked', []):
+                      continue
                   texto = normalizar(titulo + ' ' + canal_nome)
                   titulo_norm = normalizar(titulo)
                   if not titulo or bloqueios.search(titulo_norm):
                       continue
-                  if not esportes.search(texto):
+                  if not oficial and not esportes.search(texto):
                       continue
                   # Categoria indicativa, nao comprova transmissao com imagens.
                   if partida.search(titulo_norm) and not programa.search(titulo_norm):
@@ -147,15 +185,22 @@ jobs:
                       'videoId': vid,
                       'source': 'youtube',
                       'channel': canal_nome,
+                      'channelId': canal_id,
+                      'networkId': oficial['id'] if oficial else '',
                       'modality': candidatos[vid],
                       'liveStatus': 'live',
                       'thumbnail': 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg',
                       'startedAt': live['actualStartTime']
                   })
 
-          itens.sort(key=lambda x: (x['category'] != 'Jogos ao Vivo', x['channel'], x['name']))
+          for item in itens:
+              c = por_canal.get(item['channelId'])
+              if c:
+                  c['liveCount'] += 1
+          itens.sort(key=lambda x: (not bool(x['networkId']), x['category'] != 'Jogos ao Vivo', x['channel'], x['name']))
           saida = {
-              'version': 2,
+              'version': 3,
+              'officialChannels': oficiais,
               'source': 'YouTube Data API - esportes ao vivo',
               'updatedAt': datetime.now(timezone.utc).isoformat(),
               'count': len(itens),
