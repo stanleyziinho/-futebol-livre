@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-19T17:16:17.265539+00:00",
+  "updatedAt": "2026-12-20T17:30:07.834511+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6480,
+  "count": 6483,
   "items": [
+    {
+      "id": "comedy-FoGQhsmLPdg",
+      "name": "Quando me perguntam dos planos pro recesso #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "FoGQhsmLPdg",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FoGQhsmLPdg/hqdefault.jpg",
+      "publishedAt": "2026-12-20T13:00:21Z"
+    },
+    {
+      "id": "comedy-LnzLOPfx_GA",
+      "name": "Crescendo | A Boa Vizinhança",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "LnzLOPfx_GA",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q0rFt6WcLrh1dF0bHqliTGg",
+          "name": "A Boa Vizinhança no Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LnzLOPfx_GA/hqdefault.jpg",
+      "publishedAt": "2026-12-20T00:00:29Z"
+    },
+    {
+      "id": "comedy-fbH16CQORlc",
+      "name": "Louis | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "fbH16CQORlc",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fbH16CQORlc/hqdefault.jpg",
+      "publishedAt": "2026-12-19T21:00:38Z"
+    },
     {
       "id": "comedy-UKCSC6BqHrs",
       "name": "Chris descobre o que os adultos fazem de noite #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
