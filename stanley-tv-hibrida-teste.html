@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#07120d">
-<title>STANLEY TV HÍBRIDA V2.5 | Guia Esportivo</title>
+<title>STANLEY TV HÍBRIDA V2.5.1 | Guia Esportivo</title>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#070e0c;--panel:#0d1c16;--accent:#24e99b;--text:#f4fff9;--muted:#a5bfb0;--line:#2a4f3e}
@@ -329,7 +329,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
 <h1 id="heading" class="heading">Todos os conteúdos</h1>
 
 <div class="layout"><section class="catalog"><div id="cards" class="grid"></div><button id="more" class="more hidden">Carregar mais</button><div class="tools"><button id="refresh">↻ Atualizar IPTV</button><button id="clearFailures">Limpar histórico de falhas</button><button id="tvMode">⛶ Modo TV</button></div><p id="remoteStatus" class="status">Controle: aguardando comando</p><p id="status" class="status">Carregando playlists...</p></section>
-<section id="player" class="player" aria-label="Mini player"><div class="player-head"><div class="identity"><strong id="playing">Selecione um conteúdo</strong><small id="playerSub">IPTV / YouTube</small></div><span id="liveBadge" class="live">AO VIVO</span><button id="minimize" title="Minimizar player">−</button><button id="close" title="Fechar vídeo">✕</button></div><div id="screen" class="screen"><video id="video" controls playsinline preload="none" class="hidden"></video><iframe id="youtube" class="hidden" title="Player oficial do YouTube" allow="autoplay;encrypted-media;picture-in-picture;fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="notice" class="notice">Selecione um canal</div></div><div class="controls"><button id="prev">◀ Anterior</button><button id="favorite">☆ Favorito</button><button id="next">Próximo ▶</button><button id="expand" class="primary">⛶ Expandir</button><button id="switchEngine">Trocar player IPTV</button><button id="audioTrack">Faixa de audio</button><button id="retry">↻ Repetir</button><button id="sourceNext" disabled>Outra fonte</button></div><div id="diagnostic" class="diag">Aguardando reprodução</div></section></div>
+<section id="player" class="player" aria-label="Mini player"><div class="player-head"><div class="identity"><strong id="playing">Selecione um conteúdo</strong><small id="playerSub">IPTV / YouTube</small></div><span id="liveBadge" class="live">AO VIVO</span><button id="minimize" title="Minimizar player">−</button><button id="close" title="Fechar vídeo">✕</button></div><div id="screen" class="screen"><video id="video" playsinline webkit-playsinline preload="none" tabindex="-1" poster="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAIAAAC0SDtlAAAADklEQVR4nGNgGAVDEgAAAbkAAftY4pIAAAAASUVORK5CYII=" class="hidden"></video><iframe id="youtube" class="hidden" title="Player oficial do YouTube" allow="autoplay;encrypted-media;picture-in-picture;fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="notice" class="notice">Selecione um canal</div></div><div class="controls"><button id="prev">◀ Anterior</button><button id="favorite">☆ Favorito</button><button id="next">Próximo ▶</button><button id="expand" class="primary">⛶ Expandir</button><button id="switchEngine">Trocar player IPTV</button><button id="audioTrack">Faixa de audio</button><button id="retry">↻ Repetir</button><button id="sourceNext" disabled>Outra fonte</button></div><div id="diagnostic" class="diag">Aguardando reprodução</div></section></div>
 </main></div>
 <script>(function(){
   if(!Element.prototype.replaceChildren)Element.prototype.replaceChildren=function(){while(this.firstChild)this.removeChild(this.firstChild);for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i]);};
@@ -1329,7 +1329,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
           const p = v.play();
           p === null || p === void 0 || (_p$catch = p.catch) === null || _p$catch === void 0 || _p$catch.call(p, e => {
             if(token!==seq||thisAttempt!==attemptToken||failed)return;
-            if(e.name==='NotAllowedError'){if(sourceTimer!==null){clearTimeout(sourceTimer);sourceTimer=null;}$('notice').classList.add('hidden');diagnostic('Pressione Play no vídeo.');}
+            if(e.name==='NotAllowedError'){if(sourceTimer!==null){clearTimeout(sourceTimer);sourceTimer=null;}note('Pressione ▶ Reproduzir abaixo para iniciar.');diagnostic('Reprodução manual necessária.');}
             else if(e.name!=='AbortError')fail(e.name||'Erro de reprodução');
           });
         } catch (e) {
@@ -2267,17 +2267,44 @@ render = function(){
   paint(next,'next','Próximo');
   paint(more,'more','Mais opções');
 
+  function manualMessage(message){
+    var notice=button('notice');
+    if(notice){
+      notice.textContent=message;
+      notice.classList.remove('hidden');
+    }
+  }
+
   play.onclick = function(){
+    if(video.classList.contains('hidden'))return;
     if(video.paused){
-      var p = video.play();
-      if(p && p.catch){
-        p.catch(function(){});
+      try{
+        var requestTitle=button('playing').textContent;
+        var requestSource=video.currentSrc||video.src;
+        var p = video.play();
+        if(p && p.catch){
+          p.catch(function(e){
+            if(video.classList.contains('hidden')||requestTitle!==button('playing').textContent||requestSource!==(video.currentSrc||video.src))return;
+            if(e && e.name==='AbortError')return;
+            if(e && e.name==='NotAllowedError'){
+              manualMessage('Pressione ▶ Reproduzir novamente.');
+            }else{
+              manualMessage('Não foi possível iniciar. Use Mais opções → Repetir ou Outra fonte.');
+            }
+            update();
+          });
+        }
+      }catch(e){
+        manualMessage('Não foi possível iniciar. Use Mais opções → Repetir.');
       }
     }else{
       video.pause();
     }
     update();
   };
+
+  // Mouse da TV Box e toque no próprio vídeo continuam funcionando.
+  video.addEventListener('click',function(){play.click();});
 
   audio.onclick = function(){
     video.muted = !video.muted;
@@ -2385,12 +2412,12 @@ render = function(){
   video.addEventListener('pause',update);
   video.addEventListener('volumechange',update);
 
-  document.title = 'STANLEY TV HÍBRIDA V2.5';
+  document.title = 'STANLEY TV HÍBRIDA V2.5.1';
 
   var version = document.querySelector('.brand small');
 
   if(version){
-    version.textContent = 'HÍBRIDA · V2.5';
+    version.textContent = 'HÍBRIDA · V2.5.1';
   }
 
   setInterval(update,500);
@@ -2439,21 +2466,4 @@ render = function(){
 .guide-event.live{border-color:#2b9b65;box-shadow:inset 3px 0 #48ff92}
 .guide-event.ended{background:#0c1b15}
 .guide-time{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#f4fff9;text-align:center}
-.guide-event-body{display:flex;flex-direction:column;gap:5px;min-width:0}
-.guide-event-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:#9ab9a8}
-.guide-channel{font-weight:700;color:#c4ffdf}
-.guide-event-title{font-size:14px;line-height:1.4;overflow-wrap:anywhere}
-.guide-state{font-size:11px;color:#b8d0c2;font-weight:700}
-.guide-state.live{color:#66ffa9}.guide-state.upcoming{color:#ffd182}.guide-state.unknown{color:#e7cfa9}.guide-state.ended{color:#8ca89a}
-.guide-watch{background:#17643e;color:white;border:1px solid #48ae76;border-radius:9px;padding:11px;font-size:12px;font-weight:800;max-width:130px}
-.guide-empty{border:1px dashed #315643;background:#0a2016;border-radius:12px;padding:22px;color:#d9efdf}.guide-empty p{font-size:13px;color:var(--muted);line-height:1.5;margin:8px 0 0}
-.guide-sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding-top:15px;border-top:1px solid var(--line)}
-.guide-sources strong{flex:1 0 100%;color:#bdd7c6;font-size:13px}
-.guide-source{font-size:11px;background:#10251b;padding:9px 12px}
-.guide-filter:focus,.guide-watch:focus,.guide-source:focus{outline:3px solid #75ffab!important;outline-offset:2px}
-@media(max-width:750px){.guide-event{grid-template-columns:50px minmax(0,1fr);gap:9px;padding:10px}.guide-time{font-size:17px}.guide-watch{grid-column:2;max-width:none;justify-self:start}.guide-networks .guide-filter{flex:1 1 42%}.guide-event-title{font-size:13px}.guide-top{justify-content:flex-start}}
-.mini-on .guide-event{grid-template-columns:50px minmax(0,1fr);gap:8px}.mini-on .guide-watch{grid-column:2;max-width:none;justify-self:start}
-</style>
-</body>
-</html>
-
+.guide-event-body{display:flex;flex-
