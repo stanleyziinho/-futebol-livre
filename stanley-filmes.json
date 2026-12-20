@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-19T15:57:21.502780+00:00",
-  "count": 206,
+  "updatedAt": "2026-12-20T16:13:35.991171+00:00",
+  "count": 207,
   "items": [
+    {
+      "id": "adrenalina-GB_0lpdY4UI",
+      "name": "Arena Mortal - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "GB_0lpdY4UI",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/GB_0lpdY4UI/hqdefault.jpg",
+      "durationSeconds": 5656,
+      "publishedAt": "2026-12-19T22:00:11Z"
+    },
     {
       "id": "adrenalina-a_-NEkY94-U",
       "name": "A Espiã Vermelha com JUDI DENCH - Filme Completo Dublado - Filme de Drama | Sessão Adrenalina Pura+",
