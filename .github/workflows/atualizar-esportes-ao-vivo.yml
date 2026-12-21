@@ -4,7 +4,6 @@ name: Stanley TV - Programação Oficial
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */4 * * *'
     - cron: '2,32 * * * *'
 
 permissions:
@@ -24,291 +23,133 @@ jobs:
       - name: Buscar e filtrar transmissoes esportivas
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          QUICK_REFRESH: ${{ github.event.schedule == '2,32 * * * *' }}
         run: |
           python3 - <<'PY'
-          import json
-          import os
-          import re
-          import sys
-          import urllib.error
-          import urllib.parse
-          import urllib.request
-          import unicodedata
+          import json, os, re, sys, unicodedata, urllib.parse, urllib.request, urllib.error
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
-
-          KEY = os.environ.get('YOUTUBE_API_KEY', '').strip()
-          if not KEY:
-              sys.exit('Configure o secret YOUTUBE_API_KEY.')
-
-          def normalizar(texto):
-              texto = unicodedata.normalize('NFD', str(texto or ''))
-              return ''.join(c for c in texto if unicodedata.category(c) != 'Mn').lower()
-
-          def consultar(endpoint, **params):
-              params['key'] = KEY
-              url = 'https://www.googleapis.com/youtube/v3/' + endpoint + '?' + urllib.parse.urlencode(params)
+          KEY=os.environ.get('YOUTUBE_API_KEY','').strip()
+          if not KEY: sys.exit('Configure o secret YOUTUBE_API_KEY.')
+          def norm(s):
+              return ''.join(c for c in unicodedata.normalize('NFD',str(s or '')) if unicodedata.category(c)!='Mn').lower()
+          def api(endpoint, **p):
+              p['key']=KEY
               try:
-                  with urllib.request.urlopen(url, timeout=35) as response:
-                      return json.load(response)
-              except urllib.error.HTTPError as exc:
-                  # A URL com a chave de API nunca aparece no log.
-                  raise RuntimeError('YouTube API retornou HTTP %s' % exc.code) from None
-
-          candidatos = {}
-          replay_ids = set()
-          quick = os.environ.get('QUICK_REFRESH') == 'true'
-          oficiais = [
-              {'id': 'sportynet', 'name': 'SportyNet', 'channelId': 'UCMcc9elPZGpg6eU4i3YaCpA'},
-              {'id': 'xsports', 'name': 'XSports', 'channelId': 'UCH-BU-Os3JSo2L8lBQxE8KA'},
-              {'id': 'cazetv', 'name': 'CazéTV', 'channelId': 'UCZiYbVptd3PVPf4f6eR6UaQ'},
-          ]
-          por_canal = {c['channelId']: c for c in oficiais}
-          buscas_ok = 0
-          for c in oficiais:
-              c.update(queryOk=False, scheduleQueryOk=False, logo='', liveCount=0, upcomingCount=0)
+                  with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+endpoint+'?'+urllib.parse.urlencode(p), timeout=35) as f:
+                      return json.load(f)
+              except urllib.error.HTTPError as e:
+                  raise RuntimeError('YouTube API HTTP %s'%e.code) from None
+          def instant(v):
+              try: return datetime.fromisoformat(v.replace('Z','+00:00'))
+              except (AttributeError,TypeError,ValueError): return None
+          def seconds(v):
+              m=re.fullmatch(r'P(?:(\d+)D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v or '')
+              if not m:return 0
+              d,h,m,s=map(lambda x:int(x or 0),m.groups())
+              return d*86400+h*3600+m*60+s
+          def valid(v):return bool(re.fullmatch('[A-Za-z0-9_-]{11}',str(v or '')))
+          now=datetime.now(timezone.utc);brt=now.astimezone(timezone(timedelta(hours=-3)));today=brt.date()
+          path=Path('stanley-esportes-ao-vivo.json')
+          try: old=json.loads(path.read_text(encoding='utf-8'))
+          except (OSError,ValueError):old={}
+          networks=json.loads('[{"id":"sportynet","name":"SportyNet","channelId":"UCMcc9elPZGpg6eU4i3YaCpA","color":"#173e32","kind":"channel"},{"id":"xsports","name":"XSports","channelId":"UCH-BU-Os3JSo2L8lBQxE8KA","color":"#163747","kind":"channel"},{"id":"cazetv","name":"CazéTV","channelId":"UCZiYbVptd3PVPf4f6eR6UaQ","color":"#3b2459","kind":"channel"},{"id":"goat","name":"Canal GOAT","channelId":"UC_oToDrJ6uca7d1dFVBmLtg","color":"#173e32","kind":"channel"},{"id":"getv","name":"GE TV","channelId":"UCgCKagVhzGnZcuP9bSMgMCg","color":"#173e32","kind":"channel"},{"id":"tnt","name":"TNT Sports Brasil","channelId":"UCs-6sCz2LJm1PrWQN4ErsPw","color":"#173e32","kind":"channel"},{"id":"cbf","name":"CBF TV","channelId":"UCdQuDaRww5NkKpQQ1BJBWww","color":"#173e32","kind":"channel"},{"id":"paulistao","name":"Paulistão","channelId":"UCaf4uhI8ItLyM_6kZ5I5Zdw","color":"#173e32","kind":"channel"},{"id":"fmf","name":"Federação Mineira","channelId":"UC3A-kV77_Q9vSsLmgNO2m9Q","color":"#173e32","kind":"channel"},{"id":"golbrasil","name":"Canal Gol Brasil","channelId":"UCfi9IhipFGSa0eD_EA8JHrA","color":"#173e32","kind":"channel"},{"id":"nbb","name":"NBB CAIXA","channelId":"UChEKXfUm_mYBmzeJHI8kMYg","color":"#173e32","kind":"channel"},{"id":"lnf","name":"LNF TV","channelId":"UCBDt7m7iQrrz6PMFWfV5tGQ","color":"#173e32","kind":"channel"},{"id":"cbfs","name":"CBFS TV","channelId":"UCQm8rQBRn_qRHMOWdnYtA_w","color":"#173e32","kind":"channel"},{"id":"timebrasil","name":"Time Brasil TV","channelId":"UCADFFCsD8JQBa9RQmyisjpA","color":"#173e32","kind":"channel"},{"id":"espn","name":"ESPN Brasil","channelId":"UCw5-xj3AKqEizC7MvHaIPqA","color":"#173e32","kind":"channel"},{"id":"jogoaberto","name":"Jogo Aberto","channelId":"UCZaOZdn-Y-I5ikrofkWBLgQ","color":"#243c4c","kind":"program","pattern":"jogo aberto","slot":"Seg–sex · 11h","days":[1,2,3,4,5],"start":660,"end":780,"pins":[]},{"id":"donos","name":"Os Donos da Bola","channelId":"UCjlcZ5YIXlBTaob0BkS_gDg","color":"#243c4c","kind":"program","pattern":"donos da bola","slot":"Seg–sex · 13h","days":[1,2,3,4,5],"start":780,"end":870,"pins":[]},{"id":"alterosa","name":"Alterosa Esporte","channelId":"UCf69PDS9TfGvwbFWcjr4eaQ","color":"#243c4c","kind":"program","pattern":"alterosa esporte|alterosa sport|^\\\\d{1,2}/\\\\d{1,2}/\\\\d{4}","slot":"Seg–sex · 11h45","days":[1,2,3,4,5],"start":705,"end":765,"pins":[]},{"id":"tiro","name":"Tiro de Meta","channelId":"UCezhRry1J2kNRNCdNDHimNA","color":"#243c4c","kind":"program","pattern":"tiro de meta","slot":"Diário · 6h","days":[0,1,2,3,4,5,6],"start":360,"end":390,"pins":[]},{"id":"taon","name":"Tá On","channelId":"UCgCKagVhzGnZcuP9bSMgMCg","color":"#243c4c","kind":"program","pattern":"\\\\bta on\\\\b","slot":"Seg–sex · 12h15","days":[1,2,3,4,5],"start":735,"end":795,"pins":[]},{"id":"deprimeira","name":"De Primeira","channelId":"UC3KHYFWeB0WimMBfm3NEahQ","color":"#243c4c","kind":"program","pattern":"de primeira","slot":"Seg–sex · 13h30","days":[1,2,3,4,5],"start":810,"end":930,"pins":[]},{"id":"fimdepapo","name":"Fim de Papo","channelId":"UC3KHYFWeB0WimMBfm3NEahQ","color":"#243c4c","kind":"program","pattern":"fim de papo","slot":"Seg, qua, qui, sex · 18h","days":[1,3,4,5],"start":1080,"end":1140,"pins":[]},{"id":"arena","name":"Arena SBT","channelId":"UCxc3marqP9BJSkQ0_K4mqDg","color":"#243c4c","kind":"program","pattern":"arena sbt","slot":"Horário variável","days":[],"start":null,"end":null,"pins":[]},{"id":"donosmg","name":"Donos da Bola MG","channelId":"UC4HvOqEHSll8ieikr6ffvqQ","color":"#243c4c","kind":"program","pattern":"donos da bola|ddbmg","slot":"Seg–sex · 13h (prev.)","days":[1,2,3,4,5],"start":780,"end":850,"pins":["JG2FbWunp3E"]},{"id":"98fc","name":"98 Futebol Clube","channelId":"UClF866E2u34LioEzDppZj9g","color":"#243c4c","kind":"program","pattern":"98\\\\s*(fc|futebol clube)","slot":"Seg–sex · 12h","days":[1,2,3,4,5],"start":720,"end":840,"pins":[]},{"id":"tropa","name":"Tropa GE TV","channelId":"UCgCKagVhzGnZcuP9bSMgMCg","color":"#243c4c","kind":"program","pattern":"tropa\\\\s*(ge\\\\s*tv|ge)","slot":"Dias de rodada","days":[],"start":null,"end":null,"pins":[]},{"id":"apito","name":"Apito Final","channelId":"UC896QaWKoSGdZTmy9rHyU_g","color":"#243c4c","kind":"archive","pattern":"apito final","slot":"Acervo · programa encerrado","days":[],"start":null,"end":null,"pins":["efNhoo_nwDI","dlzMdLeuBgQ"]},{"id":"bastidores","name":"Bastidores da Itatiaia","channelId":"UCezhRry1J2kNRNCdNDHimNA","color":"#243c4c","kind":"archive","pattern":"bastidores","slot":"Acervo · programa encerrado","days":[],"start":null,"end":null,"pins":["Aj8iwakXgSI","-7soQbzphpU"]}]')
+          by_channel={}
+          for n in networks:by_channel.setdefault(n['channelId'],[]).append(n)
+          oldmeta={n.get('id'):n for n in old.get('officialChannels',[])}
+          check=old.get('sourceChecks',{})
+          ids=set();replay_ids=set();meta={}
+          # Query official uploads, in batches, and retain previously verified candidates.
           try:
-              dados_canais = consultar('channels', part='snippet,contentDetails',
-                                      id=','.join(por_canal), maxResults=50)
-              for canal in dados_canais.get('items', []):
-                  c = por_canal.get(canal.get('id'))
-                  if c:
-                      t = canal.get('snippet', {}).get('thumbnails', {})
-                      c['logo'] = (t.get('medium') or t.get('default') or {}).get('url', '')
-                      c['uploads'] = canal.get('contentDetails', {}).get('relatedPlaylists', {}).get('uploads', '')
-          except Exception as exc:
-              print('Logos oficiais indisponíveis:', type(exc).__name__)
-
-          def buscar(termo, modalidade, channel_id=None, event_type='live'):
-              global buscas_ok
-              args = dict(part='snippet', type='video', eventType=event_type,
-                          maxResults=50, order='relevance', relevanceLanguage='pt',
-                          safeSearch='moderate', regionCode='BR')
-              if channel_id:
-                  args['channelId'] = channel_id
-              else:
-                  args['q'] = termo
-                  args['videoEmbeddable'] = 'true'
-              for item in consultar('search', **args).get('items', []):
-                  video_id = item.get('id', {}).get('videoId')
-                  if video_id and re.fullmatch(r'[A-Za-z0-9_-]{11}', video_id):
-                      candidatos.setdefault(video_id, modalidade)
-              if event_type == 'live':
-                  buscas_ok += 1
-              print('Busca realizada:', termo or por_canal[channel_id]['name'], event_type)
-
-          # Revalida os IDs ja conhecidos sem novas chamadas search.list.
-          # Isso permite acompanhar o encerramento e a mudança de horario.
-          agora = datetime.now(timezone.utc)
-          brt = timezone(timedelta(hours=-3))
-          hoje = agora.astimezone(brt).date()
-          def instante(valor):
+              for x in api('channels',part='snippet,contentDetails',id=','.join(by_channel),maxResults=50).get('items',[]):meta[x['id']]=x
+          except Exception as e:print('Metadados indisponiveis',type(e).__name__)
+          for cid,nn in by_channel.items():
+              p=meta.get(cid,{}).get('contentDetails',{}).get('relatedPlaylists',{}).get('uploads') or 'UU'+cid[2:]
               try:
-                  dt = datetime.fromisoformat(valor.replace('Z', '+00:00'))
-                  return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
-              except (ValueError, TypeError, AttributeError):
-                  return None
-
-          anterior = {}
+                  for x in api('playlistItems',part='contentDetails',playlistId=p,maxResults=20).get('items',[]):
+                      v=x.get('contentDetails',{}).get('videoId')
+                      if valid(v):ids.add(v);replay_ids.add(v)
+              except Exception as e:print('Uploads indisponiveis',nn[0]['name'],type(e).__name__)
+              for n in nn:
+                  for v in n.get('pins',[]):
+                      if valid(v):ids.add(v);replay_ids.add(v)
+          # Recheck schedules and retain a bounded replay library for each logical channel.
+          for x in old.get('schedule',[])+old.get('items',[]):
+              v=x.get('videoId');dt=instant(x.get('scheduledAt') or x.get('startedAt'))
+              if x.get('channelId') in by_channel and valid(v) and (x.get('liveStatus')=='live' or (dt and today-timedelta(days=1)<=dt.astimezone(brt.tzinfo).date()<=today+timedelta(days=7))):ids.add(v)
+          saved={}
+          for x in old.get('replays',[]):
+              cid=x.get('channelId');nid=x.get('networkId');v=x.get('videoId')
+              if cid in by_channel and valid(v) and saved.get(nid,0)<5:
+                  saved[nid]=saved.get(nid,0)+1;ids.add(v);replay_ids.add(v)
+          # One official, channel-scoped search per run: avoids multiplying quota by 28 channels.
+          active=[c for c,nn in by_channel.items() if any(n['kind']!='archive' for n in nn)]
+          def due(cid):
+              minute=brt.hour*60+brt.minute;day=(brt.weekday()+1)%7
+              for n in by_channel[cid]:
+                  if day in n.get('days',[]) and n.get('start') is not None and n['start']-60<=minute<=n['end']:
+                      return True
+              return False
+          def age(cid,event):
+              t=instant(check.get(cid,{}).get(event))
+              return (now-t).total_seconds() if t else 1e12
+          # Prioritize an expected program start only if this source was not searched in the last 3h.
+          due_sources=[c for c in active if due(c) and age(c,'live')>10800]
+          if due_sources:
+              chosen=max(due_sources,key=lambda c:age(c,'live'));event='live'
+          else:
+              chosen,event=max(((c,e) for c in active for e in ('live','upcoming')),key=lambda pair:age(*pair))
           try:
-              anterior = json.loads(Path('stanley-esportes-ao-vivo.json').read_text(encoding='utf-8'))
-              for evento in anterior.get('schedule', []) + anterior.get('items', []):
-                  if evento.get('channelId') not in por_canal:
-                      continue
-                  vid = evento.get('videoId', '')
-                  dt = instante(evento.get('scheduledAt') or evento.get('startedAt'))
-                  if re.fullmatch(r'[A-Za-z0-9_-]{11}', vid) and ((dt and hoje-timedelta(days=1) <= dt.astimezone(brt).date() <= hoje+timedelta(days=7)) or (quick and evento.get('liveStatus') == 'live')):
-                      candidatos.setdefault(vid, evento.get('modality', 'Esportes'))
-          except (OSError, ValueError, TypeError, AttributeError):
-              pass
-
-          # Consultas leves: revalida IDs e busca uploads recentes, sem search.list.
-          for c in oficiais:
-              old = next((x for x in anterior.get('officialChannels', []) if x.get('id') == c['id']), {})
-              if quick:
-                  c['queryOk'] = old.get('queryOk', False)
-                  c['scheduleQueryOk'] = old.get('scheduleQueryOk', False)
-              if not c['logo']:
-                  c['logo'] = old.get('logo', '')
-              playlist = c.pop('uploads', '') or ('UU' + c['channelId'][2:])
-              try:
-                  rows = consultar('playlistItems', part='contentDetails', playlistId=playlist, maxResults=25).get('items', [])
-                  for item in rows:
-                      vid = item.get('contentDetails', {}).get('videoId', '')
-                      if re.fullmatch(r'[A-Za-z0-9_-]{11}', vid):
-                          replay_ids.add(vid)
-                          candidatos.setdefault(vid, 'Esportes')
-              except Exception as exc:
-                  print('Uploads indisponiveis:', c['name'], type(exc).__name__)
-                  for item in anterior.get('replays', []):
-                      vid = item.get('videoId', '')
-                      if item.get('channelId') == c['channelId'] and re.fullmatch(r'[A-Za-z0-9_-]{11}', vid):
-                          replay_ids.add(vid)
-                          candidatos.setdefault(vid, 'Esportes')
-
-          if not quick or not anterior:
-              for c in oficiais:
-                  try:
-                      buscar('', 'Esportes', channel_id=c['channelId'])
-                      c['queryOk'] = True
-                  except Exception as exc:
-                      print('Consulta oficial falhou:', c['name'], type(exc).__name__)
-                  try:
-                      buscar('', 'Esportes', channel_id=c['channelId'], event_type='upcoming')
-                      c['scheduleQueryOk'] = True
-                  except Exception as exc:
-                      print('Agenda oficial indisponivel:', c['name'], type(exc).__name__)
-              if not buscas_ok:
-                  sys.exit('Nenhuma consulta funcionou; mantido o catálogo anterior.')
-          elif not candidatos:
-              sys.exit('Sem IDs para revalidar; mantido o catálogo anterior.')
-
-          bloqueios = re.compile(
-              r'camera ao vivo|webcam|transito|tempo real.*cidade|'
-              r'culto|oracao|missa|evangelho|pregacao|'
-              r'jornal da|plantao policial|horoscopo|desenho|infantil|'
-              r'filme completo|musica relaxante|lofi|cassino|aposta ao vivo|'
-              r'politica|eleicoes|guerra|noticiario geral'
-          )
-          esportes = re.compile(
-              r'\b(futebol|futsal|basquete|basketball|nba|volei|voleibol|'
-              r'handebol|tenis|tennis|corrida|automobilismo|formula 1|f1|'
-              r'esporte|esportes|sport|sports|campeonato|copa|liga|'
-              r'brasileirao|libertadores|sul americana|amistoso|'
-              r'partida|jogo|semifinal|quartas de final|final da|'
-              r'gol|atletico|cruzeiro|flamengo|palmeiras|corinthians|'
-              r'gremio|fluminense|botafogo|santos|vasco)\b'
-          )
-          partida = re.compile(r'\b(?:x|vs|versus)\b|\b(?:jogo|partida|amistoso|campeonato|torneio)\b')
-          programa = re.compile(
-              r'\b(debate|resenha|mesa redonda|pre jogo|pos jogo|'
-              r'analise|noticias do|giro esportivo|esporte|esportes|'
-              r'sports|coletiva|entrevista|react|reacao)\b'
-          )
-
-          def modalidade(titulo):
-              t = normalizar(titulo)
-              for nome, pattern in [
-                  ('Futsal', r'futsal'), ('Futevôlei', r'futevolei'),
-                  ('Vôlei', r'volei|volleyball'), ('Basquete', r'basquete|basketball|nba|nbb|euroliga'),
-                  ('Handebol', r'handebol|handball'), ('Tênis', r'tenis|tennis|atp|wta'),
-                  ('Automobilismo', r'automobilismo|formula 1|stock car|formula e|motogp'),
-                  ('Lutas', r'ufc|mma|boxe|judo|jiu jitsu|luta'),
-                  ('Futebol', r'futebol|laliga|bundesliga|serie a|serie b|serie c|brasileir|premier league|libertadores|sul americana|campeonato saudita|liga mx|ligue 1|superliga grega|uefa|copa do mundo')
-              ]:
-                  if re.search(pattern, t):
-                      return nome
-              return 'Outros esportes'
-
-          def segundos(duracao):
-              m = re.fullmatch(r'P(?:(\d+)D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', duracao or '')
-              if not m:
-                  return 0
-              d,h,mn,sec = (int(x or 0) for x in m.groups())
-              return d*86400+h*3600+mn*60+sec
-
-          itens, agenda, replays = [], [], []
-          ids = list(candidatos)
-          for inicio in range(0, len(ids), 50):
-              lote = ids[inicio:inicio+50]
-              dados = consultar('videos', part='snippet,status,liveStreamingDetails,contentDetails',
-                                id=','.join(lote), maxResults=50)
-              for video in dados.get('items', []):
-                  sn = video.get('snippet', {})
-                  st = video.get('status', {})
-                  live = video.get('liveStreamingDetails', {})
-                  vid = video.get('id', '')
-                  if vid not in candidatos or st.get('privacyStatus') != 'public':
-                      continue
-                  restricao = video.get('contentDetails', {}).get('regionRestriction', {})
-                  if ('allowed' in restricao and 'BR' not in restricao['allowed']) or 'BR' in restricao.get('blocked', []):
-                      continue
-                  titulo = sn.get('title', '').strip()
-                  canal_nome = sn.get('channelTitle', '').strip()
-                  canal_id = sn.get('channelId', '')
-                  oficial = por_canal.get(canal_id)
-                  titulo_norm = normalizar(titulo)
-                  if not titulo or bloqueios.search(titulo_norm):
-                      continue
-                  texto = normalizar(titulo + ' ' + canal_nome)
-                  if not oficial:
-                      continue
-                  cat = 'Jogos ao Vivo' if partida.search(titulo_norm) and not programa.search(titulo_norm) else 'Programas Esportivos'
-                  scheduled, started, ended = live.get('scheduledStartTime'),live.get('actualStartTime'),live.get('actualEndTime')
-                  estado=''
-                  if ended and instante(ended):
-                      estado='ended'
-                  elif sn.get('liveBroadcastContent')=='live' and instante(started):
-                      estado='live'
-                  elif sn.get('liveBroadcastContent')=='upcoming' and instante(scheduled):
-                      estado='upcoming'
-                  embed = st.get('embeddable') is True
-                  duration = segundos(video.get('contentDetails', {}).get('duration', ''))
-                  if oficial and vid in replay_ids and embed and duration >= 240 and (estado == 'ended' or (not estado and sn.get('liveBroadcastContent') == 'none')):
-                      replays.append({
-                          'id': 'esporte-reprise-'+vid, 'name': titulo, 'category': cat,
-                          'type': 'youtube', 'source': 'youtube', 'videoId': vid,
-                          'channelId': canal_id, 'networkId': oficial['id'], 'channel': canal_nome,
-                          'liveStatus': 'recorded', 'embeddable': True, 'durationSeconds': duration,
-                          'publishedAt': sn.get('publishedAt', ''), 'modality': modalidade(titulo)
-                      })
-                  if not estado:
-                      continue
-                  row = {
-                      'id': 'esporte-live-' + vid,
-                      'name': titulo,
-                      'category': cat,
-                      'type': 'youtube',
-                      'videoId': vid,
-                      'source': 'youtube',
-                      'channel': canal_nome,
-                      'channelId': canal_id,
-                      'networkId': oficial['id'] if oficial else '',
-                      'modality': modalidade(titulo) if oficial else candidatos[vid],
-                      'liveStatus': estado,
-                      'thumbnail': 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg',
-                      'scheduledAt': scheduled,
-                      'startedAt': started,
-                      'endedAt': ended,
-                      'embeddable': embed
-                  }
-                  # Mantem o catalogo atual apenas de lives reproduziveis.
-                  if estado=='live' and embed:
-                      itens.append(row)
-                  # Grade separada: apenas emissoras oficiais, incluindo restricao de player.
-                  data = instante(scheduled or started)
-                  if oficial and data and (estado=='live' or hoje <= data.astimezone(brt).date() <= hoje+timedelta(days=7)):
-                      agenda.append(row)
-
-          # A API retorna cada video pelo ID, mas mantemos deduplicacao defensiva.
-          itens=list({x['videoId']:x for x in itens}.values())
-          agenda=list({x['videoId']:x for x in agenda}.values())
-          for item in agenda:
-              c = por_canal[item['channelId']]
-              if item['liveStatus']=='live':
-                  c['liveCount'] += 1
-              if item['liveStatus']=='upcoming':
-                  c['upcomingCount'] += 1
-          itens.sort(key=lambda x: (not bool(x['networkId']), x['category'] != 'Jogos ao Vivo', x['channel'], x['name']))
-          agenda.sort(key=lambda x: (instante(x['scheduledAt'] or x['startedAt']), x['channel'], x['name']))
-          replays.sort(key=lambda x: x['publishedAt'], reverse=True)
-          saida = {
-              'version': 6,
-              'replays': replays,
-              'officialChannels': oficiais,
-              'source': 'YouTube Data API - programação das três emissoras oficiais',
-              'updatedAt': datetime.now(timezone.utc).isoformat(),
-              'count': len(itens),
-              'items': itens,
-              'schedule': agenda,
-              'scheduleCount': len(agenda)
-          }
-          Path('stanley-esportes-ao-vivo.json').write_text(
-              json.dumps(saida, ensure_ascii=False, indent=2) + '\n',
-              encoding='utf-8'
-          )
-          print('Transmissoes esportivas aprovadas:', len(itens), '| Reprises:', len(replays))
+              found=api('search',part='snippet',type='video',eventType=event,channelId=chosen,maxResults=50,regionCode='BR').get('items',[])
+              for x in found:
+                  v=x.get('id',{}).get('videoId')
+                  if valid(v):ids.add(v)
+              check.setdefault(chosen,{})[event]=now.isoformat()
+          except Exception as e:print('Busca em rodizio indisponivel',type(e).__name__)
+          if not ids:sys.exit('Sem candidatos validados; preservado catalogo anterior.')
+          items=[];schedule=[];replays=[]
+          blocked=re.compile(r'camera ao vivo|webcam|horoscopo|cassino|aposta ao vivo|filme completo|culto|pregacao')
+          for offset in range(0,len(ids),50):
+              chunk=sorted(ids)[offset:offset+50]
+              # Failure here aborts publication rather than overwriting valid data with partial statuses.
+              for v in api('videos',part='snippet,status,liveStreamingDetails,contentDetails',id=','.join(chunk),maxResults=50).get('items',[]):
+                  sn=v.get('snippet',{});st=v.get('status',{});lv=v.get('liveStreamingDetails',{});cd=v.get('contentDetails',{})
+                  vid=v.get('id');cid=sn.get('channelId');title=sn.get('title','').strip();t=norm(title)
+                  if vid not in ids or cid not in by_channel or st.get('privacyStatus')!='public' or not title or blocked.search(t):continue
+                  reg=cd.get('regionRestriction',{})
+                  if ('allowed' in reg and 'BR' not in reg['allowed']) or 'BR' in reg.get('blocked',[]):continue
+                  embed=st.get('embeddable') is True
+                  scheduled,started,ended=lv.get('scheduledStartTime'),lv.get('actualStartTime'),lv.get('actualEndTime')
+                  state='ended' if instant(ended) else 'live' if sn.get('liveBroadcastContent')=='live' and instant(started) else 'upcoming' if sn.get('liveBroadcastContent')=='upcoming' and instant(scheduled) else 'recorded' if sn.get('liveBroadcastContent')=='none' else ''
+                  dur=seconds(cd.get('duration'))
+                  for n in by_channel[cid]:
+                      if n.get('pattern') and not re.search(n['pattern'],t) and vid not in n.get('pins',[]):continue
+                      if n['kind']=='archive' and state not in ('ended','recorded'):continue
+                      cat='Programas Esportivos' if n['kind']!='channel' else 'Esportes'
+                      mod='Programas esportivos' if n['kind']!='channel' else 'Futsal' if 'futsal' in t or n['id'] in ('lnf','cbfs') else 'Basquete' if n['id']=='nbb' or re.search('basquete|basketball|nba',t) else 'Futebol' if re.search('futebol|brasileir|bundesliga|copa|paulist|mineiro',t) else 'Outros esportes'
+                      row=dict(id='esporte-'+n['id']+'-'+vid,name=title,category=cat,type='youtube',source='youtube',videoId=vid,channelId=cid,networkId=n['id'],channel=sn.get('channelTitle',''),modality=mod,liveStatus=state,scheduledAt=scheduled,startedAt=started,endedAt=ended,embeddable=embed,publishedAt=sn.get('publishedAt',''),durationSeconds=dur)
+                      if state in ('ended','recorded') and embed and (vid in replay_ids or state=='ended') and dur>=(60 if vid in n.get('pins',[]) else 240):
+                          replays.append(dict(row,liveStatus='recorded'))
+                      if n['kind']=='archive':continue
+                      if state=='live' and embed:items.append(row)
+                      dt=instant(scheduled or started)
+                      if state in ('live','upcoming','ended') and dt and (state=='live' or today<=dt.astimezone(brt.tzinfo).date()<=today+timedelta(days=7)):schedule.append(row)
+          def dedup(rows):
+              return list({(x['networkId'],x['videoId']):x for x in rows}.values())
+          replays=sorted(dedup(replays),key=lambda x:x.get('publishedAt',''),reverse=True)
+          replay_count={};retained=[]
+          for x in replays:
+              k=x['networkId'];replay_count[k]=replay_count.get(k,0)+1
+              if replay_count[k]<=12:retained.append(x)
+          items=dedup(items);schedule=dedup(schedule)
+          schedule.sort(key=lambda x:x.get('scheduledAt') or x.get('startedAt') or '')
+          official=[]
+          for n in networks:
+              cid=n['channelId'];th=meta.get(cid,{}).get('snippet',{}).get('thumbnails',{})
+              logo=(th.get('medium') or th.get('default') or {}).get('url','') or oldmeta.get(n['id'],{}).get('logo','')
+              official.append(dict(id=n['id'],name=n['name'],channelId=cid,logo=logo,queryOk=n['kind']=='archive' or age(cid,'live')<=86400,scheduleQueryOk=n['kind']=='archive' or age(cid,'upcoming')<=172800,liveCount=sum(x['networkId']==n['id'] for x in items),upcomingCount=sum(x['networkId']==n['id'] and x['liveStatus']=='upcoming' for x in schedule)))
+          data=dict(version=7,source='YouTube Data API - canais oficiais e programas',updatedAt=now.isoformat(),officialChannels=official,sourceChecks=check,items=items,count=len(items),schedule=schedule,scheduleCount=len(schedule),replays=retained)
+          path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('Opções:',len(official),'Lives:',len(items),'Eventos:',len(schedule),'Reprises:',len(retained))
           PY
 
       - name: Publicar catalogo
