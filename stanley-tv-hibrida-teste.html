@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#07120d">
-<title>STANLEY TV HÍBRIDA V2.6.1 | Guia Esportivo</title>
+<title>STANLEY TV HÍBRIDA V2.6.2 | Guia Esportivo</title>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#070e0c;--panel:#0d1c16;--accent:#24e99b;--text:#f4fff9;--muted:#a5bfb0;--line:#2a4f3e}
@@ -488,7 +488,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     urls: ['https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8'],
     source: 'iptv'
   }];
-  const groups = ['TV ao vivo', 'Infantis ao Vivo', 'Infantil', 'Anime', 'Esportes', 'Jogos ao Vivo', 'Programas Esportivos', 'Filmes', 'Séries', 'Notícias', 'Música', 'Documentários', 'Entretenimento', 'Comedy Central', 'Educação', 'Outros'];
+  const groups = ['TV ao vivo', 'Infantis ao Vivo', 'Infantil', 'Anime', 'Esportes', 'Programas Esportivos', 'Filmes', 'Séries', 'Notícias', 'Música', 'Documentários', 'Entretenimento', 'Comedy Central', 'Educação', 'Outros'];
   let saved = {
       items: [],
       favs: []
@@ -729,7 +729,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     if(catalogMemo&&catalogRefs&&refs.every((r,i)=>r===catalogRefs[i]))return catalogMemo;
     catalogRefs=refs;
     const manuais=saved.items.filter(x=>x&&x.type==='youtube'&&x.videoId);
-    catalogMemo=mergeCatalog(fixed.concat(manuais,filmesAutomaticos,esportesAutomaticos,comedyAutomaticos,infantilAutomaticos,iptv),fastChannels);
+    catalogMemo=mergeCatalog(fixed.concat(manuais,filmesAutomaticos,comedyAutomaticos,infantilAutomaticos,iptv).filter(c=>c.category!=='Jogos ao Vivo'&&!c.fast&&c.source!=='fast'&&!/^fast-/.test(c.id||'')),[]);
     return catalogMemo;
   }
   function fastList(){return items().filter(c=>c.fast);}
@@ -767,20 +767,14 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       if(!Array.isArray(dados.items))throw Error('Catálogo esportivo inválido');
       sportsSnapshot=dados.updatedAt||null;
       sportsNetworkMeta=(Array.isArray(dados.officialChannels)?dados.officialChannels:[]).filter(x=>x&&networkById(x.id)&&networkById(x.id).channelId===x.channelId).map(x=>({id:x.id,queryOk:x.queryOk===true,scheduleQueryOk:x.scheduleQueryOk===true,logo:networkLogo(x.logo)}));
-      const seen=new Set();
-      esportesAutomaticos=dados.items.filter(x=>{
-        if(!x||typeof x.name!=='string'||!x.name.trim()||!/^[a-zA-Z0-9_-]{11}$/.test(x.videoId||'')||seen.has(x.videoId))return false;
-        seen.add(x.videoId);return true;
-      }).map(x=>{
-        const network=networkByChannel(x.channelId);
-        return {id:x.id||'esporte-live-'+x.videoId,name:x.name,category:x.category==='Jogos ao Vivo'?'Jogos ao Vivo':'Programas Esportivos',type:'youtube',videoId:x.videoId,source:'youtube',liveStatus:'live',networkId:network?network.id:'',networkName:network?network.name:''};
-      });
+      // Lives da API ficam somente no guia das emissoras, nunca no catálogo geral.
+      esportesAutomaticos=[];
       sportsGuide=guideParse(dados);guideVersion=Array.isArray(dados.schedule)?4:3;
       sportsReplays=parseSportsReplays(dados);
       sportsLoadState='ready';
       render();
       sportsAutoRefresh();
-      console.log('STANLEY SPORTS: '+esportesAutomaticos.length+' transmissões carregadas.');
+      console.log('STANLEY SPORTS: '+sportsGuide.length+' eventos oficiais carregados.');
     }catch(erro){
       sportsLoadState='error';
       render();
@@ -891,7 +885,6 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       const networkMenu=makeButton('Programação Esportiva',()=>{query='';$('search').value='';guideNetwork='all';guideDay='today';guideSport='all';setView('sports-networks','Todos');},'child'+(category==='Lista'&&(section==='sports-networks'||section==='sports-network')?' active':''));
       networkMenu.dataset.fastKey='sports-networks-menu';
       menu.append(networkMenu);
-      botaoFilho('Jogos ao Vivo', 'youtube', 'Jogos ao Vivo');
       botaoFilho('Programas Esportivos', 'youtube', 'Programas Esportivos');
       menu.append(makeButton('Futebol de Hoje', () => {
         if (typeof window.stanleyAbrirFutebolHoje === 'function') {
@@ -910,17 +903,6 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     const div = document.createElement('div');
     div.className = 'sep';
     menu.append(div);
-    const fastBtn = makeButton('📡 STANLEY FAST TV', () => setView('fast', 'Todos'), 'parent' + (category === 'Lista' && section === 'fast' ? ' active' : ''));
-    fastBtn.dataset.fastKey = 'fast-menu';
-    menu.append(fastBtn);
-    if (section === 'fast' && category === 'Lista') {
-      const cats = ['Todos'].concat(groups.filter(cat => fastList().some(c => (c.fastCategory || c.category) === cat)));
-      cats.forEach(cat => {
-        const b = makeButton(cat === 'Todos' ? 'Todos os canais gratuitos' : cat, () => setView('fast', cat), 'child' + (sub === cat ? ' active' : ''));
-        b.dataset.fastKey = 'fast-category-' + cat;
-        menu.append(b);
-      });
-    }
     botaoPai('📺 IPTV', 'iptv');
     if (menusAbertos.iptv) {
       botaoFilho('Todos os canais', 'iptv', 'Todos');
@@ -932,7 +914,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     botaoPai('▶ YouTube', 'youtube');
     if (menusAbertos.youtube) {
       botaoFilho('Todos os vídeos', 'youtube', 'Todos');
-      const categoriasOrganizadas = ['Esportes', 'Jogos ao Vivo', 'Programas Esportivos', 'Infantil', 'Infantis ao Vivo', 'Anime'];
+      const categoriasOrganizadas = ['Esportes', 'Programas Esportivos', 'Infantil', 'Infantis ao Vivo', 'Anime'];
       for (const cat of groups) {
         if (categoriasOrganizadas.includes(cat)) continue;
         if (!items().some(c => hasSource(c,'youtube') && c.category === cat)) continue;
@@ -1683,7 +1665,8 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       if (!resp.ok) throw Error('HTTP ' + resp.status);
       const doc = await resp.json();
       if (!Array.isArray(doc.playlists)) throw Error('Catálogo inválido');
-      fastChannels = readFastChannels(doc);
+      // O catálogo FAST foi retirado; o IPTV continua independente.
+      fastChannels = [];
       render();
       const records = [];
       let failCount = 0;
@@ -2175,10 +2158,8 @@ render = function(){
     }
   );
 
-  secaoHome('STANLEY FAST TV', todos.filter(function(c){ return c.fast; }), function(){ setView('fast','Todos'); });
 
   var categorias = [
-    'Jogos ao Vivo',
     'TV ao vivo',
     'Esportes',
     'Programas Esportivos',
@@ -2643,12 +2624,12 @@ render = function(){
   video.addEventListener('pause',update);
   video.addEventListener('volumechange',update);
 
-  document.title = 'STANLEY TV HÍBRIDA V2.6.1';
+  document.title = 'STANLEY TV HÍBRIDA V2.6.2';
 
   var version = document.querySelector('.brand small');
 
   if(version){
-    version.textContent = 'HÍBRIDA · V2.6.1';
+    version.textContent = 'HÍBRIDA · V2.6.2';
   }
 
   setInterval(update,500);
@@ -2699,7 +2680,7 @@ render = function(){
 .guide-time{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#f4fff9;text-align:center}
 .guide-event-body{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
 </style>
-<!-- STANLEY TV HÍBRIDA V2.6.1 — TELA CHEIA XSTICK / TV BOX -->
+<!-- STANLEY TV HÍBRIDA V2.6.2 — TELA CHEIA XSTICK / TV BOX -->
 <style>
 html.stanley-expanded,body.stanley-expanded{overflow:hidden!important}
 #shade.on{display:block!important;position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;height:100%!important;background:#000!important;z-index:2147483645!important}
@@ -2726,7 +2707,7 @@ html.stanley-expanded,body.stanley-expanded{overflow:hidden!important}
 </style>
 
 <style>
-/* STANLEY TV HÍBRIDA · sala esportiva V2.6.1 */
+/* STANLEY TV HÍBRIDA · sala esportiva V2.6.2 */
 #shell.sports-tv-mode{display:block!important;padding:0!important;background:#07110e;min-height:100vh}
 #shell.sports-tv-mode .side{display:none!important}
 #shell.sports-tv-mode .main{max-width:1650px;margin:0 auto;padding:20px 24px 32px}
@@ -2780,6 +2761,19 @@ html.stanley-expanded,body.stanley-expanded{overflow:hidden!important}
 @media(max-width:930px){#shell.sports-tv-mode .main{padding:14px}#shell.sports-tv-mode .layout{grid-template-columns:minmax(185px,29%) minmax(0,1fr)!important;gap:10px}#sportsAgenda .guide-event{grid-template-columns:46px minmax(0,1fr) auto}#sportsAgenda .guide-event-thumb{display:none}#cards .sports-channel{gap:6px;padding:8px 5px}.sports-channel-logo{width:30px;height:30px;flex-basis:30px}.sports-channel-info strong{font-size:14px}}
 @media(max-width:650px) and (orientation:portrait){#shell.sports-tv-mode .main{padding:12px}#shell.sports-tv-mode .topbar{float:none;max-width:100%;justify-content:flex-start}#shell.sports-tv-mode .topbar .search{max-width:100%;flex:1}#shell.sports-tv-mode .heading{font-size:21px;margin-bottom:10px}#shell.sports-tv-mode .layout{display:flex!important;flex-direction:column;gap:10px}#shell.sports-tv-mode .catalog,#sportsAgenda{width:100%}#shell.sports-tv-mode #player:not(.expanded){order:1}#shell.sports-tv-mode .catalog{order:0}#sportsAgenda{order:2}.sports-back{margin-bottom:10px}.sports-channel-list{gap:6px}#cards .sports-channel{min-height:53px}.sports-list-footer{margin-top:9px;padding-top:9px}}
 @supports not (aspect-ratio:16/9){#shell.sports-tv-mode #player:not(.expanded) #screen{height:240px}}
+</style>
+<style>
+#menu button,.guide-filter,.sports-channel-info strong,.sports-channel-status,.guide-event-title,.card .name,.card .sub{white-space:normal;word-break:normal;overflow-wrap:break-word;hyphens:none;line-height:1.35}
+#menu button{height:auto;min-height:42px;overflow:visible;text-overflow:clip}
+#shell.sports-tv-mode .sports-channel-info{min-width:0;flex:1 1 auto}
+#shell.sports-tv-mode .sports-channel-status{font-size:11px}
+#shell.sports-tv-mode .sports-channel-logo{flex-shrink:0}
+#shell.sports-tv-mode .sports-channel-play{flex-shrink:0}
+#sportsAgenda .guide-event-body{min-width:0}
+#sportsAgenda .guide-event-title{white-space:normal;word-break:normal;overflow-wrap:break-word}
+#sportsAgenda .guide-watch{white-space:normal;word-break:normal;max-width:130px}
+@media(min-width:651px) and (max-width:1050px){#shell.sports-tv-mode .layout{grid-template-columns:minmax(220px,29%) minmax(0,1fr)!important}#cards .sports-channel-info strong{font-size:14px}#cards .sports-channel{gap:6px}}
+@media(max-width:750px){#menu button{max-width:200px}}
 </style>
 </body></html>
 
