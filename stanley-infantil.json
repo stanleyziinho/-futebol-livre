@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T17:29:57.978528+00:00",
-  "count": 77,
+  "updatedAt": "2026-12-21T21:18:50.745500+00:00",
+  "count": 79,
   "items": [
+    {
+      "id": "infantil-MsJEoq1cS4A",
+      "name": "O Melhor Presente de Rigby para Mordecai 🎁🦝  Apenas um Show | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "MsJEoq1cS4A",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-21T20:00:37Z"
+    },
+    {
+      "id": "infantil-YChjhk1Oo-I",
+      "name": "É Assim um Natal com a Família Watterson 🎄🏠 | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "YChjhk1Oo-I",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-21T08:00:03Z"
+    },
+    {
+      "id": "infantil-juoG7o9RnhA",
+      "name": "CLARÊNCIO E SUAS EXPERIÊNCIAS COM OS CACHORROS | CLARÊNCIO. O OTIMISTA | CARTOON NETWORK",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "juoG7o9RnhA",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-20T22:00:13Z"
+    },
     {
       "id": "infantil-GckT-Y7PznU",
       "name": "Não Coloque Esta Playlist no Natal 🚫🎵 | Cartoon Network Brasil",
@@ -722,16 +752,6 @@
       "source": "youtube",
       "channel": "Cartoon Network Brasil",
       "publishedAt": "2026-09-30T20:00:05Z"
-    },
-    {
-      "id": "infantil-eVT57Gk4EOs",
-      "name": "💙 EPISÓDIOS COMPLETOS! | A Tripulação em Ação | Big Blue  🫧",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "eVT57Gk4EOs",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-28T20:00:11Z"
     },
     {
       "id": "infantil-6Lr5ypNOg7Y",
