@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-20T17:30:07.834511+00:00",
+  "updatedAt": "2026-12-21T21:17:18.986588+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6483,
+  "count": 6486,
   "items": [
+    {
+      "id": "comedy-ZNuClDMjnl0",
+      "name": "Superstição | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "ZNuClDMjnl0",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZNuClDMjnl0/hqdefault.jpg",
+      "publishedAt": "2026-12-21T21:00:32Z"
+    },
+    {
+      "id": "comedy-7PSAUGuFvAE",
+      "name": "Loteria | Kenan e Kel",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "7PSAUGuFvAE",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3RRU5C0xyO4nN2XEevbLsP",
+          "name": "Kenan & Kel"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7PSAUGuFvAE/hqdefault.jpg",
+      "publishedAt": "2026-12-21T00:00:47Z"
+    },
+    {
+      "id": "comedy-NPoGaxxy4cA",
+      "name": "Jantar | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "NPoGaxxy4cA",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NPoGaxxy4cA/hqdefault.jpg",
+      "publishedAt": "2026-12-20T21:00:28Z"
+    },
     {
       "id": "comedy-FoGQhsmLPdg",
       "name": "Quando me perguntam dos planos pro recesso #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
