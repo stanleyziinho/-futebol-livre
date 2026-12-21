@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#07120d">
-<title>STANLEY TV HÍBRIDA V2.5.2 | Guia Esportivo</title>
+<title>STANLEY TV HÍBRIDA V2.5.3 | Guia Esportivo</title>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#070e0c;--panel:#0d1c16;--accent:#24e99b;--text:#f4fff9;--muted:#a5bfb0;--line:#2a4f3e}
@@ -1183,6 +1183,98 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
   function diagnostic(msg) {
     $('diagnostic').textContent = msg;
   }
+
+  // Player YouTube oficial: compatibilidade TV Box / XSTICK.
+  var ytPlayer=null, ytGeneration=0, ytPending=null, ytReady=false, ytMutedFallback=false, ytPaused=true, ytFallbackTried=false, ytWatch='', ytAPIRequested=false;
+  function fitVideoFrame(){
+    var screen=$('screen'),frame=$('youtube');
+    if(!screen||!frame||frame.classList.contains('hidden'))return;
+    var bw=screen.clientWidth,bh=screen.clientHeight;
+    if(!bw||!bh)return;
+    var w=Math.floor(Math.min(bw,bh*16/9)),h=Math.floor(w*9/16);
+    frame.style.setProperty('position','absolute','important');
+    frame.style.setProperty('width',w+'px','important');
+    frame.style.setProperty('height',h+'px','important');
+    frame.style.setProperty('left',Math.floor((bw-w)/2)+'px','important');
+    frame.style.setProperty('top',Math.floor((bh-h)/2)+'px','important');
+    frame.style.setProperty('right','auto','important');
+    frame.style.setProperty('bottom','auto','important');
+  }
+  function fitPlayer(){
+    var p=$('player'),screen=$('screen');
+    if(!p||!screen)return;
+    if(!p.classList.contains('expanded')){
+      var w=screen.clientWidth;
+      if(w)screen.style.setProperty('height',Math.max(120,Math.floor(w*9/16))+'px','important');
+    }else screen.style.removeProperty('height');
+    fitVideoFrame();
+  }
+  function fitSoon(){fitPlayer();setTimeout(fitPlayer,100);setTimeout(fitPlayer,350);}
+  window.addEventListener('resize',fitSoon,false);
+  window.addEventListener('orientationchange',fitSoon,false);
+  function resetYouTube(){
+    ytGeneration++;ytPending=null;ytReady=false;ytPaused=true;ytMutedFallback=false;ytFallbackTried=false;ytWatch='';
+    var old=$('youtube');
+    if(!old)return;
+    if(ytPlayer){
+      var fresh=old.cloneNode(false);
+      fresh.removeAttribute('src');fresh.removeAttribute('style');fresh.classList.add('hidden');
+      try{ytPlayer.destroy();}catch(e){}
+      ytPlayer=null;
+      if(old.parentNode)old.parentNode.replaceChild(fresh,old);
+      else $('screen').insertBefore(fresh,$('notice'));
+    } else {old.src='about:blank';old.removeAttribute('style');old.classList.add('hidden');}
+  }
+  function ytStatus(msg){diagnostic(msg);if(current)$('playerSub').textContent=current.category+' · YouTube · '+msg;}
+  function onYtBlocked(player){
+    if(!ytFallbackTried){
+      ytFallbackTried=true;ytMutedFallback=true;
+      try{player.mute();player.playVideo();ytStatus('Início sem som; pressione ▶ para ativar áudio.');return;}catch(e){}
+    }
+    ytStatus('Pressione ▶ no controle ou no vídeo para iniciar.');
+  }
+  function attachYT(){
+    if(!ytPending||ytPlayer||!window.YT||typeof window.YT.Player!=='function')return;
+    var gen=ytPending.gen, frame=$('youtube');if(!frame||gen!==ytGeneration)return;
+    try{
+      ytPlayer=new window.YT.Player(frame,{
+        events:{
+          onReady:function(e){if(gen!==ytGeneration)return;ytReady=true;fitSoon();try{e.target.playVideo();}catch(err){ytStatus('Pressione ▶ para iniciar.');}},
+          onStateChange:function(e){if(gen!==ytGeneration)return;ytPaused=e.data!==1;if(e.data===1){try{ytMutedFallback=e.target.isMuted();}catch(err){}ytStatus(ytMutedFallback?'Sem som; pressione ▶ para ativar áudio.':'Reproduzindo');}},
+          onAutoplayBlocked:function(e){if(gen===ytGeneration)onYtBlocked(e.target);},
+          onError:function(e){if(gen!==ytGeneration)return;ytPaused=true;ytStatus(e.data===101||e.data===150?'Incorporação bloqueada. Use Mais opções → Abrir no YouTube.':'Vídeo indisponível ou com restrições.');}
+        }
+      });
+    }catch(e){ytPlayer=null;}
+  }
+  function initYTAPI(){
+    if(window.YT&&typeof window.YT.Player==='function'){attachYT();return;}
+    if(ytAPIRequested)return;
+    ytAPIRequested=true;
+    var previous=window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady=function(){if(typeof previous==='function')try{previous();}catch(e){}attachYT();};
+    var sc=document.createElement('script');sc.async=true;sc.src='https://www.youtube.com/iframe_api';sc.onerror=function(){ytAPIRequested=false;};
+    document.head.appendChild(sc);
+  }
+  function startYouTube(id){
+    var frame=$('youtube'),gen=ytGeneration;
+    ytPending={gen:gen};ytWatch='https://www.youtube.com/watch?v='+encodeURIComponent(id);
+    var origin=location.protocol+'//'+location.host;
+    frame.src='https://www.youtube.com/embed/'+encodeURIComponent(id)+'?playsinline=1&rel=0&autoplay=1&controls=1&enablejsapi=1&origin='+encodeURIComponent(origin);
+    initYTAPI();fitSoon();
+    setTimeout(function(){if(gen!==ytGeneration)return;attachYT();},500);
+    setTimeout(function(){if(gen===ytGeneration&&ytPaused)ytStatus('Se não iniciar, pressione ▶ no controle.');},6500);
+  }
+  window.stanleyYTState=function(){return {ready:ytReady,paused:ytPaused,muted:ytMutedFallback,url:ytWatch};};
+  window.stanleyYTPlay=function(){
+    if(!ytPlayer||!ytReady){var f=$('youtube');if(f)f.focus();ytStatus('Use o play do próprio vídeo.');return;}
+    try{
+      if(ytMutedFallback){ytPlayer.unMute();ytMutedFallback=false;ytPlayer.playVideo();}
+      else if(ytPaused){ytPlayer.playVideo();}
+      else{ytPlayer.pauseVideo();}
+    }catch(e){ytStatus('Use o play do próprio vídeo.');}
+  };
+
   function clear() {
     seq++;
     if(sourceTimer!==null){clearTimeout(sourceTimer);sourceTimer=null;}
@@ -1200,9 +1292,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       v.removeAttribute('src');
       v.load();
     } catch (_unused8) {}
-    const y = $('youtube');
-    y.src = 'about:blank';
-    y.classList.add('hidden');
+    resetYouTube();
     v.classList.add('hidden');
   }
   function sourceOptions(c) {
@@ -1236,6 +1326,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     activeHlsOffset=Math.max(0,Number(requestedOffset)||0);
     const mode=modes[activeMode];
     $('shell').classList.add('mini-on');
+    fitSoon();
     $('playing').textContent=c.name;
     $('playerSub').textContent=c.category + (mode&&mode.type==='embed'?' · Player oficial':mode&&mode.type==='youtube'?' · YouTube':' · IPTV') + (sourceCount(c)>1?' · '+sourceCount(c)+' fontes':'');
     $('liveBadge').textContent=mode&&mode.type==='youtube'?'VÍDEO':'TV';
@@ -1248,7 +1339,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       const frame=$('youtube');
       frame.title=mode.type==='embed'?'Player oficial de '+c.name:'Player oficial do YouTube';
       frame.classList.remove('hidden');
-      frame.src=mode.type==='embed'?mode.url:'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(mode.videoId)+'?playsinline=1&rel=0&autoplay=1';
+      if(mode.type==='youtube')startYouTube(mode.videoId);else{frame.src=mode.url;fitSoon();}
       $('notice').classList.add('hidden');
       diagnostic('Fonte '+(activeMode+1)+' de '+modes.length+' · Se necessário, use os controles do próprio vídeo.');
       return;
@@ -1408,6 +1499,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     expand.textContent = expanded ? '↙ Reduzir' : '⛶ Expandir';
     expand.setAttribute('aria-pressed', expanded ? 'true' : 'false');
     expand.setAttribute('title', expanded ? 'Reduzir player' : 'Tela cheia');
+    fitSoon();
   }
   function advance(d) {
     if (!shown.length) return;
@@ -2261,6 +2353,9 @@ render = function(){
   var play = create('premiumPlay');
   var audio = create('premiumAudio');
   var more = create('premiumMore');
+  var youtubeExternal=document.createElement('button');
+  youtubeExternal.id='premiumYoutubeExternal';youtubeExternal.textContent='Abrir no YouTube';
+  youtubeExternal.onclick=function(){var st=window.stanleyYTState&&window.stanleyYTState();if(st&&st.url)location.href=st.url;};
 
   var options = document.createElement('div');
   options.className = 'premium-options';
@@ -2269,6 +2364,7 @@ render = function(){
   options.appendChild(track);
   options.appendChild(retry);
   options.appendChild(sourceNext);
+  options.appendChild(youtubeExternal);
 
   player.appendChild(options);
 
@@ -2293,6 +2389,8 @@ render = function(){
   }
 
   play.onclick = function(){
+    var f=button('youtube');
+    if(f&&!f.classList.contains('hidden')){if(window.stanleyYTPlay)window.stanleyYTPlay();return;}
     if(video.classList.contains('hidden'))return;
     if(video.paused){
       try{
@@ -2367,12 +2465,13 @@ render = function(){
       minimize.textContent = '−';
     }
 
-    var isYoutube =
-      !youtube.classList.contains('hidden');
+    var activeFrame=button('youtube');
+    var isYoutube=activeFrame&&!activeFrame.classList.contains('hidden');
+    var ytState=window.stanleyYTState?window.stanleyYTState():null;
+    var ytOfficial=isYoutube&&ytState&&ytState.url;
+    youtubeExternal.style.display=ytOfficial?'':'none';
 
-    play.classList.toggle(
-      'premium-hidden',isYoutube
-    );
+    play.classList.toggle('premium-hidden',isYoutube&&!ytOfficial);
 
     audio.classList.toggle(
       'premium-hidden',isYoutube
@@ -2388,8 +2487,8 @@ render = function(){
 
     paint(
       play,
-      video.paused?'play':'pause',
-      video.paused?'Reproduzir':'Pausar'
+      ytOfficial?(ytState.paused||ytState.muted?'play':'pause'):(video.paused?'play':'pause'),
+      ytOfficial?(ytState.muted?'Ativar som':ytState.paused?'Reproduzir':'Pausar'):(video.paused?'Reproduzir':'Pausar')
     );
 
     paint(
@@ -2429,12 +2528,12 @@ render = function(){
   video.addEventListener('pause',update);
   video.addEventListener('volumechange',update);
 
-  document.title = 'STANLEY TV HÍBRIDA V2.5.2';
+  document.title = 'STANLEY TV HÍBRIDA V2.5.3';
 
   var version = document.querySelector('.brand small');
 
   if(version){
-    version.textContent = 'HÍBRIDA · V2.5.2';
+    version.textContent = 'HÍBRIDA · V2.5.3';
   }
 
   setInterval(update,500);
@@ -2485,7 +2584,7 @@ render = function(){
 .guide-time{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#f4fff9;text-align:center}
 .guide-event-body{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
 </style>
-<!-- STANLEY TV HÍBRIDA V2.5.2 — TELA CHEIA XSTICK / TV BOX -->
+<!-- STANLEY TV HÍBRIDA V2.5.3 — TELA CHEIA XSTICK / TV BOX -->
 <style>
 html.stanley-expanded,body.stanley-expanded{overflow:hidden!important}
 #shade.on{display:block!important;position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;height:100%!important;background:#000!important;z-index:2147483645!important}
@@ -2504,5 +2603,12 @@ html.stanley-expanded,body.stanley-expanded{overflow:hidden!important}
 #player.expanded #expand{color:#48ff92!important}
 @media(max-height:400px){#player.expanded .player-head{height:34px!important}#player.expanded #screen{top:34px!important;bottom:40px!important}#player.expanded .controls{height:40px!important;padding:2px 8px!important}#player.expanded .controls button{height:34px!important}#player.expanded .premium-options{bottom:40px!important}}
 </style>
+<style>
+#shell.mini-on #player:not(.expanded){position:fixed;top:auto;left:auto;right:18px;bottom:18px;width:380px;max-width:44vw;min-width:0;z-index:20}
+#shell.mini-on #player:not(.expanded) #screen{position:relative;overflow:hidden;background:#000}
+#screen #youtube{position:absolute;left:0;top:0;width:100%;height:100%;border:0}
+@media(max-width:750px) and (orientation:portrait){#shell.mini-on #player:not(.expanded){right:10px;bottom:10px;width:76vw;max-width:340px}}
+</style>
 </body></html>
+
 
