@@ -76,6 +76,14 @@ jobs:
           for x in old.get('schedule',[])+old.get('items',[]):
               v=x.get('videoId');dt=instant(x.get('scheduledAt') or x.get('startedAt'))
               if x.get('channelId') in by_channel and valid(v) and (x.get('liveStatus')=='live' or (dt and today-timedelta(days=1)<=dt.astimezone(brt.tzinfo).date()<=today+timedelta(days=7))):ids.add(v)
+          # Revalidate the frozen lineups, even when videos have left the recent uploads list.
+          previous_linear=old.get('linear',{})
+          for plan in previous_linear.get('days',[]):
+              for rows in plan.get('channels',{}).values():
+                  for x in rows[:12]:
+                      v=x.get('videoId')
+                      if x.get('channelId') in by_channel and valid(v):
+                          ids.add(v);replay_ids.add(v)
           saved={}
           for x in old.get('replays',[]):
               cid=x.get('channelId');nid=x.get('networkId');v=x.get('videoId')
@@ -147,7 +155,34 @@ jobs:
               cid=n['channelId'];th=meta.get(cid,{}).get('snippet',{}).get('thumbnails',{})
               logo=(th.get('medium') or th.get('default') or {}).get('url','') or oldmeta.get(n['id'],{}).get('logo','')
               official.append(dict(id=n['id'],name=n['name'],channelId=cid,logo=logo,queryOk=n['kind']=='archive' or age(cid,'live')<=86400,scheduleQueryOk=n['kind']=='archive' or age(cid,'upcoming')<=172800,liveCount=sum(x['networkId']==n['id'] for x in items),upcomingCount=sum(x['networkId']==n['id'] and x['liveStatus']=='upcoming' for x in schedule)))
-          data=dict(version=7,source='YouTube Data API - canais oficiais e programas',updatedAt=now.isoformat(),officialChannels=official,sourceChecks=check,items=items,count=len(items),schedule=schedule,scheduleCount=len(schedule),replays=retained)
+          # Shared wall clock: midnight in Brasilia, in milliseconds UTC.
+          def midnight(day):
+              return int(datetime(day.year,day.month,day.day,tzinfo=brt.tzinfo).timestamp()*1000)
+          by_key={(r['networkId'],r['videoId']):r for r in replays}
+          def make_plan(day,freeze):
+              stamp=midnight(day)
+              previous=next((p for p in previous_linear.get('days',[]) if p.get('startMs')==stamp),{})
+              channels={}
+              for n in networks:
+                  nid=n['id']
+                  available=[r for r in retained if r['networkId']==nid]
+                  prior=previous.get('channels',{}).get(nid,[])
+                  if freeze and prior:
+                      # A removed/restricted video is left as a timed gap, never played.
+                      # This preserves start times of every other slot for all clients.
+                      rows=[]
+                      for x in prior[:12]:
+                          fresh=by_key.get((nid,x.get('videoId')))
+                          d=int(x.get('slotSeconds') or x.get('durationSeconds') or 0)
+                          if d<=0:continue
+                          if fresh:rows.append(dict(fresh,slotSeconds=d,available=True))
+                          else:rows.append(dict(x,slotSeconds=d,available=False))
+                  else:
+                      rows=[dict(r,slotSeconds=r['durationSeconds'],available=True) for r in available]
+                  if rows:channels[nid]=rows
+              return dict(startMs=stamp,channels=channels)
+          linear=dict(version=1,days=[make_plan(today,True),make_plan(today+timedelta(days=1),False)])
+          data=dict(version=8,linear=linear,source='YouTube Data API - canais oficiais e programas',updatedAt=now.isoformat(),officialChannels=official,sourceChecks=check,items=items,count=len(items),schedule=schedule,scheduleCount=len(schedule),replays=retained)
           path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
           print('Opções:',len(official),'Lives:',len(items),'Eventos:',len(schedule),'Reprises:',len(retained))
           PY
@@ -164,4 +199,3 @@ jobs:
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
-
