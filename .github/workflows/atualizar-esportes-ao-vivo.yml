@@ -1,5 +1,5 @@
 
-name: Stanley Sports - Esportes ao Vivo
+name: Stanley TV - Programação Oficial
 
 on:
   workflow_dispatch:
@@ -56,20 +56,13 @@ jobs:
                   # A URL com a chave de API nunca aparece no log.
                   raise RuntimeError('YouTube API retornou HTTP %s' % exc.code) from None
 
-          buscas = [
-              ('futebol jogo ao vivo', 'Futebol'),
-              ('futebol feminino ao vivo', 'Futebol'),
-              ('futsal jogo ao vivo', 'Futsal'),
-              ('basquete jogo ao vivo', 'Basquete'),
-              ('volei jogo ao vivo', 'Volei'),
-          ]
           candidatos = {}
           replay_ids = set()
           quick = os.environ.get('QUICK_REFRESH') == 'true'
           oficiais = [
               {'id': 'sportynet', 'name': 'SportyNet', 'channelId': 'UCMcc9elPZGpg6eU4i3YaCpA'},
               {'id': 'xsports', 'name': 'XSports', 'channelId': 'UCH-BU-Os3JSo2L8lBQxE8KA'},
-              {'id': 'cazetv', 'name': 'CazÃ©TV', 'channelId': 'UCZiYbVptd3PVPf4f6eR6UaQ'},
+              {'id': 'cazetv', 'name': 'CazéTV', 'channelId': 'UCZiYbVptd3PVPf4f6eR6UaQ'},
           ]
           por_canal = {c['channelId']: c for c in oficiais}
           buscas_ok = 0
@@ -85,7 +78,7 @@ jobs:
                       c['logo'] = (t.get('medium') or t.get('default') or {}).get('url', '')
                       c['uploads'] = canal.get('contentDetails', {}).get('relatedPlaylists', {}).get('uploads', '')
           except Exception as exc:
-              print('Logos oficiais indisponÃ­veis:', type(exc).__name__)
+              print('Logos oficiais indisponíveis:', type(exc).__name__)
 
           def buscar(termo, modalidade, channel_id=None, event_type='live'):
               global buscas_ok
@@ -106,7 +99,7 @@ jobs:
               print('Busca realizada:', termo or por_canal[channel_id]['name'], event_type)
 
           # Revalida os IDs ja conhecidos sem novas chamadas search.list.
-          # Isso permite acompanhar o encerramento e a mudanÃ§a de horario.
+          # Isso permite acompanhar o encerramento e a mudança de horario.
           agora = datetime.now(timezone.utc)
           brt = timezone(timedelta(hours=-3))
           hoje = agora.astimezone(brt).date()
@@ -121,7 +114,7 @@ jobs:
           try:
               anterior = json.loads(Path('stanley-esportes-ao-vivo.json').read_text(encoding='utf-8'))
               for evento in anterior.get('schedule', []) + anterior.get('items', []):
-                  if evento.get('channelId') not in por_canal and not quick:
+                  if evento.get('channelId') not in por_canal:
                       continue
                   vid = evento.get('videoId', '')
                   dt = instante(evento.get('scheduledAt') or evento.get('startedAt'))
@@ -166,15 +159,10 @@ jobs:
                       c['scheduleQueryOk'] = True
                   except Exception as exc:
                       print('Agenda oficial indisponivel:', c['name'], type(exc).__name__)
-              for termo, modalidade in buscas:
-                  try:
-                      buscar(termo, modalidade)
-                  except Exception as exc:
-                      print('Busca geral falhou:', termo, type(exc).__name__)
               if not buscas_ok:
-                  sys.exit('Nenhuma consulta funcionou; mantido o catÃ¡logo anterior.')
+                  sys.exit('Nenhuma consulta funcionou; mantido o catálogo anterior.')
           elif not candidatos:
-              sys.exit('Sem IDs para revalidar; mantido o catÃ¡logo anterior.')
+              sys.exit('Sem IDs para revalidar; mantido o catálogo anterior.')
 
           bloqueios = re.compile(
               r'camera ao vivo|webcam|transito|tempo real.*cidade|'
@@ -202,9 +190,9 @@ jobs:
           def modalidade(titulo):
               t = normalizar(titulo)
               for nome, pattern in [
-                  ('Futsal', r'futsal'), ('FutevÃ´lei', r'futevolei'),
-                  ('VÃ´lei', r'volei|volleyball'), ('Basquete', r'basquete|basketball|nba|nbb|euroliga'),
-                  ('Handebol', r'handebol|handball'), ('TÃªnis', r'tenis|tennis|atp|wta'),
+                  ('Futsal', r'futsal'), ('Futevôlei', r'futevolei'),
+                  ('Vôlei', r'volei|volleyball'), ('Basquete', r'basquete|basketball|nba|nbb|euroliga'),
+                  ('Handebol', r'handebol|handball'), ('Tênis', r'tenis|tennis|atp|wta'),
                   ('Automobilismo', r'automobilismo|formula 1|stock car|formula e|motogp'),
                   ('Lutas', r'ufc|mma|boxe|judo|jiu jitsu|luta'),
                   ('Futebol', r'futebol|laliga|bundesliga|serie a|serie b|serie c|brasileir|premier league|libertadores|sul americana|campeonato saudita|liga mx|ligue 1|superliga grega|uefa|copa do mundo')
@@ -244,7 +232,7 @@ jobs:
                   if not titulo or bloqueios.search(titulo_norm):
                       continue
                   texto = normalizar(titulo + ' ' + canal_nome)
-                  if not oficial and not esportes.search(texto):
+                  if not oficial:
                       continue
                   cat = 'Jogos ao Vivo' if partida.search(titulo_norm) and not programa.search(titulo_norm) else 'Programas Esportivos'
                   scheduled, started, ended = live.get('scheduledStartTime'),live.get('actualStartTime'),live.get('actualEndTime')
@@ -306,10 +294,10 @@ jobs:
           agenda.sort(key=lambda x: (instante(x['scheduledAt'] or x['startedAt']), x['channel'], x['name']))
           replays.sort(key=lambda x: x['publishedAt'], reverse=True)
           saida = {
-              'version': 5,
+              'version': 6,
               'replays': replays,
               'officialChannels': oficiais,
-              'source': 'YouTube Data API - jogos oficiais e esportes ao vivo',
+              'source': 'YouTube Data API - programação das três emissoras oficiais',
               'updatedAt': datetime.now(timezone.utc).isoformat(),
               'count': len(itens),
               'items': itens,
@@ -331,7 +319,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Catalogo sem mudancas"
           else
-            git commit -m "Filtrar esportes ao vivo Stanley TV"
+            git commit -m "Atualizar programação oficial Stanley TV"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
