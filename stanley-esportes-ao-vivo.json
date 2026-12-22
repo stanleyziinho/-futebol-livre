@@ -4995,6 +4995,27 @@
           ],
           "nbb": [
             {
+              "id": "esporte-nbb-OWtarjIQID8",
+              "name": "FLAMENGO X BASKET OSASCO | NBB CAIXA 2026/27 | 20H | 21/12/2026 | AO VIVO E COM IMAGENS",
+              "category": "Esportes",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "OWtarjIQID8",
+              "channelId": "UChEKXfUm_mYBmzeJHI8kMYg",
+              "networkId": "nbb",
+              "channel": "NBB CAIXA",
+              "modality": "Basquete",
+              "liveStatus": "recorded",
+              "scheduledAt": "2026-12-21T22:50:00Z",
+              "startedAt": "2026-12-21T22:50:16Z",
+              "endedAt": "2026-12-22T00:50:26Z",
+              "embeddable": true,
+              "publishedAt": "2026-12-22T05:57:10Z",
+              "durationSeconds": 7220,
+              "slotSeconds": 7220,
+              "available": true
+            },
+            {
               "id": "esporte-nbb-uw1teNaQI7E",
               "name": "CORINTHIANS X CRUZEIRO | NBB CAIXA 2026/27 | 20H | 21/12/2026 | AO VIVO E COM IMAGENS",
               "category": "Esportes",
@@ -5223,27 +5244,6 @@
               "publishedAt": "2026-12-22T01:06:25Z",
               "durationSeconds": 886,
               "slotSeconds": 886,
-              "available": true
-            },
-            {
-              "id": "esporte-nbb-d_3T7EbdtuE",
-              "name": "PAULISTANO X MINAS STORM | NBB CAIXA 2026/27 | 19H30 | 21/12/2026 | AO VIVO E COM IMAGENS",
-              "category": "Esportes",
-              "type": "youtube",
-              "source": "youtube",
-              "videoId": "d_3T7EbdtuE",
-              "channelId": "UChEKXfUm_mYBmzeJHI8kMYg",
-              "networkId": "nbb",
-              "channel": "NBB CAIXA",
-              "modality": "Basquete",
-              "liveStatus": "recorded",
-              "scheduledAt": "2026-12-21T22:30:00Z",
-              "startedAt": "2026-12-21T22:18:51Z",
-              "endedAt": "2026-12-22T00:33:21Z",
-              "embeddable": true,
-              "publishedAt": "2026-12-22T01:04:30Z",
-              "durationSeconds": 8086,
-              "slotSeconds": 8086,
               "available": true
             }
           ],
@@ -6460,6 +6460,27 @@
           ],
           "tiro": [
             {
+              "id": "esporte-tiro-5GgJw-HU6QE",
+              "name": "TIRO DE META - 22/12/2026",
+              "category": "Programas Esportivos",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "5GgJw-HU6QE",
+              "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+              "networkId": "tiro",
+              "channel": "Itatiaia Esporte",
+              "modality": "Programas esportivos",
+              "liveStatus": "recorded",
+              "scheduledAt": "2026-12-22T09:00:00Z",
+              "startedAt": "2026-12-22T08:59:18Z",
+              "endedAt": "2026-12-22T09:30:16Z",
+              "embeddable": true,
+              "publishedAt": "2026-12-22T09:32:58Z",
+              "durationSeconds": 1862,
+              "slotSeconds": 1862,
+              "available": true
+            },
+            {
               "id": "esporte-tiro-JyhDXjLFELg",
               "name": "TIRO DE META - 21/12/2026",
               "category": "Programas Esportivos",
@@ -6706,7 +6727,7 @@
     ]
   },
   "source": "YouTube Data API - canais oficiais e programas",
-  "updatedAt": "2026-12-22T04:00:41.012787+00:00",
+  "updatedAt": "2026-12-22T11:04:02.315629+00:00",
   "officialChannels": [
     {
       "id": "sportynet",
@@ -6723,7 +6744,7 @@
       "name": "XSports",
       "channelId": "UCH-BU-Os3JSo2L8lBQxE8KA",
       "logo": "https://yt3.ggpht.com/CTQyaT5nUAWjH0Vb-WIOrecZ3f4mAlS1N4niAFtIAX-g8gpTxITlkOY-dnRyh3th_1HxJ7KE=s240-c-k-c0x00ffffff-no-rj",
-      "queryOk": false,
+      "queryOk": true,
       "scheduleQueryOk": false,
       "liveCount": 0,
       "upcomingCount": 6
@@ -6996,11 +7017,33 @@
     "UCMcc9elPZGpg6eU4i3YaCpA": {
       "live": "2026-12-21T23:22:59.242991+00:00",
       "upcoming": "2026-12-22T04:00:41.012787+00:00"
+    },
+    "UCH-BU-Os3JSo2L8lBQxE8KA": {
+      "live": "2026-12-22T11:04:02.315629+00:00"
     }
   },
   "items": [],
   "count": 0,
   "schedule": [
+    {
+      "id": "esporte-tiro-5GgJw-HU6QE",
+      "name": "TIRO DE META - 22/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "5GgJw-HU6QE",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "ended",
+      "scheduledAt": "2026-12-22T09:00:00Z",
+      "startedAt": "2026-12-22T08:59:18Z",
+      "endedAt": "2026-12-22T09:30:16Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-22T09:32:58Z",
+      "durationSeconds": 1862
+    },
     {
       "id": "esporte-getv-yqPaEeOyPQw",
       "name": "AO VIVO! PRIMEIRA DESCIDA ANALISA SEMANA 15 DA TEMPORADA REGULAR DA NFL! #podcast | ge tv",
@@ -7382,8 +7425,46 @@
       "durationSeconds": 0
     }
   ],
-  "scheduleCount": 20,
+  "scheduleCount": 21,
   "replays": [
+    {
+      "id": "esporte-tiro-5GgJw-HU6QE",
+      "name": "TIRO DE META - 22/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "5GgJw-HU6QE",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "recorded",
+      "scheduledAt": "2026-12-22T09:00:00Z",
+      "startedAt": "2026-12-22T08:59:18Z",
+      "endedAt": "2026-12-22T09:30:16Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-22T09:32:58Z",
+      "durationSeconds": 1862
+    },
+    {
+      "id": "esporte-nbb-OWtarjIQID8",
+      "name": "FLAMENGO X BASKET OSASCO | NBB CAIXA 2026/27 | 20H | 21/12/2026 | AO VIVO E COM IMAGENS",
+      "category": "Esportes",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "OWtarjIQID8",
+      "channelId": "UChEKXfUm_mYBmzeJHI8kMYg",
+      "networkId": "nbb",
+      "channel": "NBB CAIXA",
+      "modality": "Basquete",
+      "liveStatus": "recorded",
+      "scheduledAt": "2026-12-21T22:50:00Z",
+      "startedAt": "2026-12-21T22:50:16Z",
+      "endedAt": "2026-12-22T00:50:26Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-22T05:57:10Z",
+      "durationSeconds": 7220
+    },
     {
       "id": "esporte-nbb-uw1teNaQI7E",
       "name": "CORINTHIANS X CRUZEIRO | NBB CAIXA 2026/27 | 20H | 21/12/2026 | AO VIVO E COM IMAGENS",
@@ -7763,25 +7844,6 @@
       "embeddable": true,
       "publishedAt": "2026-12-22T01:06:25Z",
       "durationSeconds": 886
-    },
-    {
-      "id": "esporte-nbb-d_3T7EbdtuE",
-      "name": "PAULISTANO X MINAS STORM | NBB CAIXA 2026/27 | 19H30 | 21/12/2026 | AO VIVO E COM IMAGENS",
-      "category": "Esportes",
-      "type": "youtube",
-      "source": "youtube",
-      "videoId": "d_3T7EbdtuE",
-      "channelId": "UChEKXfUm_mYBmzeJHI8kMYg",
-      "networkId": "nbb",
-      "channel": "NBB CAIXA",
-      "modality": "Basquete",
-      "liveStatus": "recorded",
-      "scheduledAt": "2026-12-21T22:30:00Z",
-      "startedAt": "2026-12-21T22:18:51Z",
-      "endedAt": "2026-12-22T00:33:21Z",
-      "embeddable": true,
-      "publishedAt": "2026-12-22T01:04:30Z",
-      "durationSeconds": 8086
     },
     {
       "id": "esporte-espn--cE4xP5duP4",
