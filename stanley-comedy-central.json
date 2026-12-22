@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-21T21:17:18.986588+00:00",
+  "updatedAt": "2026-12-22T19:36:25.585976+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6486,
+  "count": 6488,
   "items": [
+    {
+      "id": "comedy-peO5LRHnzQI",
+      "name": "No dia em que ganhar uma discussão com minha mulher #TáNaPlutoTV #TodoMundoOdeiaOChris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "peO5LRHnzQI",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/peO5LRHnzQI/hqdefault.jpg",
+      "publishedAt": "2026-12-22T13:00:25Z"
+    },
+    {
+      "id": "comedy-etSFbWX7xqI",
+      "name": "Exorcismo | Fantasmas",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "etSFbWX7xqI",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q2eWVtU7yZfxOPqjHUwkSxe",
+          "name": "Fantasmas No Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/etSFbWX7xqI/hqdefault.jpg",
+      "publishedAt": "2026-12-22T00:00:26Z"
+    },
     {
       "id": "comedy-ZNuClDMjnl0",
       "name": "Superstição | Todo Mundo Odeia o Chris",
