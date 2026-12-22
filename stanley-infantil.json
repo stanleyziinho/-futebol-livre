@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T21:18:50.745500+00:00",
-  "count": 79,
+  "updatedAt": "2026-12-22T19:39:05.442603+00:00",
+  "count": 77,
   "items": [
     {
       "id": "infantil-MsJEoq1cS4A",
@@ -744,16 +744,6 @@
       "publishedAt": "2026-10-01T18:17:11Z"
     },
     {
-      "id": "infantil-yMffWF3_yYY",
-      "name": "Toda essa confusão por uma boneca 😱 O Incrível Mundo de Gumball | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "yMffWF3_yYY",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-09-30T20:00:05Z"
-    },
-    {
       "id": "infantil-6Lr5ypNOg7Y",
       "name": "Supergatinhos | Episódio Completo | Bandido de Ossos / Perseguição de Queijo",
       "category": "Infantil",
@@ -782,16 +772,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-17T19:43:48Z"
-    },
-    {
-      "id": "infantil-LN15V4FlZdE",
-      "name": "Homem de Ferro enfrenta robô-galinha gigante  | Conheça Homem de Ferro e Seus Amigos Incríveis",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "LN15V4FlZdE",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-17T19:24:24Z"
     }
   ]
 }
