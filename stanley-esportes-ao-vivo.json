@@ -7321,6 +7321,27 @@
           ],
           "tiro": [
             {
+              "id": "esporte-tiro-WdGqkOV1blo",
+              "name": "TIRO DE META - 23/12/2026",
+              "category": "Programas Esportivos",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "WdGqkOV1blo",
+              "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+              "networkId": "tiro",
+              "channel": "Itatiaia Esporte",
+              "modality": "Programas esportivos",
+              "liveStatus": "recorded",
+              "scheduledAt": "2026-12-23T09:00:00Z",
+              "startedAt": "2026-12-23T09:00:55Z",
+              "endedAt": "2026-12-23T09:29:59Z",
+              "embeddable": true,
+              "publishedAt": "2026-12-23T09:34:14Z",
+              "durationSeconds": 1748,
+              "slotSeconds": 1748,
+              "available": true
+            },
+            {
               "id": "esporte-tiro-5GgJw-HU6QE",
               "name": "TIRO DE META - 22/12/2026",
               "category": "Programas Esportivos",
@@ -7630,7 +7651,7 @@
     ]
   },
   "source": "YouTube Data API - canais oficiais e programas",
-  "updatedAt": "2026-12-23T03:28:11.546686+00:00",
+  "updatedAt": "2026-12-23T10:38:09.526347+00:00",
   "officialChannels": [
     {
       "id": "sportynet",
@@ -7658,7 +7679,7 @@
       "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "logo": "https://yt3.ggpht.com/E87tonqG3-1IJS_oOyNrqY_3FC7ng4kDboZKuVA4lJzFMMceTuczH6rHRoSduBDux9CccbNypQ=s240-c-k-c0x00ffffff-no-rj",
       "queryOk": true,
-      "scheduleQueryOk": false,
+      "scheduleQueryOk": true,
       "liveCount": 0,
       "upcomingCount": 0
     },
@@ -7926,12 +7947,32 @@
       "upcoming": "2026-12-22T23:25:06.874194+00:00"
     },
     "UCZiYbVptd3PVPf4f6eR6UaQ": {
-      "live": "2026-12-23T03:28:11.546686+00:00"
+      "live": "2026-12-23T03:28:11.546686+00:00",
+      "upcoming": "2026-12-23T10:38:09.526347+00:00"
     }
   },
   "items": [],
   "count": 0,
   "schedule": [
+    {
+      "id": "esporte-tiro-WdGqkOV1blo",
+      "name": "TIRO DE META - 23/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "WdGqkOV1blo",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "ended",
+      "scheduledAt": "2026-12-23T09:00:00Z",
+      "startedAt": "2026-12-23T09:00:55Z",
+      "endedAt": "2026-12-23T09:29:59Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-23T09:34:14Z",
+      "durationSeconds": 1748
+    },
     {
       "id": "esporte-goat-U82994672_8",
       "name": "AL AHLI X AL NASSR | FINAL | AO VIVO E COM IMAGENS | SUPERCOPA SAUDITA",
@@ -8218,8 +8259,27 @@
       "durationSeconds": 0
     }
   ],
-  "scheduleCount": 15,
+  "scheduleCount": 16,
   "replays": [
+    {
+      "id": "esporte-tiro-WdGqkOV1blo",
+      "name": "TIRO DE META - 23/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "WdGqkOV1blo",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "recorded",
+      "scheduledAt": "2026-12-23T09:00:00Z",
+      "startedAt": "2026-12-23T09:00:55Z",
+      "endedAt": "2026-12-23T09:29:59Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-23T09:34:14Z",
+      "durationSeconds": 1748
+    },
     {
       "id": "esporte-getv-8aQF7gMpU-I",
       "name": "NORDE VÔLEI 0 X 3 MINAS | MELHORES MOMENTOS | 11ª RODADA | SUPERLIGA MASCULINA DE VÔLEI | sportv",
