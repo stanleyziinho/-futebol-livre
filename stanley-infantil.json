@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:39:05.442603+00:00",
+  "updatedAt": "2026-12-23T19:19:31.815613+00:00",
   "count": 77,
   "items": [
+    {
+      "id": "infantil-vaJCmPlJekc",
+      "name": "Noite de Jogos de Natal 🎲✨ Hora de Aventura | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "vaJCmPlJekc",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-22T20:00:38Z"
+    },
     {
       "id": "infantil-MsJEoq1cS4A",
       "name": "O Melhor Presente de Rigby para Mordecai 🎁🦝  Apenas um Show | Cartoon Network Brasil",
@@ -762,16 +772,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-22T03:00:06Z"
-    },
-    {
-      "id": "infantil-3AFjjf6metA",
-      "name": "Donald versus o estrela arcade | Episódio Completo | Mickey Mouse Funhouse",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "3AFjjf6metA",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-17T19:43:48Z"
     }
   ]
 }
