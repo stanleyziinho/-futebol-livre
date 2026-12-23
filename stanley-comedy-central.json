@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-22T19:36:25.585976+00:00",
+  "updatedAt": "2026-12-23T19:16:53.681639+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6488,
+  "count": 6490,
   "items": [
+    {
+      "id": "comedy-uQsekXelNhU",
+      "name": "Crianças participando do sorteio do amigo secreto #ABoaVizinhança #ParamountPlus",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "uQsekXelNhU",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q0rFt6WcLrh1dF0bHqliTGg",
+          "name": "A Boa Vizinhança no Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/uQsekXelNhU/hqdefault.jpg",
+      "publishedAt": "2026-12-23T13:00:24Z"
+    },
+    {
+      "id": "comedy-gGZK0KwlGZc",
+      "name": "Neve | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "gGZK0KwlGZc",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/gGZK0KwlGZc/hqdefault.jpg",
+      "publishedAt": "2026-12-22T20:57:33Z"
+    },
     {
       "id": "comedy-peO5LRHnzQI",
       "name": "No dia em que ganhar uma discussão com minha mulher #TáNaPlutoTV #TodoMundoOdeiaOChris",
