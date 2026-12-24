@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-23T19:16:53.681639+00:00",
+  "updatedAt": "2026-12-24T19:11:46.296247+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6490,
+  "count": 6493,
   "items": [
+    {
+      "id": "comedy-MLB3ne1ceGs",
+      "name": "PT-BR KENAN E KEL PROATIVO.mp4",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "MLB3ne1ceGs",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3RRU5C0xyO4nN2XEevbLsP",
+          "name": "Kenan & Kel"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/MLB3ne1ceGs/hqdefault.jpg",
+      "publishedAt": "2026-12-24T13:02:24Z"
+    },
+    {
+      "id": "comedy-Bbqfbc8ptng",
+      "name": "Compreensão | Rei do Bairro",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "Bbqfbc8ptng",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Bbqfbc8ptng/hqdefault.jpg",
+      "publishedAt": "2026-12-24T00:00:39Z"
+    },
+    {
+      "id": "comedy-PMnC1N1kkec",
+      "name": "Casa do Greg | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "PMnC1N1kkec",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PMnC1N1kkec/hqdefault.jpg",
+      "publishedAt": "2026-12-23T21:00:32Z"
+    },
     {
       "id": "comedy-uQsekXelNhU",
       "name": "Crianças participando do sorteio do amigo secreto #ABoaVizinhança #ParamountPlus",
