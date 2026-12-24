@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:19:31.815613+00:00",
-  "count": 77,
+  "updatedAt": "2026-12-24T19:15:27.845299+00:00",
+  "count": 80,
   "items": [
+    {
+      "id": "infantil-F7CQW1F7kE4",
+      "name": "Mickey Mouse e Bluey celebram o Natal 🐭🎄🐶 | Episódio",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "F7CQW1F7kE4",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-24T15:00:05Z"
+    },
+    {
+      "id": "infantil-YrEu6V9ax60",
+      "name": "A Garota da Lua e o Dilema do Dino / Hulk Vira Esquilo | Spidey e Seus Amigos Espetaculares",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "YrEu6V9ax60",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-24T03:00:19Z"
+    },
+    {
+      "id": "infantil-JFuDiPjA1SY",
+      "name": "Os Mais Travessos da Lista do Papai Noel 🎅 Cartoon Network",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "JFuDiPjA1SY",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-23T20:00:38Z"
+    },
+    {
+      "id": "infantil-FlwZs7B-vEM",
+      "name": "Como Seria Passar o Natal no Parque 🎄🌳 Apenas um Show | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "FlwZs7B-vEM",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-23T20:00:15Z"
+    },
     {
       "id": "infantil-vaJCmPlJekc",
       "name": "Noite de Jogos de Natal 🎲✨ Hora de Aventura | Cartoon Network Brasil",
@@ -732,16 +772,6 @@
       "source": "youtube",
       "channel": "Cartoon Network Brasil",
       "publishedAt": "2026-10-05T20:00:37Z"
-    },
-    {
-      "id": "infantil-rlfPezZyerA",
-      "name": "🕸️ Os Momentos Mais Sombrios dos Jovens Titãs! 👻Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "rlfPezZyerA",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-10-02T20:00:23Z"
     },
     {
       "id": "infantil-E1QvGD3umaY",
