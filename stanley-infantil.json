@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T19:15:27.845299+00:00",
-  "count": 80,
+  "updatedAt": "2026-12-25T19:01:47.640549+00:00",
+  "count": 81,
   "items": [
+    {
+      "id": "infantil-IKbSzZLpkAE",
+      "name": "Ho, ho, ho… ¡qué incómodo! 🎅😬🎄| Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "IKbSzZLpkAE",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-24T20:00:26Z"
+    },
+    {
+      "id": "infantil-hbSDv-0Pyx4",
+      "name": "Missão: Encontrar a Árvore de Natal Perfeita 🎄😅 Ursos sem Curso | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "hbSDv-0Pyx4",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-24T20:00:20Z"
+    },
     {
       "id": "infantil-F7CQW1F7kE4",
       "name": "Mickey Mouse e Bluey celebram o Natal 🐭🎄🐶 | Episódio",
@@ -792,16 +812,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-09-26T03:00:28Z"
-    },
-    {
-      "id": "infantil-nROyaGEQPWw",
-      "name": "A Biblioteca Secreta | Episódio Completo | Princesinha Sofia",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "nROyaGEQPWw",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-22T03:00:06Z"
     }
   ]
 }
