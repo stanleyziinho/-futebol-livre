@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-24T19:11:46.296247+00:00",
+  "updatedAt": "2026-12-25T18:57:52.855690+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,76 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6493,
+  "count": 6497,
   "items": [
+    {
+      "id": "comedy--G8MP6_iO_c",
+      "name": "TODO MUNDO ODEIA O CHRIS | FIM DE ANO",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "-G8MP6_iO_c",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-G8MP6_iO_c/hqdefault.jpg",
+      "publishedAt": "2026-12-25T18:00:38Z"
+    },
+    {
+      "id": "comedy-ku4btu2kchY",
+      "name": "O clima de natal é bom demais #ReiDoBairro #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "ku4btu2kchY",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ku4btu2kchY/hqdefault.jpg",
+      "publishedAt": "2026-12-25T13:00:25Z"
+    },
+    {
+      "id": "comedy-TUOCjvjKG5A",
+      "name": "Brincadeira | Key e Peele",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "TUOCjvjKG5A",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1IFwuNx8L5rd9ixb0-KQ-f",
+          "name": "Key & Peele"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/TUOCjvjKG5A/hqdefault.jpg",
+      "publishedAt": "2026-12-25T00:03:26Z"
+    },
+    {
+      "id": "comedy-luucvKrxjng",
+      "name": "Fofoca | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "luucvKrxjng",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/luucvKrxjng/hqdefault.jpg",
+      "publishedAt": "2026-12-24T21:00:35Z"
+    },
     {
       "id": "comedy-MLB3ne1ceGs",
       "name": "PT-BR KENAN E KEL PROATIVO.mp4",
