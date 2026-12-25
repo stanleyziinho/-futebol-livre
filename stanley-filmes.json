@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-24T17:49:46.897829+00:00",
-  "count": 207,
+  "updatedAt": "2026-12-25T17:51:17.134449+00:00",
+  "count": 208,
   "items": [
+    {
+      "id": "adrenalina-lHb5xH7EsS0",
+      "name": "O Informante - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "lHb5xH7EsS0",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/lHb5xH7EsS0/hqdefault.jpg",
+      "durationSeconds": 6726,
+      "publishedAt": "2026-12-24T22:00:10Z"
+    },
     {
       "id": "adrenalina-GB_0lpdY4UI",
       "name": "Arena Mortal - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
