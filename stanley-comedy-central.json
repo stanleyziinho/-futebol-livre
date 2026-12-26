@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-25T18:57:52.855690+00:00",
+  "updatedAt": "2026-12-26T17:50:17.254028+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6497,
+  "count": 6500,
   "items": [
+    {
+      "id": "comedy-htGZu1B44x8",
+      "name": "Trapaça | A Casa Animada",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "htGZu1B44x8",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1thYKIkdYv4UUQ_7HUeC-H",
+          "name": "A Casa Animada"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/htGZu1B44x8/hqdefault.jpg",
+      "publishedAt": "2026-12-26T00:00:45Z"
+    },
+    {
+      "id": "comedy-mkSWIae1NFg",
+      "name": "TODO MUNDO ODEIA O CHRIS | NATAL ADULTO",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "mkSWIae1NFg",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mkSWIae1NFg/hqdefault.jpg",
+      "publishedAt": "2026-12-25T22:00:43Z"
+    },
+    {
+      "id": "comedy-jJJer6O8aTY",
+      "name": "Assalto | Todo Mundo Odeia O Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "jJJer6O8aTY",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/jJJer6O8aTY/hqdefault.jpg",
+      "publishedAt": "2026-12-25T21:00:50Z"
+    },
     {
       "id": "comedy--G8MP6_iO_c",
       "name": "TODO MUNDO ODEIA O CHRIS | FIM DE ANO",
