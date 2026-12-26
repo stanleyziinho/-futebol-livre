@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T19:01:47.640549+00:00",
+  "updatedAt": "2026-12-26T17:51:00.780815+00:00",
   "count": 81,
   "items": [
+    {
+      "id": "infantil-x_450Oi3Vf4",
+      "name": "Salvar o Natal? Nada Pode Dar Errado 🎅💥 | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "x_450Oi3Vf4",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-25T20:00:00Z"
+    },
     {
       "id": "infantil-IKbSzZLpkAE",
       "name": "Ho, ho, ho… ¡qué incómodo! 🎅😬🎄| Cartoon Network Brasil",
@@ -782,16 +792,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-10-06T19:16:07Z"
-    },
-    {
-      "id": "infantil-V1e-QtmHWTc",
-      "name": "Finn e Jake: Uma Amizade Lendária em 15 Minutos 🌈✨ Hora de Aventura | Cartoon Network Brasil",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "V1e-QtmHWTc",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-10-05T20:00:37Z"
     },
     {
       "id": "infantil-E1QvGD3umaY",
