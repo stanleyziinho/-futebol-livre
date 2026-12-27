@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-26T16:53:49.341517+00:00",
-  "count": 208,
+  "updatedAt": "2026-12-27T17:26:45.894785+00:00",
+  "count": 209,
   "items": [
+    {
+      "id": "adrenalina-hOmXuWK2WJE",
+      "name": "Guerra sem Fim: A Espada É A Lei - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "hOmXuWK2WJE",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/hOmXuWK2WJE/hqdefault.jpg",
+      "durationSeconds": 5413,
+      "publishedAt": "2026-12-26T22:00:07Z"
+    },
     {
       "id": "adrenalina-lHb5xH7EsS0",
       "name": "O Informante - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
