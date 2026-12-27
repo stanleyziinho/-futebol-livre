@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-26T17:50:17.254028+00:00",
+  "updatedAt": "2026-12-27T18:13:40.471027+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,59 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6500,
+  "count": 6503,
   "items": [
+    {
+      "id": "comedy-5V3zwiW2nak",
+      "name": "Quando aquele amigo sem filtro abre a boca 😂 #TodoMundoOdeiaOChris #TáNaPlutoTV #ParamountPlus",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "5V3zwiW2nak",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5V3zwiW2nak/hqdefault.jpg",
+      "publishedAt": "2026-12-27T13:00:39Z"
+    },
+    {
+      "id": "comedy-UzzysuZSE88",
+      "name": "Aniversário | Rei do Bairro",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "UzzysuZSE88",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UzzysuZSE88/hqdefault.jpg",
+      "publishedAt": "2026-12-27T00:00:19Z"
+    },
+    {
+      "id": "comedy-O5vywXpecAY",
+      "name": "Crush | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "O5vywXpecAY",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/O5vywXpecAY/hqdefault.jpg",
+      "publishedAt": "2026-12-26T21:00:24Z"
+    },
     {
       "id": "comedy-htGZu1B44x8",
       "name": "Trapaça | A Casa Animada",
