@@ -1,0 +1,123 @@
+name: Stanley Music - Catalogo por estilo
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '24 10 * * *'
+  push:
+    paths:
+      - '.github/workflows/atualizar-stanley-music.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stanley-music-catalogo
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar metadados oficiais do YouTube
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, re, urllib.parse, urllib.request, html
+          from pathlib import Path
+          from datetime import datetime, timezone, timedelta
+
+          key = os.environ.get('YOUTUBE_API_KEY', '').strip()
+          if not key:
+              raise SystemExit('Configure o secret YOUTUBE_API_KEY neste repositorio.')
+          path = Path('stanley-music-catalogo.json')
+          try:
+              old = json.loads(path.read_text(encoding='utf-8'))
+          except (OSError, ValueError):
+              old = {}
+          now = datetime.now(timezone.utc)
+          after = (now-timedelta(days=120)).isoformat(timespec='seconds').replace('+00:00','Z')
+          queries = {
+              'Sertanejo': 'sertanejo clipe oficial lancamento',
+              'Funk': 'funk brasileiro clipe oficial lancamento',
+              'Pagode': 'pagode samba clipe oficial lancamento',
+              'Gospel': 'gospel brasileiro clipe oficial lancamento',
+              'Rap e Trap': 'rap trap brasileiro clipe oficial lancamento',
+              'Pop': 'pop music official music video',
+              'Rock': 'rock music official music video',
+              'Eletr\u00f4nica': 'electronic dance music official video dj mix',
+          }
+
+          def api(resource, **params):
+              params['key'] = key
+              url = 'https://www.googleapis.com/youtube/v3/'+resource+'?'+urllib.parse.urlencode(params)
+              try:
+                  with urllib.request.urlopen(url, timeout=35) as response:
+                      return json.load(response)
+              except Exception:
+                  raise RuntimeError('Consulta YouTube indisponivel') from None
+
+          def seconds(value):
+              m = re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',value or '')
+              if not m:return 0
+              h,mins,s = (int(x or 0) for x in m.groups())
+              return h*3600+mins*60+s
+
+          categories = dict(old.get('categories', {}))
+          checks = dict(old.get('checks', {}))
+          successes = 0
+          for name, q in queries.items():
+              try:
+                  found = api('search', part='snippet', type='video', q=q, maxResults=30,
+                      videoCategoryId=10, videoEmbeddable='true', videoSyndicated='true',
+                      publishedAfter=after, order='viewCount', regionCode='BR',
+                      relevanceLanguage='pt' if name in ('Sertanejo','Funk','Pagode','Gospel','Rap e Trap') else 'en',
+                      safeSearch='moderate')
+                  ids = list(dict.fromkeys(v.get('id',{}).get('videoId','') for v in found.get('items',[])))
+                  ids = [i for i in ids if re.fullmatch(r'[A-Za-z0-9_-]{11}',i)]
+                  if not ids:
+                      print(name, 'sem resultados; mantendo anterior')
+                      continue
+                  raw = api('videos', part='snippet,status,contentDetails', id=','.join(ids), maxResults=50)
+                  by_id = {v.get('id'):v for v in raw.get('items',[])}
+                  rows = []
+                  for vid in ids:
+                      v = by_id.get(vid, {})
+                      sn, st, cd = v.get('snippet',{}), v.get('status',{}), v.get('contentDetails',{})
+                      if st.get('privacyStatus')!='public' or st.get('embeddable') is not True:continue
+                      if sn.get('categoryId')!='10' or sn.get('liveBroadcastContent')!='none':continue
+                      if seconds(cd.get('duration'))<75:continue
+                      rr=cd.get('regionRestriction',{})
+                      if 'BR' in rr.get('blocked',[]) or ('allowed' in rr and 'BR' not in rr['allowed']):continue
+                      title=html.unescape(sn.get('title','')).strip()
+                      if not title:continue
+                      rows.append(dict(id=vid,title=title,channel=html.unescape(sn.get('channelTitle','YouTube')),
+                          publishedAt=sn.get('publishedAt','')))
+                  if rows:
+                      categories[name]=rows[:24]
+                      checks[name]=now.isoformat()
+                      successes+=1
+                  print(name, len(rows), 'videos incorporaveis')
+              except RuntimeError:
+                  print(name, 'consulta falhou; mantendo anterior')
+          if not successes:
+              raise SystemExit('Nenhuma categoria atualizada. Catalogo anterior preservado.')
+          path.write_text(json.dumps(dict(version=1,updatedAt=now.isoformat(),checks=checks,categories=categories),
+              ensure_ascii=True,indent=2)+'\n',encoding='utf-8')
+          print('Categorias:',len(categories),'Videos:',sum(len(x) for x in categories.values()))
+          PY
+      - name: Publicar catalogo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stanley-music-catalogo.json
+          if git diff --cached --quiet; then
+            echo "Sem alteracoes"
+          else
+            git commit -m "Atualizar catalogo Stanley Music"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
