@@ -1,0 +1,1058 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T16:35:47.782425+00:00",
+  "checks": {
+    "Sertanejo": "2026-12-27T16:35:47.782425+00:00",
+    "Funk": "2026-12-27T16:35:47.782425+00:00",
+    "Pagode": "2026-12-27T16:35:47.782425+00:00",
+    "Gospel": "2026-12-27T16:35:47.782425+00:00",
+    "Rap e Trap": "2026-12-27T16:35:47.782425+00:00",
+    "Pop": "2026-12-27T16:35:47.782425+00:00",
+    "Rock": "2026-12-27T16:35:47.782425+00:00",
+    "Eletr\u00f4nica": "2026-12-27T16:35:47.782425+00:00"
+  },
+  "categories": {
+    "Sertanejo": [
+      {
+        "id": "7qcq8wAX9pU",
+        "title": "Felipe & Rodrigo -  P\u00f3s (Ao Vivo) #NoSentimento",
+        "channel": "Felipe e Rodrigo",
+        "publishedAt": "2026-10-09T00:00:02Z"
+      },
+      {
+        "id": "q1nA6EYUcwg",
+        "title": "MEGA HAIR - Netto Brito, Luan Pereira | Ilha do Arrocha (Ao Vivo em S\u00e3o Lu\u00eds/MA) - OFICIAL",
+        "channel": "Netto Brito",
+        "publishedAt": "2026-09-18T15:00:06Z"
+      },
+      {
+        "id": "akkCnFdhPWo",
+        "title": "Hugo e Guilherme, Z\u00e9 Vaqueiro - Flash (Minha Mente)",
+        "channel": "Hugo e Guilherme",
+        "publishedAt": "2026-10-16T15:00:02Z"
+      },
+      {
+        "id": "9sq_PuUWc1k",
+        "title": "Pegada Bruta Part. @MarianaFagundes (Countryland. Vol.2)",
+        "channel": "CountryBeat ",
+        "publishedAt": "2026-10-02T00:00:19Z"
+      },
+      {
+        "id": "J_2EgtODGt4",
+        "title": "Z\u00e9 Neto e Cristiano - PLANO C (Voc\u00eas e Deus)",
+        "channel": "Z\u00e9 Neto e Cristiano",
+        "publishedAt": "2026-09-04T00:01:04Z"
+      },
+      {
+        "id": "64zUH9ef7ns",
+        "title": "Simaria - T\u00f4 Bem (Ao Vivo)",
+        "channel": "Simaria",
+        "publishedAt": "2026-11-13T15:00:10Z"
+      },
+      {
+        "id": "oKkQK7wzoSU",
+        "title": "SUPER HER\u00d3I - Rey Vaqueiro (Rey Vaqueiro Ao Vivo em Bel\u00e9m do Par\u00e1)",
+        "channel": "Rey Vaqueiro",
+        "publishedAt": "2026-10-13T21:05:07Z"
+      },
+      {
+        "id": "gTWAJRwfb6M",
+        "title": "Felipe & Rodrigo -  Fala Pra Sua Saudade (Ao Vivo) #NoSentimento",
+        "channel": "Felipe e Rodrigo",
+        "publishedAt": "2026-11-06T00:30:09Z"
+      },
+      {
+        "id": "izDBFPw7JHg",
+        "title": "Felipe & Rodrigo - Eu Me Rendo (Ao Vivo) #NoSentimento",
+        "channel": "Felipe e Rodrigo",
+        "publishedAt": "2026-11-06T00:04:56Z"
+      },
+      {
+        "id": "bno35yeBw88",
+        "title": "Pablo, @simonemendesoficial - Suor Pingado (V\u00eddeo Oficial)",
+        "channel": "Pablo Oficial",
+        "publishedAt": "2026-09-04T15:00:06Z"
+      },
+      {
+        "id": "JBl3zhHpnzo",
+        "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
+        "channel": "GR6 EXPLODE",
+        "publishedAt": "2026-12-10T15:00:09Z"
+      },
+      {
+        "id": "4XfdFK1ZxG8",
+        "title": "Diovane Severo- Vai Matar Papai (Clipe Oficial)",
+        "channel": "Diovane Severo",
+        "publishedAt": "2026-11-29T00:51:59Z"
+      },
+      {
+        "id": "4P1mCQC9sBg",
+        "title": "Zez\u00e9 Di Camargo | Espelho das Recorda\u00e7\u00f5es - DVD Canta Mirosmar (Videoclipe Oficial)",
+        "channel": "Zez\u00e9 Di Camargo",
+        "publishedAt": "2026-12-04T00:00:08Z"
+      },
+      {
+        "id": "H_BClfupJtU",
+        "title": "Imagina o Trabalho - Ana Castela (Videoclipe Oficial)",
+        "channel": "Ana Castela",
+        "publishedAt": "2026-10-09T00:00:08Z"
+      },
+      {
+        "id": "77M6UwFIEeY",
+        "title": "Hungria - Disco Voador (Videoclipe Oficial) #Constela\u00e7\u00e3o",
+        "channel": "Hungria",
+        "publishedAt": "2026-10-09T14:00:08Z"
+      },
+      {
+        "id": "A5vdK_kbjCU",
+        "title": "Primavera - Jorge e Mateus",
+        "channel": "Jorge & Mateus Oficial",
+        "publishedAt": "2026-10-23T14:57:18Z"
+      },
+      {
+        "id": "XUcXLx7nICQ",
+        "title": "Z\u00e9 Vaqueiro, Paula Fernandes - Traidor (Clipe Oficial)",
+        "channel": "Z\u00e9 Vaqueiro",
+        "publishedAt": "2026-09-26T15:00:28Z"
+      },
+      {
+        "id": "TK63WM2ibc0",
+        "title": "Grupo Menos \u00c9 Mais - Gilete no Box (Ao Vivo)",
+        "channel": "Grupo Menos \u00e9 Mais",
+        "publishedAt": "2026-10-08T23:59:00Z"
+      },
+      {
+        "id": "MJcs8odpuBY",
+        "title": "Z\u00e9 Vaqueiro, Wesley Safad\u00e3o - Melatonina (Diamante - Ao Vivo em Bel\u00e9m)",
+        "channel": "Z\u00e9 Vaqueiro",
+        "publishedAt": "2026-11-06T00:00:33Z"
+      },
+      {
+        "id": "zbX0rOT4swc",
+        "title": "Z\u00e9 Felipe, @felipeamorim, @AcerteiProduc\u00f5ess - Ai Beb\u00ea (Clipe Oficial)",
+        "channel": "Z\u00e9 Felipe",
+        "publishedAt": "2026-12-07T23:12:26Z"
+      },
+      {
+        "id": "Ze0yT4CqlOk",
+        "title": "HOLLYWOOD (CENA DE CINEMA) - LUAN PEREIRA, HEITOR SANTOS (EU TE AMO RODEIO)",
+        "channel": "Luan Pereira LP",
+        "publishedAt": "2026-11-20T14:59:42Z"
+      },
+      {
+        "id": "2aZN2DvMeHE",
+        "title": "Hungria - Ningu\u00e9m \u00e9 de Ferro (Videoclipe Oficial) #Constela\u00e7\u00e3o",
+        "channel": "Hungria",
+        "publishedAt": "2026-11-13T14:00:05Z"
+      },
+      {
+        "id": "TmYGTqmxJXY",
+        "title": "Orgulho Apagou - Raphaela Santos ( Ao Vivo Em S\u00e3o Paulo )",
+        "channel": "Raphaela Santos",
+        "publishedAt": "2026-10-22T15:00:36Z"
+      },
+      {
+        "id": "qVXuY2gUzIg",
+        "title": "Surra de Mod\u00e3o - 30 MINUTOS DE SERTANEJO",
+        "channel": "Surra de Mod\u00e3o",
+        "publishedAt": "2026-10-09T15:00:08Z"
+      }
+    ],
+    "Funk": [
+      {
+        "id": "F5TRbqPTBLQ",
+        "title": "Puxa o Lan\u00e7a - MC JVila, Veigh, Kayblack e Vulgo FK (Toledo, Stick, Nagalli e Honaiser)",
+        "channel": "MC JVILA",
+        "publishedAt": "2026-09-02T15:00:06Z"
+      },
+      {
+        "id": "zO4O60r43vw",
+        "title": "UI UI AI AI TRAJAD\u00c3O DE LALA - FUNK TIKTOK [ DJ Aranha, Mc Urubuzinho, DJ Ruan do Mant\u00e9m ]",
+        "channel": "PH LUCAS",
+        "publishedAt": "2026-10-14T21:15:10Z"
+      },
+      {
+        "id": "aEh0-zAhyLI",
+        "title": "Ludmilla, Puterrier, Hitmaker - Bi Festinha (Official Music Video)",
+        "channel": "LUDMILLA",
+        "publishedAt": "2026-11-06T00:00:06Z"
+      },
+      {
+        "id": "ni_NgZmwlPk",
+        "title": "Renatinha MC - Hoje Eu Acordei (Progresso Funk)",
+        "channel": "Progresso Funk",
+        "publishedAt": "2026-11-15T02:20:41Z"
+      },
+      {
+        "id": "72DjwgAz6vg",
+        "title": "O MANO LA DO EGITO, ELE BOTA PRA FDR x FUNK TIKTOK [ Mc Rodson, Dj MIBI, DJ Denilson o cl\u00ednico ]",
+        "channel": "PH LUCAS",
+        "publishedAt": "2026-10-05T21:15:20Z"
+      },
+      {
+        "id": "0LFxmOjm7AI",
+        "title": "REBOLA PRO TEU SOLDADO - EO LP, EO CHAPA, MC PYETR\u00c3O, EO SM, MAGO RLK - CLIPE OFICIAL",
+        "channel": "SR FILMES",
+        "publishedAt": "2026-11-27T21:00:08Z"
+      },
+      {
+        "id": "yRYVmOii6dQ",
+        "title": "WWW 244 (Funk 24por48) DJ Arana, MC Rodrigo do CN, DJ WS da Igrejinha e MC Pikachu",
+        "channel": "Funk 24por48",
+        "publishedAt": "2026-11-27T15:05:04Z"
+      },
+      {
+        "id": "bUeKMbPucKU",
+        "title": "MEDLEY DOS VILOES 3.0 - REGGAE FUNK ( Feat. Fiel Lacerda )",
+        "channel": "Dj Dudumix Oficial",
+        "publishedAt": "2026-10-03T21:28:36Z"
+      },
+      {
+        "id": "Hubrt3ZV0Ps",
+        "title": "MEGA FUNK - OUTUBRO 2026 (DJ Matheus PR)",
+        "channel": "DJ Matheus PR",
+        "publishedAt": "2026-10-01T22:51:24Z"
+      },
+      {
+        "id": "yAUuUyZmZMM",
+        "title": "EU PREFIRO A RUA - MC Poze do Rodo, MC Ryan SP, MC Rodrigo do CN e Real Fub\u00e1 (Web Clipe)",
+        "channel": "SEGUE O FUNK",
+        "publishedAt": "2026-11-20T14:52:32Z"
+      },
+      {
+        "id": "vs4J1ZK9JII",
+        "title": "MEGA FUNK - DEZEMBRO 2026 (DJ Matheus PR)",
+        "channel": "DJ Matheus PR",
+        "publishedAt": "2026-12-03T22:15:04Z"
+      },
+      {
+        "id": "zSmx6z_PQjs",
+        "title": "MIX FUNK 2026 - PLAYLIST FUNK ATUALIZADA 2026 - OS MELHORES FUNKS 2026",
+        "channel": "BG LOVE FUNK",
+        "publishedAt": "2026-10-14T21:12:30Z"
+      },
+      {
+        "id": "j3nMR_GATgU",
+        "title": "SET FUNK MAIS TOCADOS 2026 / 2027 - OS MELHORES FUNK ATUALIZADO - MC Ryan SP, MC Meno K, MC Lele JP",
+        "channel": "Favela Funk",
+        "publishedAt": "2026-10-13T18:47:19Z"
+      },
+      {
+        "id": "TAqCWs70dmA",
+        "title": "SEGUNDA OP\u00c7\u00c3O - Marchi e J-D\u00ca Beatz (Love Funk)",
+        "channel": "Love Funk",
+        "publishedAt": "2026-09-15T22:00:28Z"
+      },
+      {
+        "id": "4muYr6Fe80w",
+        "title": "PLAYLIST FUNK 2027 - MC Meno K, MC Neg\u00e3o Original, MC Luuky, MC Ryan SP",
+        "channel": "ATUAL FUNK",
+        "publishedAt": "2026-11-11T22:00:25Z"
+      },
+      {
+        "id": "cMSNCUi5_H4",
+        "title": "PLAYLIST FUNK 2026 - MIX FUNK 2026 ATUALIZADO - SET FUNK 2026 DO MOMENTO",
+        "channel": "BG LOVE FUNK",
+        "publishedAt": "2026-10-01T20:57:33Z"
+      },
+      {
+        "id": "Vx0iFuskdbM",
+        "title": "SENTA PRA TROPA DO PH - MC PQD, MC Di Ra\u00e7a, DJ Menor do CTL (Videoclipe Oficial)",
+        "channel": "Funk Carioca",
+        "publishedAt": "2026-11-21T19:00:23Z"
+      },
+      {
+        "id": "6xHGxo6qneM",
+        "title": "MEM\u00d3RIAS - MC DMS (CLIPE OFICIAL) | O TEMPO N\u00c3O LEVA A SAUDADE - FUNK CONSCIENTE 2026",
+        "channel": "Mc DMS",
+        "publishedAt": "2026-12-14T19:16:23Z"
+      }
+    ],
+    "Pagode": [
+      {
+        "id": "TK63WM2ibc0",
+        "title": "Grupo Menos \u00c9 Mais - Gilete no Box (Ao Vivo)",
+        "channel": "Grupo Menos \u00e9 Mais",
+        "publishedAt": "2026-10-08T23:59:00Z"
+      },
+      {
+        "id": "htN9B6Gi1d8",
+        "title": "Ferrugem - Legado: Ferrugem Canta Alcione (Ao Vivo)",
+        "channel": "Ferrugem",
+        "publishedAt": "2026-12-02T15:00:08Z"
+      },
+      {
+        "id": "MZXtFVDkWEo",
+        "title": "Grupo Benzadeus, @cantorfarias - Quem Ser\u00e1 / Para Tudo/ 1 Metro e 65 (Ao Vivo em Itacimirim)",
+        "channel": "Grupo Benzadeus",
+        "publishedAt": "2026-10-23T15:00:07Z"
+      },
+      {
+        "id": "qi9uWKKbFnk",
+        "title": "Grupo Menos \u00e9 Mais - Cad\u00ea a Localiza\u00e7\u00e3o (TRILHA - Ao Vivo)",
+        "channel": "Grupo Menos \u00e9 Mais",
+        "publishedAt": "2026-12-18T14:00:24Z"
+      },
+      {
+        "id": "PtEI_ShjhGk",
+        "title": "Pagode do cavaco e voz 3.0 bloco 2",
+        "channel": "HerculaTV",
+        "publishedAt": "2026-09-18T22:00:06Z"
+      },
+      {
+        "id": "I9ojTRgF9Zw",
+        "title": "\ud83c\udf7b PAGODE 2026 | A PLAYLIST PERFEITA PARA SUA RESENHA \ud83d\udd25 S\u00f3 as Melhores  #pagode #pagode2026 #samba",
+        "channel": "Resenha do Pagode",
+        "publishedAt": "2026-09-03T21:00:21Z"
+      },
+      {
+        "id": "6XKwVLCB2oU",
+        "title": "Grupo Menos \u00c9 Mais - Confia (Completo)",
+        "channel": "Grupo Menos \u00e9 Mais",
+        "publishedAt": "2026-10-16T18:00:28Z"
+      },
+      {
+        "id": "p5g2D3raGLI",
+        "title": "Marcados Pagode Gospel | Santo Pra Sempre [Clipe Oficial]",
+        "channel": "Marcados Pagode Gospel",
+        "publishedAt": "2026-11-20T15:00:08Z"
+      },
+      {
+        "id": "TcmLSm3B_f8",
+        "title": "PAGODE ATUALIZADO 2026 \ud83d\udd25PAGODE AS MAIS TOCADAS | Sorriso Maroto, Ferrugem, Dilsinho, P\u00e9ricles e Mais",
+        "channel": "As Melhores",
+        "publishedAt": "2026-11-28T11:00:14Z"
+      },
+      {
+        "id": "glvFNKq8pQ4",
+        "title": "Pagode Atualizado 2026 \ud83d\udd25 As Mais Tocadas | Ferrugem, Dilsinho, Mumuzinho & Turma do Pagode",
+        "channel": "As Melhores",
+        "publishedAt": "2026-09-19T10:58:20Z"
+      },
+      {
+        "id": "oqAydIAdXsI",
+        "title": "PAGODE ATUALIZADO 2026 \ud83d\udd25 As Mais Tocadas do Brasil | Ferrugem, Dilsinho, Sorriso Maroto, Mumuzinho",
+        "channel": "As Melhores",
+        "publishedAt": "2026-09-26T09:00:12Z"
+      },
+      {
+        "id": "fkw1v47094Y",
+        "title": "AQUELE PAGODINHO BOM | Mu\u0301sica Pra Curtir e Relaxar | Pagode Pra Viver",
+        "channel": "Pagode Pra Viver",
+        "publishedAt": "2026-10-07T11:05:56Z"
+      },
+      {
+        "id": "0eVhj2N6IHU",
+        "title": "PAGODE ATUALIZADO 2026 \ud83d\udd25 As Mais Tocadas | Ferrugem, Dilsinho, Mumuzinho, Sorriso Maroto",
+        "channel": "Pagonejo Perfeito",
+        "publishedAt": "2026-12-19T09:05:24Z"
+      },
+      {
+        "id": "nvDM4hg7z6U",
+        "title": "Parangol\u00e9, Psirico e Pagod'art - Quando Toca o Pagode [Clipe Oficial]",
+        "channel": "Banda Parangol\u00e9",
+        "publishedAt": "2026-10-08T15:00:09Z"
+      },
+      {
+        "id": "C_F6t2Y9_cI",
+        "title": "\u00c9 Ele | Marcados Pagode Gospel [Clipe Oficial]",
+        "channel": "Pagodah",
+        "publishedAt": "2026-10-27T15:00:10Z"
+      },
+      {
+        "id": "0qk4ORc5S6s",
+        "title": "PAGODE 2026 LAN\u00c7AMENTOS | PRA BEBER \ud83c\udf7b",
+        "channel": "Pagode Alternativo",
+        "publishedAt": "2026-11-07T13:42:33Z"
+      },
+      {
+        "id": "75Y231eKqc8",
+        "title": "Marcados Pagode Gospel | Gra\u00e7as a Deus [Clipe Oficial]",
+        "channel": "Marcados Pagode Gospel",
+        "publishedAt": "2026-12-11T15:00:09Z"
+      },
+      {
+        "id": "VA4Bzz7BxdM",
+        "title": "PAGODE 2026 NOVOS LAN\u00c7AMENTOS \ud83c\udf7b | PRA CURTIR O S\u00c1BADO \u2022  PRA CHURRASCO \u2022 PRA BEBER \ud83c\udf7a",
+        "channel": "Pagode Alternativo",
+        "publishedAt": "2026-12-05T14:00:02Z"
+      },
+      {
+        "id": "cmjU_C5FSJY",
+        "title": "PAGODE 2026 LAN\u00c7AMENTOS DO M\u00caS  \ud83c\udf7b | PRA CURTIR O FIM DE SEMAMA",
+        "channel": "Pagode Alternativo",
+        "publishedAt": "2026-10-10T14:36:08Z"
+      },
+      {
+        "id": "0eEwfD2c-fo",
+        "title": "PAGODE 2026 ESPECIAL FIM DE SEMANA \ud83c\udf7a | S\u00d3 LAN\u00c7AMENTOS PRA CURTIR O S\u00c1BADO NO CHURRASCO",
+        "channel": "Pagode Alternativo",
+        "publishedAt": "2026-12-12T14:00:02Z"
+      },
+      {
+        "id": "rNzLHA376-Q",
+        "title": "MENOS \u00c9 MAIS - 1 MINUTO (DVD Inspira\u00e7\u00e3o) #menos\u00e9mais #pagode #clipeoficial #samba #lan\u00e7amento",
+        "channel": "MD STUDIOS",
+        "publishedAt": "2026-10-31T08:36:09Z"
+      },
+      {
+        "id": "Xhkc9IBboTM",
+        "title": "PELA METADE - MENOS \u00c9 MAIS - DVD INSPIRA\u00c7\u00c3O #menos\u00e9mais #menosemais #pagode #lan\u00e7amento",
+        "channel": "MD STUDIOS",
+        "publishedAt": "2026-09-17T12:43:03Z"
+      },
+      {
+        "id": "m2H8MmWCSq8",
+        "title": "PAGODE 2026 S\u00d3 LAN\u00c7AMENTOS \ud83c\udf89\ud83c\udfc6 |  ESQUENTA FIM DE SEMANA \ud83c\udfc6",
+        "channel": "Pagode Alternativo",
+        "publishedAt": "2026-10-03T15:25:40Z"
+      },
+      {
+        "id": "hDdOEOa0eF4",
+        "title": "MENOS \u00c9 MAIS - VAI PASSAR (DVD Inspira\u00e7\u00e3o) #menos\u00e9mais #clipeoficial #pagode #samba #musica",
+        "channel": "MD STUDIOS",
+        "publishedAt": "2026-11-03T13:40:40Z"
+      }
+    ],
+    "Gospel": [
+      {
+        "id": "PWksKO1at6s",
+        "title": "NO TEMPO DE DEUS | Os Melhores Louvores - Lan\u00e7amento Gospel 2026",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-10-06T08:15:10Z"
+      },
+      {
+        "id": "0NzAlYn-KhM",
+        "title": "Os Melhores Louvores - Lan\u00e7amento Gospel 2026",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-11-22T08:00:11Z"
+      },
+      {
+        "id": "Hk-FPTeTnPI",
+        "title": "Os Melhores Louvores 2026 | Lan\u00e7amento Gospel - Som da adora\u00e7\u00e3o Brasil",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-10-10T08:15:08Z"
+      },
+      {
+        "id": "U181JbEnBMQ",
+        "title": "Os Melhores Louvores do Gospel 2026 | Lan\u00e7amento Exclusivo - O Melhor do Gospel",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-12-12T08:15:09Z"
+      },
+      {
+        "id": "fiWJsz8pQoo",
+        "title": "Os Melhores Louvores do Gospel | Lan\u00e7amento 2026 - Som da adora\u00e7\u00e3o Brasil",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-12-10T09:15:11Z"
+      },
+      {
+        "id": "oxsPNNQCPzg",
+        "title": "OS MELHORES LAN\u00c7AMENTOS do GOSPEL REMIX BRASIL   NOVEMBRO 2026 - DANCE ESTILO ANOS 90/00 By DJIuriGC",
+        "channel": "GOSPEL REMIX BRASIL By DJIuriGC",
+        "publishedAt": "2026-11-18T13:00:00Z"
+      },
+      {
+        "id": "BZEyZjnoP3g",
+        "title": "FERNANDINHO IA | Os Melhores Louvores do Gospel - Lan\u00e7amento 2026 |Ep. O meu amanh\u00e3",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-12-23T09:15:10Z"
+      },
+      {
+        "id": "lz94dnIyfYA",
+        "title": "CD FLASHBACK GOSPEL REMIX 90 - TECHNO - Lan\u00e7amentos da DANCE GOSPEL BRASIL",
+        "channel": "GOSPEL REMIX BRASIL By DJIuriGC",
+        "publishedAt": "2026-11-13T19:00:05Z"
+      },
+      {
+        "id": "JqoTDc6F21k",
+        "title": "\"CLAMOR PELO BRASIL\" | Louvor In\u00e9dito 2026 | Louvores do Cora\u00e7\u00e3o Music | Lan\u00e7amento Gospel Oficial",
+        "channel": "Louvores do Cora\u00e7\u00e3o Music Oficial",
+        "publishedAt": "2026-09-07T12:55:06Z"
+      },
+      {
+        "id": "l-3eHLcOaM0",
+        "title": "TOP GOSPEL - Som da adora\u00e7\u00e3o Brasil | Lan\u00e7amento Gospel",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-10-25T09:00:10Z"
+      }
+    ],
+    "Rap e Trap": [
+      {
+        "id": "sccukQKpLys",
+        "title": "1 HORA DE OROCHI - AS MELHORES DO OROCHI ATUALIZADA (SET TRAP 2026)",
+        "channel": "SET HITS",
+        "publishedAt": "2026-10-30T21:47:27Z"
+      },
+      {
+        "id": "zans66OwBtc",
+        "title": "157 VERDADEIRO REAL TRAP GOSTEI DESSE BYD - DJ WG DO MIRIAMBI O PORRADEIRO",
+        "channel": "BG LOVE FUNK",
+        "publishedAt": "2026-09-07T19:15:49Z"
+      },
+      {
+        "id": "fL-BRbwah7Q",
+        "title": "Hungria, inspira\u00e7\u00e3o - Depois da Tempestade - Kallice - Trap, Rap, Drill - Brasil (Clipe Oficial )",
+        "channel": "Kallice Official",
+        "publishedAt": "2026-09-17T20:15:18Z"
+      },
+      {
+        "id": "GGeRmCQbWwU",
+        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Orochi, Oruam, MC Poze do Rodo, Chefin, Borges e TZ da Coronel",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-09-29T11:48:16Z"
+      },
+      {
+        "id": "b3cU8WQtoOg",
+        "title": "SET TRAP 2026 BR - Orochi, TZ da Coronel, Meno Tody, Poze do Rodo, Chefin, Borges e Cabelinho",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-10-13T19:27:44Z"
+      },
+      {
+        "id": "spG_JPaZY9Y",
+        "title": "SET TRAP 2026 BR - Orochi, TZ da Coronel, Poze do Rodo, Chefin, Borges e Cabelinho",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-10-09T21:03:27Z"
+      },
+      {
+        "id": "ttfA8ULlIRA",
+        "title": "SET TRAP LAN\u00c7AMENTO - Orochi, MC Poze do Rodo, Veigh, Oruam e Chefin (TRAP 2026)",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-09-25T13:35:08Z"
+      },
+      {
+        "id": "vWxMG3AiwTc",
+        "title": "SET TRAP LAN\u00c7AMENTO 2026 - Cabelinho, Veigh, Orochi, MC Poze do Rodo e Chefin",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-09-08T20:19:07Z"
+      },
+      {
+        "id": "nZq_ZqlFpG8",
+        "title": "SET TRAP BRASIL 2026 - Chefin, Oruam, Orochi, Ret, Borges e TZ da Coronel",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-09-14T13:08:12Z"
+      },
+      {
+        "id": "y5IgcGLsGYU",
+        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Oruam, TZ da Coronel, Poze do Rodo, Chefin, Meno Tody e Borges",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-11-03T18:32:45Z"
+      },
+      {
+        "id": "L5aV4rVZ7pc",
+        "title": "SET TRAP 2026 BRASIL - MC Cabelinho, TZ da Coronel, Chefin, Borges e Oruam",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-10-02T17:48:06Z"
+      },
+      {
+        "id": "QffV6WwVXKQ",
+        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Oruam, TZ da Coronel, Poze do Rodo, Chefin, Meno Tody e Borges",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-10-24T13:29:08Z"
+      },
+      {
+        "id": "LN22fa-myoU",
+        "title": "SET TRAP 2026 - Oruam, MC Cabelinho, Major RD, Chefin, Borges (TRAP LAN\u00c7AMENTO)",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-09-07T20:08:41Z"
+      },
+      {
+        "id": "09y92RQ_ghw",
+        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Orochi, Chefin, Cabelinho, Borges, Poze do Rodo",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-11-16T14:10:35Z"
+      },
+      {
+        "id": "ZAK3rJ9Edmg",
+        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Oruam, Meno Tody, Orochi, Borges e TZ da Coronel",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-11-13T22:42:25Z"
+      },
+      {
+        "id": "w1xUA5I5xGY",
+        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Orochi, MC Poze do Rodo, MC Cabelinho, Oruam (AS MELHORES)",
+        "channel": "SET HITS",
+        "publishedAt": "2026-11-10T03:00:06Z"
+      },
+      {
+        "id": "3KtDoTCSfHU",
+        "title": "SET TRAP 2026 DAS MELHORES - MC Cabelinho, Orochi, Meno Tody, Borges e Chefin",
+        "channel": "VIRAL HITS",
+        "publishedAt": "2026-09-27T14:00:18Z"
+      },
+      {
+        "id": "qEJPxYAHlRo",
+        "title": "TRAP NACIONAL 2026 | LAN\u00c7AMENTO EXCLUSIVO \ud83d\udea8 IA #trapbrasil #somdequebrada #motivacional #rap",
+        "channel": "Trap Favela Brasil",
+        "publishedAt": "2026-11-18T13:00:28Z"
+      },
+      {
+        "id": "nI1RJlWE3aM",
+        "title": "SET DAS MELHORES RAP 2026 | NOVA GERA\u00c7\u00c3O \u2022 BEATS \u2022 GLIDE | COM IA #hiphop #rap #trap",
+        "channel": "Trap Favela Brasil",
+        "publishedAt": "2026-12-24T13:00:25Z"
+      },
+      {
+        "id": "pLuqubscCOk",
+        "title": "GL BLACK - VIS\u00c3O (Clipe Oficial) | Trap Nacional 2026 #trap #trapmusic #trend #trending",
+        "channel": "GL BLACK",
+        "publishedAt": "2026-10-02T00:29:20Z"
+      },
+      {
+        "id": "wHxiREq8vro",
+        "title": "GL BLACK  - SUBVERSIVO (VIZUALIZER) #trap #trapmusic #trapbr #traprj #trapbrasil #viral #trending",
+        "channel": "GL BLACK",
+        "publishedAt": "2026-09-27T18:50:38Z"
+      },
+      {
+        "id": "86eOm4Pa-LE",
+        "title": "Trap Nacional | Quem Riu Vai Me Aplaudir | Rima Certeira | Lan\u00e7amento 2026",
+        "channel": "Rima Certeira",
+        "publishedAt": "2026-09-09T21:00:21Z"
+      },
+      {
+        "id": "lyHPvaGhjh0",
+        "title": "Trap Nacional | Tentaram Apagar Minha Luz, Mas Deus Me Fez Brilhar | Rima Certeira | Lan\u00e7amento 2026",
+        "channel": "Rima Certeira",
+        "publishedAt": "2026-12-01T21:00:35Z"
+      },
+      {
+        "id": "2-Ged5N05xU",
+        "title": "Trap Nacional |Deus N\u00e3o Me Deixou Cair | Rima Certeira | Lan\u00e7amento 2026",
+        "channel": "Rima Certeira",
+        "publishedAt": "2026-10-28T21:00:09Z"
+      }
+    ],
+    "Pop": [
+      {
+        "id": "Ddm7VUgw5Vw",
+        "title": "DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg",
+        "channel": "Play DMF",
+        "publishedAt": "2026-10-16T05:30:29Z"
+      },
+      {
+        "id": "Pd1yGW_g2T8",
+        "title": "Ashke (Music Video) Karan Aujla  | Mxrci  | Aujla Szn 1",
+        "channel": "Karan Aujla",
+        "publishedAt": "2026-09-25T04:33:01Z"
+      },
+      {
+        "id": "0rW7Fbm4S7g",
+        "title": "manifest - TRALALA | Official Music Video",
+        "channel": "manifest",
+        "publishedAt": "2026-10-08T21:00:09Z"
+      },
+      {
+        "id": "elNce4ixLmE",
+        "title": "Hootie Frutti (Choreography Ver.) | KATSEYE",
+        "channel": "KATSEYE",
+        "publishedAt": "2026-08-31T19:30:19Z"
+      },
+      {
+        "id": "Y4a0w1_ZblA",
+        "title": "NO SNITCHING - Vin WRLD & Harshit Rao | Aarush Bhola, Laila & Farrhana Bhatt | Anshul Garg",
+        "channel": "Desi Music Factory",
+        "publishedAt": "2026-09-12T05:30:04Z"
+      },
+      {
+        "id": "V2V9-9VhYJo",
+        "title": "ILLIT (\uc544\uc77c\ub9bf) '\uccb4\ud3ec\ud558\uaca0\uc5b4 (You\u2019re Under Arrest)\u2019 Official MV",
+        "channel": "HYBE LABELS",
+        "publishedAt": "2026-10-26T08:58:08Z"
+      },
+      {
+        "id": "EgXkduRe9ZU",
+        "title": "Mahiya (Official Music Video) Badshah x Shreya Ghoshal - Mahiya ft. Avneet Kaur",
+        "channel": "Badshah",
+        "publishedAt": "2026-11-04T05:17:02Z"
+      },
+      {
+        "id": "ptwUYrguUI8",
+        "title": "Pesamale - Official Music Video Song | Siri Xander | Arra Aria Khayal |Tamil Indie Pop",
+        "channel": "Sony Music South",
+        "publishedAt": "2026-09-22T11:28:07Z"
+      },
+      {
+        "id": "XO1h5G6xytU",
+        "title": "Daddy Yankee and Diljit Dosanjh - POKITO  (Official Music Video)",
+        "channel": "Daddy Yankee",
+        "publishedAt": "2026-10-30T04:00:11Z"
+      },
+      {
+        "id": "ZVVylrAkmfg",
+        "title": "CRUSH - BEN\u0130M OLSANA | Official Music Video",
+        "channel": "CRUSH",
+        "publishedAt": "2026-09-10T21:00:06Z"
+      },
+      {
+        "id": "vPn-RPIqe4w",
+        "title": "Burst Mode (Official Video) | Bintu Pabra | Shiva Choudhary | Sihag Muzik | Sarwang Music",
+        "channel": "SARWANG MUSIC",
+        "publishedAt": "2026-10-29T05:41:04Z"
+      },
+      {
+        "id": "1qUtQV2KeCk",
+        "title": "Incredible Believer Flashmob with 100 artists in the streets of Paris ! \ud83e\udd2f",
+        "channel": "Julien Cohen",
+        "publishedAt": "2026-09-04T08:55:24Z"
+      },
+      {
+        "id": "Lufa9QAFFeY",
+        "title": "ROS\u00c9 - new trick (OFFICIAL MUSIC VIDEO)",
+        "channel": "ROS\u00c9",
+        "publishedAt": "2026-09-17T23:00:06Z"
+      },
+      {
+        "id": "hX9S94XsySk",
+        "title": "The Weeknd - Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8) (Official Music Video)",
+        "channel": "The Weeknd",
+        "publishedAt": "2026-11-12T16:00:33Z"
+      },
+      {
+        "id": "Pksr9T8m_aA",
+        "title": "JISOO - ADDICTED (Official MV)",
+        "channel": "JISOO",
+        "publishedAt": "2026-10-29T23:00:09Z"
+      },
+      {
+        "id": "pMpTUqJMnzM",
+        "title": "Ithinno Aadame | Disco | Ullas Chemban | Manikandan Ayyappa | Chemban Vinod | Dev | Lukman",
+        "channel": "Think Music India",
+        "publishedAt": "2026-10-17T14:28:10Z"
+      },
+      {
+        "id": "Wjew3Rc1PYI",
+        "title": "Rathinamo - Official Music Video | Saurav Srisan | Tanisha Gnanavel | Vidhu, Yogalakshmi |TamilIndie",
+        "channel": "Sony Music South",
+        "publishedAt": "2026-11-12T12:28:09Z"
+      },
+      {
+        "id": "aFssZKYEB2Q",
+        "title": "Dhanda Nyoliwala - No Favours (Official Music Video)",
+        "channel": "Dhanda Nyoliwala",
+        "publishedAt": "2026-10-20T05:30:10Z"
+      },
+      {
+        "id": "D0IkxC3KJJg",
+        "title": "Dj Zinhle, Nayvee Womculo & Young Stunna - Nayvee's Prayer (Official Music Video)",
+        "channel": "DJ ZINHLE",
+        "publishedAt": "2026-10-02T09:00:09Z"
+      },
+      {
+        "id": "Glhmg77LfAo",
+        "title": "Maan Panu - I Met Her Again (Official Music Video)",
+        "channel": "Maan Panu",
+        "publishedAt": "2026-09-30T06:30:06Z"
+      },
+      {
+        "id": "rsNhWkC4neE",
+        "title": "IVE \uc544\uc774\ube0c 'Looks Can Kill' MV",
+        "channel": "STARSHIP",
+        "publishedAt": "2026-10-19T09:00:05Z"
+      },
+      {
+        "id": "zdz8swOQUqw",
+        "title": "Shubh - Never Left (Official Music Video)",
+        "channel": "SHUBH",
+        "publishedAt": "2026-11-13T05:00:22Z"
+      },
+      {
+        "id": "_POKM8PhWrA",
+        "title": "BIEN - I\u2019ll Be Okay (Official Music Video)",
+        "channel": "Bien",
+        "publishedAt": "2026-10-09T07:00:16Z"
+      },
+      {
+        "id": "1l7wbZmdtys",
+        "title": "Bruno Mars - Dance With Me [Official Music Video]",
+        "channel": "Bruno Mars",
+        "publishedAt": "2026-10-01T16:00:04Z"
+      }
+    ],
+    "Rock": [
+      {
+        "id": "1qUtQV2KeCk",
+        "title": "Incredible Believer Flashmob with 100 artists in the streets of Paris ! \ud83e\udd2f",
+        "channel": "Julien Cohen",
+        "publishedAt": "2026-09-04T08:55:24Z"
+      },
+      {
+        "id": "Lufa9QAFFeY",
+        "title": "ROS\u00c9 - new trick (OFFICIAL MUSIC VIDEO)",
+        "channel": "ROS\u00c9",
+        "publishedAt": "2026-09-17T23:00:06Z"
+      },
+      {
+        "id": "Tk9TM7-eTmw",
+        "title": "Falling In Reverse - \"Joseph\" (feat. Corey Taylor and Serj Tankian)",
+        "channel": "Epitaph Records",
+        "publishedAt": "2026-09-14T17:00:05Z"
+      },
+      {
+        "id": "2pIRdpQhvpU",
+        "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
+        "channel": "T-Series",
+        "publishedAt": "2026-11-27T14:27:26Z"
+      },
+      {
+        "id": "EDqcncTGElg",
+        "title": "Krish Rao - Wake Up (Music Video) | Deepesh Goyal | VYRL Haryanvi 2026",
+        "channel": "VYRL Haryanvi",
+        "publishedAt": "2026-10-12T05:30:57Z"
+      },
+      {
+        "id": "UxmdCABl1EY",
+        "title": "Rammstein - Live in Mexico City - Sonne (Official Video)",
+        "channel": "Rammstein Official",
+        "publishedAt": "2026-10-05T09:00:06Z"
+      },
+      {
+        "id": "DVoGkmEjFbw",
+        "title": "Wiggle Like The Animals @musictravelkids Fun Educational Songs for Kids (MTK)",
+        "channel": "Music Travel Kids",
+        "publishedAt": "2026-09-02T12:00:06Z"
+      },
+      {
+        "id": "ftDNJhhJ22k",
+        "title": "XG - DEPENDS (Official Music Video)",
+        "channel": "XG",
+        "publishedAt": "2026-11-06T07:00:09Z"
+      },
+      {
+        "id": "IdZEv52a1ig",
+        "title": "GEHLEE - Closer (Official Music Video)",
+        "channel": "Universal Records Philippines",
+        "publishedAt": "2026-10-23T12:00:11Z"
+      },
+      {
+        "id": "drjltnetKtQ",
+        "title": "VYRMA \u2013 Herhlaup | When the War Drums Start \u2694\ufe0f Viking Music (LIVE)",
+        "channel": "VYRMA",
+        "publishedAt": "2026-11-12T10:00:11Z"
+      },
+      {
+        "id": "9OHE71sGjiU",
+        "title": "Rammstein - Live in Mexico City - Du Hast (Official Video)",
+        "channel": "Rammstein Official",
+        "publishedAt": "2026-11-19T16:00:09Z"
+      },
+      {
+        "id": "2n5xssjE_ls",
+        "title": "Rammstein - Live in Mexico City - Armee der Tristen (Official Video)",
+        "channel": "Rammstein Official",
+        "publishedAt": "2026-09-24T15:02:02Z"
+      },
+      {
+        "id": "Iy5nOfzOejI",
+        "title": "Rammstein - Live in Mexico City - Deutschland (Official Video)",
+        "channel": "Rammstein Official",
+        "publishedAt": "2026-10-23T15:00:11Z"
+      },
+      {
+        "id": "GtTL76wmp7U",
+        "title": "Joeboy - Pretty Girls (Official Music Video)",
+        "channel": "Joeboy",
+        "publishedAt": "2026-11-06T18:00:39Z"
+      },
+      {
+        "id": "5l5OKWE3rbA",
+        "title": "Nickelback - Make Me Love You (Official Music Video)",
+        "channel": "Nickelback",
+        "publishedAt": "2026-09-24T19:00:10Z"
+      },
+      {
+        "id": "S7BKWs2Tirg",
+        "title": "\"Mahal Magmahal \" - Esremborak | Wish 107.5 Bus",
+        "channel": "Wish 107.5",
+        "publishedAt": "2026-10-30T13:00:07Z"
+      },
+      {
+        "id": "HKvY_EjuGvY",
+        "title": "Krish Rao - MEXICO (Official Music Video) | Khyati Sharma",
+        "channel": "Krish Rao",
+        "publishedAt": "2026-11-27T05:30:04Z"
+      },
+      {
+        "id": "UzIv-eIF6HE",
+        "title": "OZZY OSBOURNE - \"Mr Crowley\" Live from Back to the Beginning",
+        "channel": "Ozzy Osbourne",
+        "publishedAt": "2026-10-28T15:00:06Z"
+      },
+      {
+        "id": "YIoySGItwKw",
+        "title": "Selesa - Hael Husaini (Official Music Video)",
+        "channel": "Rocketfuel Network",
+        "publishedAt": "2026-10-30T13:00:09Z"
+      },
+      {
+        "id": "FuGcyzQrLN4",
+        "title": "OZZY OSBOURNE - \"Mama, I'm Coming Home\" Live from Back to the Beginning",
+        "channel": "Ozzy Osbourne",
+        "publishedAt": "2026-12-03T15:00:19Z"
+      },
+      {
+        "id": "W-87miXZXPg",
+        "title": "FINNEAS - My Moon My Man (Amazon Music Original)",
+        "channel": "FINNEAS",
+        "publishedAt": "2026-11-20T22:19:04Z"
+      },
+      {
+        "id": "0nNcHaS8i00",
+        "title": "Rammstein - Live in Mexico City - Engel (Official Video)",
+        "channel": "Rammstein Official",
+        "publishedAt": "2026-11-06T16:00:09Z"
+      },
+      {
+        "id": "zNYsw-cW8v8",
+        "title": "Faint [Live in Sa\u0303o Paulo] (Official Video) - Linkin Park",
+        "channel": "Linkin Park",
+        "publishedAt": "2026-09-11T04:00:30Z"
+      },
+      {
+        "id": "JdXdQsP2_9M",
+        "title": "James 1:17 (Jesus Is King) - Kid Rock [Official Music Video}",
+        "channel": "Kid Rock",
+        "publishedAt": "2026-10-01T23:00:10Z"
+      }
+    ],
+    "Eletr\u00f4nica": [
+      {
+        "id": "BH9IOx6xPgE",
+        "title": "Valhalla Calling \ud83d\udd25\u2744\ufe0f | Official Music Video | Ragal Ironbull",
+        "channel": "Ragal Ironbull",
+        "publishedAt": "2026-09-16T16:00:06Z"
+      },
+      {
+        "id": "D0IkxC3KJJg",
+        "title": "Dj Zinhle, Nayvee Womculo & Young Stunna - Nayvee's Prayer (Official Music Video)",
+        "channel": "DJ ZINHLE",
+        "publishedAt": "2026-10-02T09:00:09Z"
+      },
+      {
+        "id": "v-HlExpRbQg",
+        "title": "Bob Dominator - In My Soul [Official Music Video]",
+        "channel": "Bob Dominator",
+        "publishedAt": "2026-09-23T10:54:47Z"
+      },
+      {
+        "id": "hkl72VEvxG0",
+        "title": "Dj Elynzoo - My life, my rules",
+        "channel": "Dj Elynzoo",
+        "publishedAt": "2026-10-21T13:16:54Z"
+      },
+      {
+        "id": "bnfw3jFFGt8",
+        "title": "Perche Ti Amo \u2013 DJ LUNESA ft. Enzo Vieri \ud83d\udd25 | Love Without Limits \u2764\ufe0f\u200d\ud83d\udd25",
+        "channel": "DJ LUNESA",
+        "publishedAt": "2026-09-27T12:00:22Z"
+      },
+      {
+        "id": "ZOfbixoufTU",
+        "title": "Emi Blue - LOBA (Video Oficial)",
+        "channel": "Emi Blue",
+        "publishedAt": "2026-10-03T00:00:07Z"
+      },
+      {
+        "id": "SkCDO2G7cyc",
+        "title": "DJ Maphorisa, XDuppy, Focalistic, Optimist - Sorry Batswadi Baka (Official Music Video) ft. Sia ...",
+        "channel": "Dj Maphorisa",
+        "publishedAt": "2026-11-13T13:00:10Z"
+      },
+      {
+        "id": "VtbHMLZgrPU",
+        "title": "\ud83c\udf34 DJ PARTY 71 \u2013 CALL OF THE SUN | Tropical House / Slap House / Eurodance #2026music",
+        "channel": "DJ PARTY 71",
+        "publishedAt": "2026-10-23T14:00:10Z"
+      },
+      {
+        "id": "8C64lkuhnuU",
+        "title": "Imael Angel feat. Cali Bee - BAD TIMES (Official Music Video)",
+        "channel": "Imael Angel",
+        "publishedAt": "2026-11-19T16:00:09Z"
+      },
+      {
+        "id": "gkZboEM7pGY",
+        "title": "Bob Sinclar - World Hold On ( Miami remix )",
+        "channel": "Miami ",
+        "publishedAt": "2026-10-23T18:38:04Z"
+      },
+      {
+        "id": "aou3FAKNGgU",
+        "title": "Dj Elynzoo - One life",
+        "channel": "Dj Elynzoo",
+        "publishedAt": "2026-11-24T11:00:21Z"
+      },
+      {
+        "id": "NElEoGw2auU",
+        "title": "New JBL Sound Check\ud83c\udfa7Sheru Bhai Dj Song\ud83c\udfa7Dj Sound Check\ud83c\udfa7Bass Check\ud83c\udfa7Dj Song\ud83c\udfa7JBL Bass Boosted\ud83c\udfa7Speaker Dj",
+        "channel": "DeeJay Hemant Raj",
+        "publishedAt": "2026-11-19T04:00:08Z"
+      },
+      {
+        "id": "P4fMok_H_9w",
+        "title": "Glass and Dust - Peter Axon | Shift the shape... #deephouse #newmusic #energetic",
+        "channel": "Peter Axon",
+        "publishedAt": "2026-08-29T20:39:49Z"
+      },
+      {
+        "id": "73EtO2Ft7H0",
+        "title": "Was so nervous this wasn\u2019t gonna work \ud83d\ude05 #dubstep #riddim #bassmusic",
+        "channel": "Kompany",
+        "publishedAt": "2026-10-22T15:34:08Z"
+      },
+      {
+        "id": "GiQ8O2nYdZs",
+        "title": "BELLO B & Dladla Mshunqisi - BETHII BETHII ft. Anathii Deejay & FROSTIYANO (Official Music Video)",
+        "channel": "Bello B ",
+        "publishedAt": "2026-11-30T18:00:07Z"
+      },
+      {
+        "id": "Pf_F4HaRlJA",
+        "title": "Makhadzi Entertainment, Memie & Prince Benza - Seanamarena (Official Music Audio)",
+        "channel": "Makhadzi",
+        "publishedAt": "2026-10-12T10:00:09Z"
+      },
+      {
+        "id": "ga_icEHasyA",
+        "title": "Culture Motion X Pro Tee -Ingoma Ezimnand(iGwijo)",
+        "channel": "Culture Motion",
+        "publishedAt": "2026-10-22T22:00:22Z"
+      },
+      {
+        "id": "pzhshnI8LB4",
+        "title": "Lavender Town Theme (Remix) - Alison Wonderland | Pok\u00e9mon Night Out | #Pokemon30",
+        "channel": "The Official Pok\u00e9mon YouTube channel",
+        "publishedAt": "2026-12-10T17:02:46Z"
+      },
+      {
+        "id": "mX7jybOisas",
+        "title": "DJ Sammy COVER - Heaven (Miss Cyanna Remix) - Say Hello To A New Version",
+        "channel": "Miss Cyanna",
+        "publishedAt": "2026-10-16T12:00:22Z"
+      },
+      {
+        "id": "GBiCWanpHtc",
+        "title": "Kapitani - Banana (Official Video) ft. Savara",
+        "channel": "Kapitani",
+        "publishedAt": "2026-11-27T07:30:07Z"
+      },
+      {
+        "id": "Pf2pYUZL-BU",
+        "title": "What Do DJs Actually Do?  \ud83d\ude29\ud83e\udd14 #shorts",
+        "channel": "DJ Phil Harris",
+        "publishedAt": "2026-09-18T15:26:52Z"
+      },
+      {
+        "id": "6igP5T7fE2w",
+        "title": "Sosha Nendlu \u00b7 Ricky Lenyora \u00b7 Candy Flow Rsa \u00b7 Dj Maphorisa \u00b7 Benzoo \u00b7 Bron",
+        "channel": "Dj Maphorisa",
+        "publishedAt": "2026-09-03T22:43:56Z"
+      },
+      {
+        "id": "C3UsZVXmQ8Y",
+        "title": "DLALA THUKZIN DJ SET | Kunye Durban V, South Africa",
+        "channel": "Kunye Records",
+        "publishedAt": "2026-09-11T12:27:22Z"
+      }
+    ]
+  }
+}
