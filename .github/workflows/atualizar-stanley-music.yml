@@ -18,7 +18,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Consultar metadados oficiais do YouTube
@@ -26,7 +26,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           python3 - <<'PY'
-          import os, json, re, urllib.parse, urllib.request, html
+          import os, json, re, urllib.parse, urllib.request, html, time, unicodedata
           from pathlib import Path
           from datetime import datetime, timezone, timedelta
 
@@ -103,9 +103,120 @@ jobs:
                   print(name, len(rows), 'videos incorporaveis')
               except RuntimeError:
                   print(name, 'consulta falhou; mantendo anterior')
-          if not successes:
+          # Artist directory: curated names, candidate handles and validated channel metadata.
+          artist_specs=json.loads('{"Sertanejo":[["Jorge & Mateus",["jorgeemateus","jorgeemateusoficial"]],["Gusttavo Lima",["gusttavolimaoficial","gusttavolima"]],["Henrique & Juliano",["henriqueejuliano","henriqueejulianooficial"]],["Z\\u00e9 Neto & Cristiano",["zenetoecristiano","zenetoecristianooficial"]],["Luan Santana",["luansantana","luansantanaoficial"]],["Ana Castela",["anacastela","anacastelaoficial"]],["Maiara & Maraisa",["maiaraemaraisa","maiaraemaraisaoficial"]],["Mar\\u00edlia Mendon\\u00e7a",["mariliamendonca","mariliamendoncaoficial"]]],"Funk":[["MC Livinho",["mclivinho","mclivinhooficial"]],["MC IG",["mcig","mcigoficial"]],["MC Ryan SP",["mcryansp","mcryanspoficial"]],["MC Hariel",["mchariel","mcharieloficial"]],["Ludmilla",["ludmilla","ludmillaoficial"]],["MC Daniel",["mcdaniel","mcdanieloficial"]]],"Pagode":[["Sorriso Maroto",["sorrisomaroto","sorrisomarotooficial"]],["P\\u00e9ricles",["pericles","periclesoficial"]],["Thiaguinho",["thiaguinho","thiaguinhooficial"]],["Dilsinho",["dilsinho","dilsinhooficial"]],["Menos \\u00e9 Mais",["grupomenosemais","menosemais"]],["Turma do Pagode",["turmadopagode","turmadopagodeoficial"]]],"Gospel":[["Aline Barros",["alinebarros","alinebarrosoficial"]],["Fernandinho",["fernandinho","fernandinhooficial"]],["Gabriela Rocha",["gabrielarocha","gabrielarochaoficial"]],["Isadora Pompeo",["isadorapompeo","isadorapompeooficial"]],["Anderson Freire",["andersonfreire","andersonfreireoficial"]],["Bruna Karla",["brunakarla","brunakarlaoficial"]]],"Rap e Trap":[["Matu\\u00ea",["matue","matueoficial"]],["Teto",["teto","tetooficial"]],["WIU",["wiu","wiuoficial"]],["Veigh",["veigh","veighoficial"]],["Djonga",["djonga","djongaoficial"]],["Racionais MC\\u2019s",["racionaismcs","racionaismcsoficial"]]],"Pop":[["Taylor Swift",["taylorswift"]],["Ariana Grande",["arianagrande"]],["Bruno Mars",["brunomars"]],["Lady Gaga",["ladygaga"]],["Dua Lipa",["dualipa"]],["The Weeknd",["theweeknd"]]],"Rock":[["Linkin Park",["linkinpark"]],["Coldplay",["coldplay"]],["Metallica",["metallica"]],["Foo Fighters",["foofighters"]],["Imagine Dragons",["imaginedragons"]],["Queen",["queen","queenofficial"]]],"Eletr\\u00f4nica":[["Alok",["alok","alokoficial"]],["David Guetta",["davidguetta"]],["Martin Garrix",["martingarrix"]],["Calvin Harris",["calvinharris"]],["Ti\\u00ebsto",["tiesto"]],["Marshmello",["marshmello"]]]}')
+          artists=dict(old.get('artists',{}))
+          channel_cache=dict(old.get('artistChannels',{}))
+          artist_checks=dict(old.get('artistChecks',{}))
+          search_budget=3
+          artist_updates=0
+          deadline=time.monotonic()+480
+
+          def unified(s):
+              t=unicodedata.normalize('NFKD',str(s).lower())
+              t=''.join(c for c in t if not unicodedata.combining(c))
+              t=re.sub(r'\b(?:oficial|official|vevo|music|musica|canal|grupo|tv|topic)\b',' ',t)
+              t=re.sub(r'\b(?:e|and)\b',' ',t)
+              return re.sub(r'[^a-z0-9]','',t)
+
+          def matching(name, channel):
+              title=channel.get('snippet',{}).get('title','')
+              return unified(name)==unified(title) and bool(re.fullmatch(r'UC[A-Za-z0-9_-]{22}',channel.get('id','')))
+
+          def resolve_artist(name,handles):
+              global search_budget
+              cached=channel_cache.get(name)
+              if cached:
+                  result=api('channels',part='snippet,contentDetails',id=cached).get('items',[])
+                  if result and matching(name,result[0]):return result[0]
+              for handle in handles:
+                  result=api('channels',part='snippet,contentDetails',forHandle=handle).get('items',[])
+                  if result and matching(name,result[0]):
+                      channel_cache[name]=result[0]['id'];return result[0]
+              # Expensive search is bounded, so sports and the other workflows keep their quota.
+              if search_budget<=0:return None
+              search_budget-=1
+              raw=api('search',part='snippet',type='channel',q=name+' oficial',maxResults=5)
+              ids=[v.get('id',{}).get('channelId','') for v in raw.get('items',[])]
+              ids=[i for i in ids if re.fullmatch(r'UC[A-Za-z0-9_-]{22}',i)]
+              if not ids:return None
+              result=api('channels',part='snippet,contentDetails',id=','.join(ids)).get('items',[])
+              for ch in result:
+                  if matching(name,ch):
+                      channel_cache[name]=ch['id'];return ch
+              return None
+
+          def playlist_rank(p,name):
+              title=p.get('snippet',{}).get('title','')
+              t=''.join(c for c in unicodedata.normalize('NFKD',title.lower()) if not unicodedata.combining(c))
+              if re.search(r'shorts|bastidores|entrevista|interview|teaser|reacao|reaction|karaoke',t):return -1000
+              n=p.get('contentDetails',{}).get('itemCount',0)
+              if n<3:return -1000
+              score=min(n,40)
+              if re.search(r'sucessos|hits|melhores|best of|essenciais|greatest|clipes|music videos|videoclipes|discografia',t):score+=100
+              if unified(name) and unified(name) in unified(title):score+=35
+              if re.search(r'oficial|official|completo|complete',t):score+=10
+              return score
+
+          def artist_tracks(playlist,channel_id,name):
+              raw=api('playlistItems',part='contentDetails',playlistId=playlist,maxResults=50)
+              ids=list(dict.fromkeys(x.get('contentDetails',{}).get('videoId','') for x in raw.get('items',[])))
+              ids=[i for i in ids if re.fullmatch(r'[A-Za-z0-9_-]{11}',i)]
+              if not ids:return []
+              raw=api('videos',part='snippet,status,contentDetails',id=','.join(ids),maxResults=50)
+              by_id={x.get('id'):x for x in raw.get('items',[])}
+              result=[]
+              for vid in ids:
+                  v=by_id.get(vid,{});sn=v.get('snippet',{});st=v.get('status',{});cd=v.get('contentDetails',{})
+                  if st.get('privacyStatus')!='public' or st.get('embeddable') is not True:continue
+                  if sn.get('categoryId')!='10' or sn.get('liveBroadcastContent')!='none':continue
+                  if sn.get('channelId')!=channel_id and unified(name) not in unified(sn.get('title','')):continue
+                  if seconds(cd.get('duration'))<75:continue
+                  rr=cd.get('regionRestriction',{})
+                  if 'BR' in rr.get('blocked',[]) or ('allowed' in rr and 'BR' not in rr['allowed']):continue
+                  title=html.unescape(sn.get('title','')).strip()
+                  if title:result.append(dict(id=vid,title=title,channel=html.unescape(sn.get('channelTitle',name)),publishedAt=sn.get('publishedAt','')))
+              return result[:24]
+
+          def collect_artist(name,handles):
+              ch=resolve_artist(name,handles)
+              if not ch:return None
+              cid=ch['id'];sn=ch.get('snippet',{});thumb=sn.get('thumbnails',{})
+              photo=(thumb.get('medium') or thumb.get('default') or {}).get('url','')
+              public=api('playlists',part='snippet,contentDetails,status',channelId=cid,maxResults=50).get('items',[])
+              public=[p for p in public if p.get('status',{}).get('privacyStatus')=='public' and playlist_rank(p,name)>0]
+              public.sort(key=lambda p:(playlist_rank(p,name),p.get('snippet',{}).get('publishedAt','')),reverse=True)
+              for pl in public[:3]:
+                  tracks=artist_tracks(pl.get('id',''),cid,name)
+                  if len(tracks)>=3:
+                      return dict(name=name,channelId=cid,photo=photo,playlistId=pl['id'],playlistTitle=html.unescape(pl['snippet']['title']),type='playlist',tracks=tracks,checkedAt=now.isoformat())
+              up=ch.get('contentDetails',{}).get('relatedPlaylists',{}).get('uploads')
+              if up:
+                  tracks=artist_tracks(up,cid,name)
+                  if tracks:return dict(name=name,channelId=cid,photo=photo,playlistTitle='Selecao de videos do canal',type='channel',tracks=tracks,checkedAt=now.isoformat())
+              return None
+
+          # Round-robin by style, with unresolved artists first and oldest successful checks next.
+          prior={(genre,a.get('name')):a for genre,aa in artists.items() if isinstance(aa,list) for a in aa if isinstance(a,dict)}
+          tasks=[]
+          for i in range(max(map(len,artist_specs.values()))):
+              for genre,aa in artist_specs.items():
+                  if i<len(aa):tasks.append((genre,aa[i][0],aa[i][1]))
+          tasks.sort(key=lambda t:(bool(prior.get((t[0],t[1]))),artist_checks.get(t[1],'')))
+          for genre,name,handles in tasks:
+              if time.monotonic()>deadline:break
+              artist_checks[name]=now.isoformat()
+              try:
+                  new=collect_artist(name,handles)
+                  if new:prior[(genre,name)]=new;artist_updates+=1
+              except RuntimeError:
+                  # Keep known lists on transient errors; never wipe working category.
+                  print('Consulta de artista indisponivel:',name)
+          artists={genre:[prior[(genre,name)] for name,_ in aa if (genre,name) in prior] for genre,aa in artist_specs.items()}
+          print('Artistas atualizados:',artist_updates,'Artistas no catalogo:',sum(map(len,artists.values())))
+          if not successes and not artist_updates:
               raise SystemExit('Nenhuma categoria atualizada. Catalogo anterior preservado.')
-          path.write_text(json.dumps(dict(version=1,updatedAt=now.isoformat(),checks=checks,categories=categories),
+          path.write_text(json.dumps(dict(version=2,updatedAt=now.isoformat(),checks=checks,categories=categories,artists=artists,artistChannels=channel_cache,artistChecks=artist_checks),
               ensure_ascii=True,indent=2)+'\n',encoding='utf-8')
           print('Categorias:',len(categories),'Videos:',sum(len(x) for x in categories.values()))
           PY
