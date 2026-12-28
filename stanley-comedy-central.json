@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-27T18:13:40.471027+00:00",
+  "updatedAt": "2026-12-28T22:55:56.369242+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,76 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6503,
+  "count": 6507,
   "items": [
+    {
+      "id": "comedy-LgJKkNzQuuM",
+      "name": "Paquera | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "LgJKkNzQuuM",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LgJKkNzQuuM/hqdefault.jpg",
+      "publishedAt": "2026-12-28T21:00:39Z"
+    },
+    {
+      "id": "comedy-7vGv4y0CGsU",
+      "name": "Só queria um recesso tranquilo #ReiDoBairro #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "7vGv4y0CGsU",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q32nGGNMOo9UNruMxX1Qzqs",
+          "name": "O Rei do Bairro"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7vGv4y0CGsU/hqdefault.jpg",
+      "publishedAt": "2026-12-28T13:00:24Z"
+    },
+    {
+      "id": "comedy--Ezh7YWsx4g",
+      "name": "Inconformado | A Casa Animada",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "-Ezh7YWsx4g",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1thYKIkdYv4UUQ_7HUeC-H",
+          "name": "A Casa Animada"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-Ezh7YWsx4g/hqdefault.jpg",
+      "publishedAt": "2026-12-28T00:00:26Z"
+    },
+    {
+      "id": "comedy-6U--tF6kGdA",
+      "name": "Perigo | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "6U--tF6kGdA",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6U--tF6kGdA/hqdefault.jpg",
+      "publishedAt": "2026-12-27T21:00:30Z"
+    },
     {
       "id": "comedy-5V3zwiW2nak",
       "name": "Quando aquele amigo sem filtro abre a boca 😂 #TodoMundoOdeiaOChris #TáNaPlutoTV #ParamountPlus",
