@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:14:56.839522+00:00",
-  "count": 81,
+  "updatedAt": "2026-12-28T23:00:10.320714+00:00",
+  "count": 83,
   "items": [
+    {
+      "id": "infantil-XyvhdL9ZUqw",
+      "name": "Que comecem as pegadinhas! 🤣 | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "XyvhdL9ZUqw",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-28T20:00:32Z"
+    },
+    {
+      "id": "infantil-CAMXq5peVvs",
+      "name": "CLARÊNCIO QUER FAZER UM FILME | CLARÊNCIO. O OTIMISTA | CARTOON NETWORK",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "CAMXq5peVvs",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-27T22:00:00Z"
+    },
     {
       "id": "infantil-x_450Oi3Vf4",
       "name": "Salvar o Natal? Nada Pode Dar Errado 🎅💥 | Cartoon Network Brasil",
