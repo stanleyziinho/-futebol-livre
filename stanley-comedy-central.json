@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-28T22:55:56.369242+00:00",
+  "updatedAt": "2026-12-29T20:25:02.091864+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6507,
+  "count": 6509,
   "items": [
+    {
+      "id": "comedy-i9i6jWI3GAQ",
+      "name": "POV: vc tem paladar infantil #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "i9i6jWI3GAQ",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/i9i6jWI3GAQ/hqdefault.jpg",
+      "publishedAt": "2026-12-29T13:00:28Z"
+    },
+    {
+      "id": "comedy-t4mBPv_Tb3Q",
+      "name": "Herança | South Park",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "t4mBPv_Tb3Q",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3ouGdlHGkZk-wW0EU6jCI2",
+          "name": "South Park No Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/t4mBPv_Tb3Q/hqdefault.jpg",
+      "publishedAt": "2026-12-29T00:00:22Z"
+    },
     {
       "id": "comedy-LgJKkNzQuuM",
       "name": "Paquera | Todo Mundo Odeia o Chris",
