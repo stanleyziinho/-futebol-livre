@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:00:10.320714+00:00",
+  "updatedAt": "2026-12-29T20:29:20.952050+00:00",
   "count": 83,
   "items": [
+    {
+      "id": "infantil-zHSS-LZG8-o",
+      "name": "Começar o ano vs. Sobreviver a ele 😵💫 Os Jovens Titãs em Ação! | Cartoon Network Brasil",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "zHSS-LZG8-o",
+      "source": "youtube",
+      "channel": "Cartoon Network Brasil",
+      "publishedAt": "2026-12-29T20:00:13Z"
+    },
+    {
+      "id": "infantil-BuLEKT0hVCc",
+      "name": "A Garota da Lua e o Dilema do Dino | Spidey e Seus Amigos Espetaculares 🕷️",
+      "category": "Infantil",
+      "type": "youtube",
+      "videoId": "BuLEKT0hVCc",
+      "source": "youtube",
+      "channel": "Disney Jr. Brasil",
+      "publishedAt": "2026-12-29T15:00:08Z"
+    },
     {
       "id": "infantil-XyvhdL9ZUqw",
       "name": "Que comecem as pegadinhas! 🤣 | Cartoon Network Brasil",
@@ -794,16 +814,6 @@
       "publishedAt": "2026-10-07T20:00:25Z"
     },
     {
-      "id": "infantil-9FYUpD4kPZ4",
-      "name": "A Busca pela Comida Perfeita 🍜 O Mundo de Greg",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "9FYUpD4kPZ4",
-      "source": "youtube",
-      "channel": "Cartoon Network Brasil",
-      "publishedAt": "2026-10-07T20:00:02Z"
-    },
-    {
       "id": "infantil-cVaPxhHDRjM",
       "name": "Spidey tenta deter o dinossauro-robô! 🦖 | Compilado | Spidey e Seus Amigos Espetaculares",
       "category": "Infantil",
@@ -822,16 +832,6 @@
       "source": "youtube",
       "channel": "Disney Jr. Brasil",
       "publishedAt": "2026-10-01T18:17:11Z"
-    },
-    {
-      "id": "infantil-6Lr5ypNOg7Y",
-      "name": "Supergatinhos | Episódio Completo | Bandido de Ossos / Perseguição de Queijo",
-      "category": "Infantil",
-      "type": "youtube",
-      "videoId": "6Lr5ypNOg7Y",
-      "source": "youtube",
-      "channel": "Disney Jr. Brasil",
-      "publishedAt": "2026-09-26T03:00:28Z"
     }
   ]
 }
