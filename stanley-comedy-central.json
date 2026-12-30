@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-29T20:25:02.091864+00:00",
+  "updatedAt": "2026-12-30T19:52:35.703630+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6509,
+  "count": 6511,
   "items": [
+    {
+      "id": "comedy-y9C1yDOphXk",
+      "name": "Intervenção | A Boa Vizinhança",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "y9C1yDOphXk",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q0rFt6WcLrh1dF0bHqliTGg",
+          "name": "A Boa Vizinhança no Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/y9C1yDOphXk/hqdefault.jpg",
+      "publishedAt": "2026-12-30T00:00:26Z"
+    },
+    {
+      "id": "comedy-7V7Kc-TozVM",
+      "name": "Decisões | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "7V7Kc-TozVM",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7V7Kc-TozVM/hqdefault.jpg",
+      "publishedAt": "2026-12-29T21:00:21Z"
+    },
     {
       "id": "comedy-i9i6jWI3GAQ",
       "name": "POV: vc tem paladar infantil #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
