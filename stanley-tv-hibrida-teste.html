@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#07120d">
-<title>STANLEY TV HÍBRIDA V2.9.0 | Programação 24h</title>
+<title>STANLEY TV HÍBRIDA V2.9.1 | Programação 24h</title>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#070e0c;--panel:#0d1c16;--accent:#24e99b;--text:#f4fff9;--muted:#a5bfb0;--line:#2a4f3e}
@@ -323,7 +323,7 @@ body {
 button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height:calc(100vh - 28px)}.shell{min-height:100vh}@supports not (aspect-ratio: 2/3){.cover{height:180px}.screen{height:240px}}@media(max-width:750px){.side{height:auto}}
 .linear-guide{padding:10px 12px;border-top:1px solid #315548;background:#10261f;color:#e9fff4}.linear-guide strong{display:block;margin:4px 0;font-size:14px}.linear-guide p{margin:4px 0;color:#b3cfc0;font-size:12px;line-height:1.4}.linear-guide .linear-line{border-top:1px solid #27493b;padding:6px 0;font-size:12px}.linear-guide.hidden{display:none!important}.player.expanded .linear-guide{display:none}.card.linear-card .cover{background:linear-gradient(130deg,#194b37,#0d232a);border-color:#43d494}.card.linear-card .tag{background:#126e48;color:white}.linear-channel-label{padding:8px;font-size:22px;font-weight:bold;color:#a8f7cf}</style></head><body>
 <div id="shade" class="shade"></div><div id="shell" class="shell">
-<aside class="side"><div class="brand">▶ STANLEY <b>TV</b><small>HÍBRIDA · V2.9</small></div><nav class="menu" id="menu" aria-label="Navegação"></nav><p class="meta">IPTV e YouTube no mesmo aplicativo. Falhas registradas somente neste aparelho.</p></aside>
+<aside class="side"><div class="brand">▶ STANLEY <b>TV</b><small>HÍBRIDA · V2.9.1</small></div><nav class="menu" id="menu" aria-label="Navegação"></nav><p class="meta">IPTV e YouTube no mesmo aplicativo. Falhas registradas somente neste aparelho.</p></aside>
 <main class="main"><div class="topbar"><input id="search" class="search" placeholder="Buscar canais ou vídeos" aria-label="Buscar"><div class="tabs"><button id="popular" class="active">Todos</button><button id="favoritesTab">Favoritos</button></div><span id="count" class="count">Carregando...</span></div>
 
 <h1 id="heading" class="heading">Todos os conteúdos</h1>
@@ -833,6 +833,46 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       console.error('Erro no catálogo infantil:', erro);
     }
   }
+  // Modo leve: serializa e carrega somente os catálogos solicitados.
+  let lightChain=Promise.resolve(),lightPending={},lightLoaded={},lightWanted={},lightSearchTimer=null;
+  const lightTasks={iptv:()=>sync(),filmes:()=>carregarFilmesAutomaticos(),infantil:()=>carregarInfantilAutomatico(),comedy:()=>carregarComedyCentral(),sports:()=>carregarEsportesAutomaticos()};
+  function lightReady(k){
+    return k==='iptv'?iptv.length>0:k==='filmes'?filmesAutomaticos.length>0:k==='infantil'?infantilAutomaticos.length>0:k==='comedy'?comedyAutomaticos.length>0:sportsLoadState==='ready';
+  }
+  function lightLoad(k,force){
+    if(!lightTasks[k])return Promise.resolve();
+    lightWanted[k]=true;
+    if(lightPending[k])return lightPending[k];
+    if(!force&&(lightLoaded[k]||lightReady(k)))return Promise.resolve();
+    if(navigator.onLine===false){$('status').textContent='Aguardando conexão para carregar o catálogo.';return Promise.resolve();}
+    const job=lightChain.then(function(){
+      if(navigator.onLine===false)return;
+      $('status').textContent='Carregando catálogo solicitado...';
+      return lightTasks[k]();
+    }).then(function(){
+      lightLoaded[k]=lightReady(k);
+      if(k!=='iptv'&&lightLoaded[k])$('status').textContent='Catálogo atualizado.';
+      else if(!lightLoaded[k])$('status').textContent='Catálogo indisponível. Use Atualizar para tentar novamente.';
+    }).catch(function(){
+      lightLoaded[k]=false;$('status').textContent='Não foi possível atualizar o catálogo.';
+    }).then(function(){delete lightPending[k]});
+    lightPending[k]=job;lightChain=job;return job;
+  }
+  function lightForView(sec,cat,force){
+    const kinds=[];
+    if(sec==='sports-network'||sec==='sports-networks'||cat==='Programas Esportivos'||cat==='Esportes')kinds.push('sports');
+    if(sec==='iptv')kinds.push('iptv');
+    if((sec==='all'||sec==='youtube')&&cat==='Todos')kinds.push('filmes','infantil','comedy');
+    else if(cat==='Filmes')kinds.push('filmes');
+    else if(cat==='Infantil'||cat==='Infantis ao Vivo')kinds.push('infantil');
+    else if(cat==='Comedy Central')kinds.push('comedy');
+    if(sec==='all')kinds.push('iptv');
+    kinds.filter((k,i,a)=>a.indexOf(k)===i).forEach(k=>lightLoad(k,force));
+  }
+  function lightSearch(){
+    clearTimeout(lightSearchTimer);
+    if(query.length>=2)lightSearchTimer=setTimeout(function(){lightForView(section,sub,false);},750);
+  }
   function findList() {
     const q = norm(query);
     return items().filter(c => {
@@ -857,6 +897,8 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     category = 'Lista';
     limit = 24;
     render();
+    lightForView(sec,sub,false);
+    if(sec==='all'||sec==='youtube')linearLoad();
   }
   function makeButton(label, fn, cls = '') {
     const b = document.createElement('button');
@@ -922,7 +964,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       const categoriasOrganizadas = ['Esportes', 'Programas Esportivos', 'Infantil', 'Infantis ao Vivo', 'Anime'];
       for (const cat of groups) {
         if (categoriasOrganizadas.includes(cat)) continue;
-        if (!items().some(c => hasSource(c,'youtube') && c.category === cat)&&!linearChannels().some(c=>c.category===cat)) continue;
+        if (!['Filmes','Comedy Central','Infantil','Infantis ao Vivo'].includes(cat)&&!items().some(c => hasSource(c,'youtube') && c.category === cat)&&!linearChannels().some(c=>c.category===cat)) continue;
         botaoFilho(cat, 'youtube', cat);
       }
     }
@@ -1110,8 +1152,9 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       return {id:'linear-'+cat,linearId:cat,name:linearNames[cat],category:cat,type:'youtube',source:'youtube',sources:['youtube'],videoId:e.videoId,videoIds:[],urls:[],embedUrls:[],aliases:[]};
     });
   }
-  async function linearLoad(){
-    if(linearBusy)return;linearBusy=true;
+  let linearLastLoad=0;
+  async function linearLoad(force){
+    if(linearBusy||navigator.onLine===false||(!force&&Date.now()-linearLastLoad<60000))return;linearBusy=true;
     try{
       const r=await window.stanleyRequest('stanley-programacao-24h.json?v='+Date.now());
       if(!r.ok)throw Error('HTTP');const d=await r.json();
@@ -1120,7 +1163,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
         const channels={};Object.keys(linearNames).forEach(k=>{channels[k]=(Array.isArray(p.channels[k])?p.channels[k]:[]).filter(linearRow);});
         return {startMs:p.startMs,channels:channels};
       });
-      linearDoc=d;render();linearTick(false);
+      linearDoc=d;linearLastLoad=Date.now();if(!current||!expanded)render();linearTick(false);
     }catch(err){console.log('Grade 24h indisponível',err.message);}
     finally{linearBusy=false;}
   }
@@ -1723,8 +1766,9 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
           const engine = new Hls({
             enableWorker: false,
             lowLatencyMode: false,
-            maxBufferLength: 12,
-            backBufferLength: 3,
+            maxBufferLength: 8,
+            maxMaxBufferLength: 12,
+            backBufferLength: 0,
             maxBufferSize: 8 * 1024 * 1024
           });
           hls = engine;
@@ -1892,7 +1936,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       $('refresh').disabled = false;
     }
   }
-  $('refresh').onclick = function(){sync();carregarEsportesAutomaticos();};
+  $('refresh').onclick = function(){if(homeAtiva&&!query){lightLoad('iptv',true);linearLoad(true);return;}lightForView(section,sub,true);linearLoad(true);};
   document.addEventListener('keydown', function (e) {
     var k = e.keyCode || e.which || 0,
       m = {
@@ -2259,7 +2303,15 @@ function criarCardHome(c) {
 }
 
 function secaoHome(titulo, lista, acao) {
-  if (!lista.length) return;
+  if (!lista.length) {
+    if(titulo==='Comedy Central'&&acao){
+      var entry=document.createElement('section');entry.className='home-section';
+      var header=document.createElement('div');header.className='home-header';
+      var h=document.createElement('h2');h.textContent=titulo;header.appendChild(h);
+      header.appendChild(makeButton('Abrir catálogo ›',acao));entry.appendChild(header);$('cards').appendChild(entry);
+    }
+    return;
+  }
 
   var bloco = document.createElement('section');
   bloco.className = 'home-section';
@@ -2281,7 +2333,7 @@ function secaoHome(titulo, lista, acao) {
   var row = document.createElement('div');
   row.className = 'home-row';
 
-  lista.slice(0, 12).forEach(function(c){
+  lista.slice(0, 6).forEach(function(c){
     row.appendChild(criarCardHome(c));
   });
 
@@ -2388,6 +2440,7 @@ $('favoritesTab').onclick = function(){
   category = 'Favoritos';
   limit = 24;
   render();
+  lightForView('all','Todos',false);
 };
 
 $('search').oninput = function(e){
@@ -2401,6 +2454,7 @@ $('search').oninput = function(e){
 
   limit = 24;
   render();
+  lightSearch();
 };
 
 // Mantem o foco do controle remoto quando o catalogo FAST redesenha.
@@ -2419,17 +2473,25 @@ render = function(){
 // FIM STANLEY TV HIBRIDA V2.0
 
   render();
-  sync();
-  carregarFilmesAutomaticos();
-  carregarEsportesAutomaticos();
-  linearLoad();setInterval(linearLoad,300000);setInterval(function(){if(linearAuto)linearTick(false);},2000);
-  document.addEventListener("visibilitychange",function(){if(!document.hidden&&linearAuto){linearLoad();linearTick(true);}});
-  setInterval(function(){if(sportsAuto)sportsAutoTick(false);},3000);
-  document.addEventListener('visibilitychange',function(){if(!document.hidden&&sportsAuto){carregarEsportesAutomaticos();sportsAutoTick(false);}});
-  setInterval(function(){if(sportsAuto||(section==='sports-networks'&&category==='Lista'))carregarEsportesAutomaticos();},300000);
-  setInterval(function(){if(section==='sports-networks'&&category==='Lista')render();},60000);
-  carregarComedyCentral();
-  carregarInfantilAutomatico();
+  $('status').textContent='Modo leve · catálogos carregados sob demanda.';
+  linearLoad();
+  setInterval(function(){if(!document.hidden&&(linearAuto||(!current&&homeAtiva)))linearLoad();},300000);
+  setInterval(function(){if(!document.hidden&&linearAuto)linearTick(false);},2000);
+  setInterval(function(){if(!document.hidden&&sportsAuto)sportsAutoTick(false);},3000);
+  setInterval(function(){if(!document.hidden&&(sportsAuto||(section==='sports-networks'&&category==='Lista')))lightLoad('sports',true);},300000);
+  setInterval(function(){if(!document.hidden&&!current&&section==='sports-networks'&&category==='Lista')render();},60000);
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden)return;
+    if(linearAuto){linearLoad();linearTick(true);}
+    if(sportsAuto){lightLoad('sports',true);sportsAutoTick(false);}
+  });
+  window.addEventListener('online',function(){
+    Object.keys(lightWanted).forEach(k=>{if(!lightReady(k))lightLoad(k,false);});
+    if(!document.hidden)linearLoad(true);
+  });
+  // Free video, HLS and embedded player when navigating away, not merely on hiding the tab.
+  window.addEventListener('pagehide',function(){if(current||sportsAuto||linearAuto)closePlayer();});
+
 })();</script>
 <script defer src="stanley-football-live.js?v=1.3"></script>
 
@@ -2821,15 +2883,15 @@ render = function(){
   video.addEventListener('pause',update);
   video.addEventListener('volumechange',update);
 
-  document.title = 'STANLEY TV HÍBRIDA V2.8.0';
+  document.title = 'STANLEY TV HÍBRIDA V2.9.1';
 
   var version = document.querySelector('.brand small');
 
   if(version){
-    version.textContent = 'HÍBRIDA · V2.8.0';
+    version.textContent = 'HÍBRIDA · V2.9.1';
   }
 
-  setInterval(update,500);
+  setInterval(function(){if(!document.hidden)update();},1500);
   update();
 
 })();
