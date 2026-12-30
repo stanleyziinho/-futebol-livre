@@ -187,11 +187,128 @@ jobs:
           print('Opções:',len(official),'Lives:',len(items),'Eventos:',len(schedule),'Reprises:',len(retained))
           PY
 
+      - name: Atualizar grade 24h das demais categorias
+        continue-on-error: true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python3 - <<'PY24'
+          import json,os,re,urllib.parse,urllib.request,urllib.error
+          from datetime import datetime,timezone,timedelta
+          from pathlib import Path
+          KEY=os.environ.get('YOUTUBE_API_KEY','').strip()
+          if not KEY: raise SystemExit('YOUTUBE_API_KEY ausente')
+          CATS=['TV ao vivo','Infantis ao Vivo','Infantil','Anime','Séries','Notícias','Música','Documentários','Entretenimento','Comedy Central','Educação','Outros']
+          def api(endpoint,**p):
+              p['key']=KEY
+              try:
+                  with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+endpoint+'?'+urllib.parse.urlencode(p),timeout=30) as f:
+                      return json.load(f)
+              except urllib.error.HTTPError as e:
+                  raise RuntimeError('YouTube API HTTP '+str(e.code)) from None
+          def read(path):
+              try:return json.loads(Path(path).read_text(encoding='utf-8'))
+              except (OSError,ValueError):return {}
+          def sec(v):
+              m=re.fullmatch(r'P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?',v or '')
+              if not m:return 0
+              a,b,c,d=(int(x or 0) for x in m.groups())
+              return a*86400+b*3600+c*60+d
+          candidates={k:[] for k in CATS}
+          def add(cat,vid):
+              if cat in candidates and isinstance(vid,str) and re.fullmatch(r'[A-Za-z0-9_-]{11}',vid) and vid not in candidates[cat]:
+                  candidates[cat].append(vid)
+          # Only existing project catalogs, official channel uploads, and metadata.
+          for f,cat in [('stanley-infantil.json','Infantil'),('stanley-comedy-central.json','Comedy Central')]:
+              for x in read(f).get('items',[])[:90]:
+                  add(cat,x.get('videoId'))
+          music=read('stanley-music-catalogo.json').get('categories',{})
+          # Round-robin styles so the channel is not filled by one genre.
+          for i in range(8):
+              for rows in music.values():
+                  if isinstance(rows,list) and i<len(rows):add('Música',rows[i].get('id'))
+          html=Path('stanley-tv-hibrida-teste.html').read_text(encoding='utf-8')
+          fixed=html.split('const fixed = [',1)[1].split('  const groups =',1)[0]
+          for entry in re.findall(r'\{[^{}]+\}',fixed):
+              cat=re.search(r"category:\s*'([^']+)'",entry)
+              vid=re.search(r"videoId:\s*'([A-Za-z0-9_-]{11})'",entry)
+              if cat and vid:add(cat.group(1),vid.group(1))
+          for x in read('stanley-tv-playlists.json').get('fastChannels',[]):
+              if x.get('type')=='youtube':add(x.get('category'),x.get('videoId'))
+          # Existing official channel catalogs supplemented by the verified public
+          # uploads playlists of CNN Brasil and TV Brasil. Do not keyword-search
+          # random reuploads or obtain stream URLs.
+          for channel,default in [('UCvdwhh_fDyWccR42-rReZLw','Notícias'),('UCSv9d0kQegylHWpP83jWSQg','Entretenimento')]:
+              try:
+                  rs=api('channels',part='contentDetails',id=channel).get('items',[])
+                  if not rs:continue
+                  uploads=rs[0]['contentDetails']['relatedPlaylists']['uploads']
+                  for item in api('playlistItems',part='snippet,contentDetails',playlistId=uploads,maxResults=50).get('items',[]):
+                      title=item.get('snippet',{}).get('title','').lower()
+                      cat=default
+                      if default=='Entretenimento':
+                          if re.search(r'document[áa]rio|documental',title):cat='Documentários'
+                          elif re.search(r'\bs[ée]rie\b|epis[óo]dio',title):cat='Séries'
+                          elif re.search(r'educa[çc][ãa]o|\bci[êe]ncia\b',title):cat='Educação'
+                      add(cat,item.get('contentDetails',{}).get('videoId'))
+              except (RuntimeError,KeyError,ValueError) as e:
+                  print('Canal complementar indisponivel',channel)
+          path=Path('stanley-programacao-24h.json')
+          old=read(path)
+          now=datetime.now(timezone.utc)
+          br=timezone(timedelta(hours=-3))
+          today=now.astimezone(br).replace(hour=0,minute=0,second=0,microsecond=0)
+          stamp=int(today.timestamp()*1000)
+          oldplans={x['startMs']:x for x in old.get('days',[]) if isinstance(x,dict) and 'startMs' in x}
+          prior_ids=[]
+          for plan in oldplans.values():
+              for cat,rows in plan.get('channels',{}).items():
+                  if cat in CATS:
+                      prior_ids.extend(x.get('videoId') for x in rows if x.get('videoId'))
+          ids=list(dict.fromkeys([v for k in CATS for v in candidates[k][:65]]+prior_ids))
+          meta={}
+          for i in range(0,len(ids),50):
+              data=api('videos',part='snippet,contentDetails,status,liveStreamingDetails',id=','.join(ids[i:i+50]))
+              for x in data.get('items',[]):
+                  status=x.get('status',{});sn=x.get('snippet',{});detail=x.get('contentDetails',{});stream=x.get('liveStreamingDetails',{})
+                  region=detail.get('regionRestriction',{})
+                  if status.get('privacyStatus')!='public' or status.get('embeddable') is not True or 'BR' in region.get('blocked',[]) or ('allowed' in region and 'BR' not in region['allowed']):continue
+                  if detail.get('contentRating',{}).get('ytRating')=='ytAgeRestricted':continue
+                  typ=sn.get('liveBroadcastContent','none')
+                  if typ=='upcoming':continue
+                  live=typ=='live' and bool(stream.get('actualStartTime')) and not stream.get('actualEndTime')
+                  seconds=sec(detail.get('duration'))
+                  if not live and (typ=='live' or not 5<=seconds<=86400):continue
+                  meta[x['id']]=dict(videoId=x['id'],name=sn.get('title','Vídeo'),seconds=seconds,live=live,available=True)
+          def is_recorded(vid):return vid in meta and not meta[vid]['live']
+          def fresh(cat):
+              return [{k:v for k,v in meta[vid].items() if k!='live'} for vid in candidates[cat] if is_recorded(vid)][:36]
+          def plan(start):
+              channels={}
+              previous=oldplans.get(start,{}).get('channels',{})
+              for cat in CATS:
+                  rows=[]
+                  for x in previous.get(cat,[]):
+                      vid=x.get('videoId');duration=x.get('seconds',0)
+                      if not isinstance(duration,int) or not 5<=duration<=86400:continue
+                      rows.append(dict(x,available=is_recorded(vid)))
+                  if not rows:rows=fresh(cat)
+                  if rows:channels[cat]=rows
+              return dict(startMs=start,channels=channels)
+          lives={cat:[{'videoId':v,'name':meta[v]['name']} for v in candidates[cat] if v in meta and meta[v]['live']][:8] for cat in CATS}
+          doc=dict(version=1,updatedAt=now.isoformat(),days=[plan(stamp),plan(stamp+86400000)],lives=lives)
+          # Do not destroy a working grade if API unexpectedly returns an empty catalog.
+          if not any(p['channels'] for p in doc['days']) and not any(lives.values()):raise SystemExit('Nenhum video elegivel - grade anterior mantida')
+          path.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('Categorias da grade:',list(doc['days'][0]['channels']))
+          PY24
+
       - name: Publicar catalogo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add stanley-esportes-ao-vivo.json
+          if [ -f stanley-programacao-24h.json ]; then git add stanley-programacao-24h.json; fi
           if git diff --cached --quiet; then
             echo "Catalogo sem mudancas"
           else
