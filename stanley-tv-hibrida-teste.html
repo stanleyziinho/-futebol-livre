@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#07120d">
-<title>STANLEY TV HÍBRIDA V2.8.0 | Guia Esportivo</title>
+<title>STANLEY TV HÍBRIDA V2.9.0 | Programação 24h</title>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.15/dist/hls.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#070e0c;--panel:#0d1c16;--accent:#24e99b;--text:#f4fff9;--muted:#a5bfb0;--line:#2a4f3e}
@@ -321,15 +321,15 @@ body {
   }
 }
 button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height:calc(100vh - 28px)}.shell{min-height:100vh}@supports not (aspect-ratio: 2/3){.cover{height:180px}.screen{height:240px}}@media(max-width:750px){.side{height:auto}}
-</style></head><body>
+.linear-guide{padding:10px 12px;border-top:1px solid #315548;background:#10261f;color:#e9fff4}.linear-guide strong{display:block;margin:4px 0;font-size:14px}.linear-guide p{margin:4px 0;color:#b3cfc0;font-size:12px;line-height:1.4}.linear-guide .linear-line{border-top:1px solid #27493b;padding:6px 0;font-size:12px}.linear-guide.hidden{display:none!important}.player.expanded .linear-guide{display:none}.card.linear-card .cover{background:linear-gradient(130deg,#194b37,#0d232a);border-color:#43d494}.card.linear-card .tag{background:#126e48;color:white}.linear-channel-label{padding:8px;font-size:22px;font-weight:bold;color:#a8f7cf}</style></head><body>
 <div id="shade" class="shade"></div><div id="shell" class="shell">
-<aside class="side"><div class="brand">▶ STANLEY <b>TV</b><small>HÍBRIDA · V1.6</small></div><nav class="menu" id="menu" aria-label="Navegação"></nav><p class="meta">IPTV e YouTube no mesmo aplicativo. Falhas registradas somente neste aparelho.</p></aside>
+<aside class="side"><div class="brand">▶ STANLEY <b>TV</b><small>HÍBRIDA · V2.9</small></div><nav class="menu" id="menu" aria-label="Navegação"></nav><p class="meta">IPTV e YouTube no mesmo aplicativo. Falhas registradas somente neste aparelho.</p></aside>
 <main class="main"><div class="topbar"><input id="search" class="search" placeholder="Buscar canais ou vídeos" aria-label="Buscar"><div class="tabs"><button id="popular" class="active">Todos</button><button id="favoritesTab">Favoritos</button></div><span id="count" class="count">Carregando...</span></div>
 
 <h1 id="heading" class="heading">Todos os conteúdos</h1>
 
 <div class="layout"><section class="catalog"><div id="cards" class="grid"></div><button id="more" class="more hidden">Carregar mais</button><div class="tools"><button id="refresh">↻ Atualizar IPTV</button><button id="clearFailures">Limpar histórico de falhas</button><button id="tvMode">⛶ Modo TV</button></div><p id="remoteStatus" class="status">Controle: aguardando comando</p><p id="status" class="status">Carregando playlists...</p></section>
-<section id="player" class="player" aria-label="Mini player"><div class="player-head"><div class="identity"><strong id="playing">Selecione um conteúdo</strong><small id="playerSub">IPTV / YouTube</small></div><span id="liveBadge" class="live">AO VIVO</span><button id="minimize" title="Minimizar player">−</button><button id="close" title="Fechar vídeo">✕</button></div><div id="screen" class="screen"><video id="video" playsinline webkit-playsinline preload="none" tabindex="-1" poster="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAIAAAC0SDtlAAAADklEQVR4nGNgGAVDEgAAAbkAAftY4pIAAAAASUVORK5CYII=" class="hidden"></video><iframe id="youtube" class="hidden" title="Player oficial do YouTube" allow="autoplay;encrypted-media;picture-in-picture;fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="notice" class="notice">Selecione um canal</div></div><div class="controls"><button id="prev">◀ Anterior</button><button id="favorite">☆ Favorito</button><button id="next">Próximo ▶</button><button id="expand" class="primary">⛶ Expandir</button><button id="switchEngine">Trocar player IPTV</button><button id="audioTrack">Faixa de audio</button><button id="retry">↻ Repetir</button><button id="sourceNext" disabled>Outra fonte</button></div><div id="diagnostic" class="diag">Aguardando reprodução</div></section></div>
+<section id="player" class="player" aria-label="Mini player"><div class="player-head"><div class="identity"><strong id="playing">Selecione um conteúdo</strong><small id="playerSub">IPTV / YouTube</small></div><span id="liveBadge" class="live">AO VIVO</span><button id="minimize" title="Minimizar player">−</button><button id="close" title="Fechar vídeo">✕</button></div><div id="screen" class="screen"><video id="video" playsinline webkit-playsinline preload="none" tabindex="-1" poster="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAIAAAC0SDtlAAAADklEQVR4nGNgGAVDEgAAAbkAAftY4pIAAAAASUVORK5CYII=" class="hidden"></video><iframe id="youtube" class="hidden" title="Player oficial do YouTube" allow="autoplay;encrypted-media;picture-in-picture;fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="notice" class="notice">Selecione um canal</div></div><div class="controls"><button id="prev">◀ Anterior</button><button id="favorite">☆ Favorito</button><button id="next">Próximo ▶</button><button id="expand" class="primary">⛶ Expandir</button><button id="switchEngine">Trocar player IPTV</button><button id="audioTrack">Faixa de audio</button><button id="retry">↻ Repetir</button><button id="sourceNext" disabled>Outra fonte</button></div><div id="diagnostic" class="diag">Aguardando reprodução</div><section id="linearGuide" class="linear-guide hidden" aria-label="Grade do canal"></section></section></div>
 </main></div>
 <script>(function(){
   if(!Element.prototype.replaceChildren)Element.prototype.replaceChildren=function(){while(this.firstChild)this.removeChild(this.firstChild);for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i]);};
@@ -922,7 +922,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       const categoriasOrganizadas = ['Esportes', 'Programas Esportivos', 'Infantil', 'Infantis ao Vivo', 'Anime'];
       for (const cat of groups) {
         if (categoriasOrganizadas.includes(cat)) continue;
-        if (!items().some(c => hasSource(c,'youtube') && c.category === cat)) continue;
+        if (!items().some(c => hasSource(c,'youtube') && c.category === cat)&&!linearChannels().some(c=>c.category===cat)) continue;
         botaoFilho(cat, 'youtube', cat);
       }
     }
@@ -1047,6 +1047,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     }
   }
   function sportsAutoStart(id){
+    linearStop();
     sportsAuto={networkId:id,videoId:'',kind:'',failed:{},slot:null,lastSeek:0,waitKey:''};
     sportsAutoTick(true);
   }
@@ -1071,6 +1072,106 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       }
       sportsAutoTick(false);
     },1500);
+  }
+
+  // Shared category schedule. The server publishes durations and stable timelines;
+  // each viewer calculates the same slot from the clock, never from play time.
+  let linearDoc=null,linearAuto=null,linearDriving=false,linearBusy=false;
+  const linearNames={'Infantil':'STANLEY INFANTIL','Infantis ao Vivo':'STANLEY INFANTIL AO VIVO','Anime':'STANLEY ANIME','TV ao vivo':'STANLEY TV 24H','Notícias':'STANLEY NOTÍCIAS','Música':'STANLEY MÚSICA','Séries':'STANLEY SÉRIES','Documentários':'STANLEY DOCUMENTÁRIOS','Entretenimento':'STANLEY ENTRETENIMENTO','Comedy Central':'STANLEY COMÉDIA','Educação':'STANLEY EDUCAÇÃO','Outros':'STANLEY VARIEDADES'};
+  function linearRow(x){
+    return x&&typeof x.name==='string'&&/^[A-Za-z0-9_-]{11}$/.test(x.videoId||'')&&Number.isFinite(x.seconds)&&x.seconds>0&&x.seconds<=86400;
+  }
+  function linearPlan(now){
+    const all=linearDoc&&linearDoc.days||[];
+    return all.filter(p=>p.startMs<=now).sort((a,b)=>b.startMs-a.startMs)[0]||null;
+  }
+  function linearSlot(id,now){
+    const p=linearPlan(now);if(!p)return null;
+    const rows=p.channels[id]||[],total=rows.reduce((n,r)=>n+r.seconds,0);
+    if(!total)return null;
+    const elapsed=Math.max(0,Math.floor((now-p.startMs)/1000)),loop=Math.floor(elapsed/total),position=elapsed%total;
+    let off=0;
+    for(let i=0;i<rows.length;i++){
+      const e=rows[i];if(position<off+e.seconds){
+        const start=p.startMs+(loop*total+off)*1000;
+        const future=linearDoc.days.filter(d=>d.startMs>now).sort((a,b)=>a.startMs-b.startMs)[0];
+        return {event:e,start:start,end:Math.min(start+e.seconds*1000,future?future.startMs:Infinity),offset:(now-start)/1000,key:p.startMs+'|'+loop+'|'+i};
+      }off+=e.seconds;
+    }return null;
+  }
+  function linearLives(id,now){
+    if(!linearDoc||now-Date.parse(linearDoc.updatedAt)>2400000)return [];
+    return (linearDoc.lives[id]||[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(x.videoId||''));
+  }
+  function linearChannels(){
+    const now=Date.now();
+    return Object.keys(linearNames).filter(cat=>linearSlot(cat,now)||linearLives(cat,now).length).map(cat=>{
+      const slot=linearSlot(cat,now),live=linearLives(cat,now)[0],e=live||(slot&&slot.event);
+      return {id:'linear-'+cat,linearId:cat,name:linearNames[cat],category:cat,type:'youtube',source:'youtube',sources:['youtube'],videoId:e.videoId,videoIds:[],urls:[],embedUrls:[],aliases:[]};
+    });
+  }
+  async function linearLoad(){
+    if(linearBusy)return;linearBusy=true;
+    try{
+      const r=await window.stanleyRequest('stanley-programacao-24h.json?v='+Date.now());
+      if(!r.ok)throw Error('HTTP');const d=await r.json();
+      if(!Array.isArray(d.days)||!d.lives)throw Error('grade');
+      d.days=d.days.filter(p=>p&&Number.isFinite(p.startMs)&&p.channels).map(p=>{
+        const channels={};Object.keys(linearNames).forEach(k=>{channels[k]=(Array.isArray(p.channels[k])?p.channels[k]:[]).filter(linearRow);});
+        return {startMs:p.startMs,channels:channels};
+      });
+      linearDoc=d;render();linearTick(false);
+    }catch(err){console.log('Grade 24h indisponível',err.message);}
+    finally{linearBusy=false;}
+  }
+  function linearStop(){linearAuto=null;$('linearGuide').classList.add('hidden');}
+  function linearStart(id){
+    if(!linearNames[id])return;sportsAutoStop();
+    linearAuto={id:id,key:'',videoId:'',kind:'',slot:null,failed:''};linearTick(true);
+  }
+  function linearNext(dir){
+    const channels=linearChannels();if(!channels.length)return;
+    const i=channels.findIndex(c=>c.linearId===linearAuto.id);
+    linearStart(channels[(i+dir+channels.length)%channels.length].linearId);
+  }
+  function linearOffset(id){
+    const a=linearAuto;if(!a||a.kind!=='recorded'||a.videoId!==id||!a.slot)return 0;
+    return Math.max(0,Math.min(a.slot.event.seconds-1,(Date.now()-a.slot.start)/1000));
+  }
+  function linearGuide(now,slot,live){
+    const box=$('linearGuide');box.replaceChildren();box.classList.remove('hidden');
+    const a=linearAuto;if(!a)return;
+    box.append(guideEl('strong','',linearNames[a.id]||a.id));
+    box.append(guideEl('p','',live?'Live oficial detectada na última consulta':slot?('Agora · '+guideDate(slot.start).time+' – '+guideDate(slot.end).time+' · Reprise'):'Aguardando programação'));
+    if(live||slot)box.append(guideEl('div','linear-line',live?live.name:slot.event.name));
+    if(slot){let t=slot.end;
+      for(let i=0;i<3;i++){const next=linearSlot(a.id,t+10);if(!next||next.end<=t)break;
+        box.append(guideEl('div','linear-line',guideDate(t).time+' · '+next.event.name));t=next.end;}
+    }
+  }
+  function linearTick(force){
+    const a=linearAuto;if(!a)return;
+    const now=Date.now(),slot=linearSlot(a.id,now),live=linearLives(a.id,now).find(x=>a.failed!=='live|'+x.videoId);
+    const event=live||(slot&&slot.event),key=live?'live|'+live.videoId:slot?slot.key:'empty';
+    if(!force&&a.key===key)return;
+    a.key=key;a.slot=slot;a.kind=live?'live':'recorded';a.videoId=event?event.videoId:'';
+    if(!event||(!live&&(event.available!==true||a.failed===key))){
+      clear();current=null;$('shell').classList.add('mini-on');$('playing').textContent=linearNames[a.id];$('playerSub').textContent='Programação 24h';$('liveBadge').textContent='24H';note('Aguardando próxima atração da grade.');linearGuide(now,slot,live);return;
+    }
+    const c={id:'linear-playing-'+a.id,name:event.name,category:a.id,type:'youtube',source:'youtube',videoId:event.videoId,videoIds:[event.videoId],urls:[],embedUrls:[],sources:['youtube'],aliases:[]};
+    linearDriving=true;try{play(c);}finally{linearDriving=false;}
+    $('liveBadge').textContent=live?'LIVE DETECTADA':'24H · REPRISE';
+    $('playerSub').textContent=linearNames[a.id]+' · '+(live?'Live oficial':'Reprise sincronizada');
+    linearGuide(now,slot,live);
+  }
+  function linearEvent(gen){
+    const a=linearAuto;if(!a)return;
+    const key=a.key;
+    setTimeout(function(){
+      if(gen!==ytGeneration||linearAuto!==a||a.key!==key)return;
+      a.failed=key;a.key='';
+      linearTick(false);
+    },1000);
   }
   const guideLinks={
     sportynet:{name:'Grade TV (guia externo)',url:'https://www.livesoccertv.com/pt/channels/nosso-futebol/'},
@@ -1274,6 +1375,10 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     renderMenu();
     if(category==='Lista'&&section==='sports-networks'){renderSportsNetworks();return;}
     shown = findList();
+    if(category==='Lista'&&(section==='all'||section==='youtube')&&!query){
+      const lc=linearChannels().filter(c=>sub==='Todos'||c.category===sub);
+      shown=lc.concat(shown);
+    }
     const title = category === 'Destaques' ? 'Destaques' : category === 'Favoritos' ? 'Favoritos' : (section === 'fast' ? 'STANLEY FAST TV' : section === 'youtube' ? 'YouTube' : section === 'iptv' ? 'IPTV' : 'Todos') + (sub !== 'Todos' ? ' · ' + sub : '');
     $('heading').textContent = category==='Lista'&&section==='sports-network'&&networkById(sub)?networkById(sub).name:title;
     $('count').textContent = shown.length + ' conteúdos';
@@ -1303,6 +1408,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       var _c$urls, _c$urls2;
       const b = makeButton('', () => play(c), 'card' + ((current === null || current === void 0 ? void 0 : current.id) === c.id ? ' selected' : ''));
       b.setAttribute('aria-label', 'Assistir ' + c.name);
+      if(c.linearId){b.classList.add('linear-card');b.dataset.fastKey='linear-'+c.linearId;}
       if (c.fast) { b.classList.add('fast-card'); b.dataset.fastKey = 'fast-card-' + c.id; }
       if(c.networkId)b.dataset.fastKey='sports-event-'+c.id;
       const cv = document.createElement('div');
@@ -1329,7 +1435,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       }));
       const tag = document.createElement('span');
       tag.className = 'tag';
-      tag.textContent = c.networkName || (c.fast ? 'GRÁTIS' : c.type === 'youtube' ? 'YouTube' : 'IPTV');
+      tag.textContent = c.linearId?'24H · PROGRAMAÇÃO':c.networkName || (c.fast ? 'GRÁTIS' : c.type === 'youtube' ? 'YouTube' : 'IPTV');
       cv.append(tag);
       if (c.type === 'hls' && !(c.embedUrls||[]).length && !(c.videoIds||[]).length && (_c$urls = c.urls) !== null && _c$urls !== void 0 && _c$urls.every(u => {
         var _failures$u;
@@ -1345,7 +1451,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
       name.textContent = c.name;
       const sub = document.createElement('span');
       sub.className = 'sub';
-      sub.textContent = (c.networkName?c.networkName+' · ':'')+c.category + (sourceCount(c)>1 ? ' · '+sourceCount(c)+' fontes' : '') + (isFavorite(c) ? ' · ★' : '');
+      sub.textContent = c.linearId?'Grade sincronizada · reprises e lives':(c.networkName?c.networkName+' · ':'')+c.category + (sourceCount(c)>1 ? ' · '+sourceCount(c)+' fontes' : '') + (isFavorite(c) ? ' · ★' : '');
       b.append(cv, name, sub);
       frag.append(b);
     }
@@ -1416,10 +1522,10 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     try{
       ytPlayer=new window.YT.Player(frame,{
         events:{
-          onReady:function(e){if(gen!==ytGeneration)return;ytReady=true;fitSoon();try{if(sportsAuto&&sportsAuto.kind==='recorded'&&sportsAuto.videoId===ytPending.id){const pos=sportsStartOffset(ytPending.id);if(pos>0)e.target.seekTo(pos,true);}e.target.playVideo();}catch(err){ytStatus('Pressione ▶ para iniciar.');}},
-          onStateChange:function(e){if(gen!==ytGeneration)return;ytPaused=e.data!==1;if(e.data===1){try{ytMutedFallback=e.target.isMuted();}catch(err){}ytStatus(ytMutedFallback?'Sem som; pressione ▶ para ativar áudio.':'Reproduzindo');}else if(e.data===0)sportsAutoEvent(gen,false);},
+          onReady:function(e){if(gen!==ytGeneration)return;ytReady=true;fitSoon();try{if(sportsAuto&&sportsAuto.kind==='recorded'&&sportsAuto.videoId===ytPending.id){const pos=sportsStartOffset(ytPending.id);if(pos>0)e.target.seekTo(pos,true);}else if(linearAuto&&linearAuto.kind==='recorded'){const pos=linearOffset(ytPending.id);if(pos>0)e.target.seekTo(pos,true);}e.target.playVideo();}catch(err){ytStatus('Pressione ▶ para iniciar.');}},
+          onStateChange:function(e){if(gen!==ytGeneration)return;ytPaused=e.data!==1;if(e.data===1){try{ytMutedFallback=e.target.isMuted();}catch(err){}ytStatus(ytMutedFallback?'Sem som; pressione ▶ para ativar áudio.':'Reproduzindo');}else if(e.data===0){sportsAutoEvent(gen,false);linearEvent(gen);}},
           onAutoplayBlocked:function(e){if(gen===ytGeneration)onYtBlocked(e.target);},
-          onError:function(e){if(gen!==ytGeneration)return;ytPaused=true;ytStatus(e.data===101||e.data===150?'Incorporação bloqueada. Use Mais opções → Abrir no YouTube.':'Vídeo indisponível ou com restrições.');sportsAutoEvent(gen,true);}
+          onError:function(e){if(gen!==ytGeneration)return;ytPaused=true;ytStatus(e.data===101||e.data===150?'Incorporação bloqueada. Use Mais opções → Abrir no YouTube.':'Vídeo indisponível ou com restrições.');sportsAutoEvent(gen,true);linearEvent(gen);}
         }
       });
     }catch(e){ytPlayer=null;}
@@ -1437,7 +1543,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     var frame=$('youtube'),gen=ytGeneration;
     ytPending={gen:gen,id:id};ytWatch='https://www.youtube.com/watch?v='+encodeURIComponent(id);
     var origin=location.protocol+'//'+location.host;
-    frame.src='https://www.youtube.com/embed/'+encodeURIComponent(id)+'?playsinline=1&rel=0&autoplay=1&controls=1&enablejsapi=1&origin=' +encodeURIComponent(origin)+'&start='+Math.floor(sportsStartOffset(id));
+    frame.src='https://www.youtube.com/embed/'+encodeURIComponent(id)+'?playsinline=1&rel=0&autoplay=1&controls=1&enablejsapi=1&origin=' +encodeURIComponent(origin)+'&start='+Math.floor(linearAuto?linearOffset(id):sportsStartOffset(id));
     initYTAPI();fitSoon();
     setTimeout(function(){if(gen!==ytGeneration)return;attachYT();},500);
     setTimeout(function(){if(gen===ytGeneration&&ytPaused)ytStatus('Se não iniciar, pressione ▶ no controle.');},6500);
@@ -1447,7 +1553,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     if(!ytPlayer||!ytReady){var f=$('youtube');if(f)f.focus();ytStatus('Use o play do próprio vídeo.');return;}
     try{
       if(ytMutedFallback){ytPlayer.unMute();ytMutedFallback=false;ytPlayer.playVideo();}
-      else if(ytPaused){if(sportsAuto&&sportsAuto.kind==='recorded')ytPlayer.seekTo(sportsStartOffset(sportsAuto.videoId),true);ytPlayer.playVideo();}
+      else if(ytPaused){if(linearAuto&&linearAuto.kind==='recorded')ytPlayer.seekTo(linearOffset(linearAuto.videoId),true);else if(sportsAuto&&sportsAuto.kind==='recorded')ytPlayer.seekTo(sportsStartOffset(sportsAuto.videoId),true);ytPlayer.playVideo();}
       else{ytPlayer.pauseVideo();}
     }catch(e){ytStatus('Use o play do próprio vídeo.');}
   };
@@ -1487,6 +1593,8 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
   let forceEngine = false, activeMode=0, activeHlsOffset=0, activeModes=[], sourceTimer=null;
   function play(c, requestedMode, requestedOffset) {
     if(!c)return;
+    if(c.linearId&&!linearDriving){linearStart(c.linearId);return;}
+    if(!linearDriving)linearStop();
     if(!sportsAutoDriving)sportsAutoStop();
     c=resolveChannel(c);
     clear();
@@ -1649,7 +1757,7 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
     trySource();
   }
   function closePlayer() {
-    sportsAutoStop();
+    linearStop();sportsAutoStop();
     if (expanded) toggleExpand();
     clear();
     current = null;
@@ -1682,13 +1790,14 @@ button:focus{outline:3px solid #48ff92!important;outline-offset:2px}.side{height
   }
   function advance(d) {
     if(sportsAuto){sportsAutoNext(d,false);return;}
+    if(linearAuto){linearNext(d);return;}
     if (!shown.length) return;
     const i = shown.findIndex(x => x.id === (current === null || current === void 0 ? void 0 : current.id));
     play(shown[(i + d + shown.length) % shown.length]);
   }
   $('prev').onclick = () => advance(-1);
   $('next').onclick = () => advance(1);
-  $('retry').onclick = () => {if(sportsAuto){sportsAuto.failed={};sportsAutoTick(true);}else play(current,activeMode,activeHlsOffset);};
+  $('retry').onclick = () => {if(sportsAuto){sportsAuto.failed={};sportsAutoTick(true);}else if(linearAuto){linearAuto.failed='';linearTick(true);}else play(current,activeMode,activeHlsOffset);};
   $('sourceNext').onclick = () => {
     if(!current)return;
     if(activeModes.length>1)play(current,(activeMode+1)%activeModes.length,0);
@@ -2090,6 +2199,7 @@ function criarCardHome(c) {
     'Assistir ' + c.name
   );
 
+  if(c.linearId){b.classList.add('linear-card');b.dataset.fastKey='linear-'+c.linearId;}
   if (current && current.id === c.id) {
     b.classList.add('selected');
   }
@@ -2129,7 +2239,7 @@ function criarCardHome(c) {
 
   var tag = document.createElement('span');
   tag.className = 'tag';
-  tag.textContent = c.fast ? 'GRÁTIS' : c.type === 'youtube'
+  tag.textContent = c.linearId?'24H · PROGRAMAÇÃO':c.fast ? 'GRÁTIS' : c.type === 'youtube'
     ? 'YouTube' : 'IPTV';
 
   cv.appendChild(tag);
@@ -2140,7 +2250,7 @@ function criarCardHome(c) {
 
   var info = document.createElement('span');
   info.className = 'sub';
-  info.textContent = c.category +
+  info.textContent = c.linearId?'Grade sincronizada · 24h':c.category +
     (isFavorite(c) ? ' · ★' : '');
 
   b.append(cv, nome, info);
@@ -2199,7 +2309,7 @@ render = function(){
 
   renderMenu();
 
-  var todos = items();
+  var todos = linearChannels().concat(items());
   shown = todos;
 
   $('heading').textContent = 'Início';
@@ -2312,6 +2422,8 @@ render = function(){
   sync();
   carregarFilmesAutomaticos();
   carregarEsportesAutomaticos();
+  linearLoad();setInterval(linearLoad,300000);setInterval(function(){if(linearAuto)linearTick(false);},2000);
+  document.addEventListener("visibilitychange",function(){if(!document.hidden&&linearAuto){linearLoad();linearTick(true);}});
   setInterval(function(){if(sportsAuto)sportsAutoTick(false);},3000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&sportsAuto){carregarEsportesAutomaticos();sportsAutoTick(false);}});
   setInterval(function(){if(sportsAuto||(section==='sports-networks'&&category==='Lista'))carregarEsportesAutomaticos();},300000);
@@ -2750,122 +2862,4 @@ render = function(){
 <style>
 #cards.guide-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start}
 .guide-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}
-.guide-filters,.guide-networks{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-.guide-filter{display:inline-flex;gap:8px;align-items:center;justify-content:center;background:#0e251b;border:1px solid #315340;border-radius:10px;padding:10px 13px;min-height:40px;font-size:13px;font-weight:650;color:#cfe9db;white-space:normal;text-align:center}
-.guide-filter.active{border-color:#48f59c;background:#125537;color:#fff;box-shadow:inset 0 0 0 1px #48ff9230}
-.guide-networks .guide-filter{flex:1 1 105px;min-height:54px}
-.guide-logo{width:31px;height:31px;object-fit:contain;border-radius:6px}
-.guide-update{font-size:11px;color:var(--muted)}
-.guide-sports .guide-filter{padding:8px 12px;font-size:12px;min-height:36px}
-.guide-message{font-size:12px;line-height:1.5;color:#b0c6b9;margin:0 0 5px}
-.guide-date{font-size:15px;font-weight:700;margin:12px 0 0;color:#a4f5c1}
-.guide-event{border:1px solid #284839;background:linear-gradient(110deg,#112c21,#0a1a14);border-radius:13px;padding:12px;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:86px}
-.guide-event.live{border-color:#2b9b65;box-shadow:inset 3px 0 #48ff92}
-.guide-event.ended{background:#0c1b15}
-.guide-time{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#f4fff9;text-align:center}
-.guide-event-body{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
-</style>
-<!-- STANLEY TV HÍBRIDA V2.8.0 — TELA CHEIA XSTICK / TV BOX -->
-<style>
-html.stanley-expanded,body.stanley-expanded{overflow:hidden!important}
-#shade.on{display:block!important;position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;height:100%!important;background:#000!important;z-index:2147483645!important}
-#player.expanded{position:fixed!important;display:block!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:#000!important;box-shadow:none!important;transform:none!important;z-index:2147483646!important;overflow:hidden!important}
-#player.expanded .player-head{position:absolute!important;top:0!important;left:0!important;right:0!important;height:44px!important;margin:0!important;padding:4px 12px!important;background:#081510!important;z-index:3!important;box-sizing:border-box!important}
-#player.expanded #screen{display:block!important;position:absolute!important;top:44px!important;left:0!important;right:0!important;bottom:48px!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;background:#000!important;overflow:hidden!important;aspect-ratio:auto!important}
-#player.expanded #screen video,#player.expanded #screen iframe{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;border:0!important;object-fit:contain!important}
-#player.expanded #screen .hidden{display:none!important}
-#player.expanded #notice{top:0!important;left:0!important;right:0!important;bottom:0!important}
-#player.expanded .controls{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:48px!important;margin:0!important;padding:4px 12px!important;display:flex!important;background:#081510!important;z-index:3!important}
-#player.expanded .controls button{height:38px!important}
-#player.expanded .controls .premium-hidden{display:none!important}
-#player.expanded .premium-options{position:absolute!important;left:0!important;right:0!important;bottom:48px!important;z-index:4!important}
-#player.expanded .premium-options:not(.open){display:none!important}
-#player.expanded .diag{display:none!important}
-#player.expanded #expand{color:#48ff92!important}
-@media(max-height:400px){#player.expanded .player-head{height:34px!important}#player.expanded #screen{top:34px!important;bottom:40px!important}#player.expanded .controls{height:40px!important;padding:2px 8px!important}#player.expanded .controls button{height:34px!important}#player.expanded .premium-options{bottom:40px!important}}
-</style>
-<style>
-#shell.mini-on #player:not(.expanded){position:fixed;top:auto;left:auto;right:18px;bottom:18px;width:380px;max-width:44vw;min-width:0;z-index:20}
-#shell.mini-on #player:not(.expanded) #screen{position:relative;overflow:hidden;background:#000}
-#screen #youtube{position:absolute;left:0;top:0;width:100%;height:100%;border:0}
-@media(max-width:750px) and (orientation:portrait){#shell.mini-on #player:not(.expanded){right:10px;bottom:10px;width:76vw;max-width:340px}}
-</style>
-
-<style>
-/* STANLEY TV HÍBRIDA · sala esportiva V2.8.0 */
-#shell.sports-tv-mode{display:block!important;padding:0!important;background:#07110e;min-height:100vh}
-#shell.sports-tv-mode .side{display:none!important}
-#shell.sports-tv-mode .main{max-width:1650px;margin:0 auto;padding:20px 24px 32px}
-#shell.sports-tv-mode .topbar{display:flex;justify-content:flex-end;gap:12px;float:right;margin:0 0 12px;max-width:54%}
-#shell.sports-tv-mode .topbar .tabs{display:none}
-#shell.sports-tv-mode .topbar .search{min-width:110px;width:220px;max-width:36vw;font-size:13px;padding:9px 12px;border-radius:8px}
-#shell.sports-tv-mode .heading{font-size:25px;margin:0 0 18px;padding:4px 0;color:#edf8f2}
-#shell.sports-tv-mode .layout{clear:both;display:grid!important;grid-template-columns:minmax(225px,26%) minmax(0,1fr)!important;grid-template-rows:auto auto;gap:16px;align-items:start}
-#shell.sports-tv-mode .catalog{grid-column:1;grid-row:1 / 3;min-width:0;background:#0c1b16;border:1px solid #294338;border-radius:12px;padding:13px;align-self:stretch}
-#shell.sports-tv-mode .catalog .tools,#shell.sports-tv-mode .catalog>.status,#shell.sports-tv-mode #more{display:none!important}
-#shell.sports-tv-mode #cards.guide-grid{display:block!important;width:100%;padding:0;margin:0}
-#shell.sports-tv-mode #player:not(.expanded){display:block!important;position:relative!important;inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;grid-column:2;grid-row:1;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;align-self:start;border:1px solid #284738;border-radius:12px;background:#081410;box-shadow:none;z-index:1}
-#shell.sports-tv-mode #player:not(.expanded) #screen{position:relative!important;width:100%!important;background:#000;overflow:hidden;aspect-ratio:16/9;height:auto}
-#shell.sports-tv-mode #player:not(.expanded) .player-head{padding:10px 13px;background:#102119}
-#shell.sports-tv-mode #player:not(.expanded) .diag{font-size:11px;padding:6px 12px}
-#shell.sports-tv-mode #player:not(.expanded) #screen .notice{font-size:16px;color:#c6ddd2}
-#shell.sports-tv-mode #player:not(.expanded) .controls{background:#102119}
-.sports-back{width:100%;justify-content:flex-start!important;margin:0 0 20px;min-height:42px}
-.sports-list-label{display:flex;align-items:center;justify-content:space-between;margin:2px 2px 10px;color:#ecf8ef;font-size:17px}
-.sports-list-label span{font-size:11px;color:#92ada0}
-.sports-channel-list{display:flex;flex-direction:column;gap:9px}
-#cards .sports-channel{display:flex;align-items:center;gap:9px;width:100%;min-height:72px;padding:11px 9px;text-align:left;justify-content:flex-start;border-radius:9px;background:#12251c;border:1px solid #284436;color:#ecf7ef}
-#cards .sports-channel.active{background:#1b412e;border-color:#57ed9a;box-shadow:inset 3px 0 #58eb9a}
-#cards .sports-channel:focus{outline:3px solid #a4ffd0!important;outline-offset:2px}
-.sports-channel-number{font-size:12px;color:#92b0a0;font-variant-numeric:tabular-nums;font-weight:bold}
-.sports-channel-logo{width:39px;height:39px;flex:0 0 39px;border-radius:8px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:13px;color:#e5f9f0;font-weight:bold}
-.sports-channel-logo img{position:absolute;width:100%;height:100%;left:0;top:0;object-fit:contain;background:#13271e}
-.sports-channel-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
-.sports-channel-info strong{font-size:16px;white-space:normal;overflow-wrap:break-word}
-.sports-channel-status{font-size:11px;color:#a3beb0;font-weight:normal;line-height:1.25}
-.sports-channel-status.detected{color:#ffac97}
-.sports-channel-play{font-size:17px;color:#81eeb2}
-.sports-list-footer{border-top:1px solid #284436;margin:18px 0 0;padding:14px 0 0;display:flex;flex-direction:column;gap:10px}
-.sports-list-footer .guide-filter{width:100%}
-#sportsAgenda{grid-column:2;grid-row:2;min-width:0;background:#0c1b16;border:1px solid #294338;padding:16px;border-radius:12px;display:flex;flex-direction:column;gap:10px}
-.sports-agenda-title{margin-right:auto}
-.sports-agenda-title h2{font-size:19px;margin:0 0 4px}
-#sportsAgenda .guide-top{margin-bottom:3px}
-#sportsAgenda .guide-date{color:#c2dace;font-size:13px;margin:10px 0 0}
-#sportsAgenda .guide-event{grid-template-columns:55px 105px minmax(0,1fr) auto;gap:10px;background:#102118;min-height:82px;border-radius:8px}
-.guide-event-thumb{width:105px;height:59px;object-fit:cover;border-radius:5px;background:#091510}
-#sportsAgenda .guide-event-body{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
-#sportsAgenda .guide-event-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:#a0c3af}
-#sportsAgenda .guide-event-title{font-size:14px;line-height:1.35;overflow-wrap:break-word}
-#sportsAgenda .guide-state{font-size:11px;color:#a6bdb0}
-#sportsAgenda .guide-state.live{color:#ffb29e}
-#sportsAgenda .guide-watch{font-size:12px;background:#1e5035;border-color:#397c55;min-height:39px;max-width:130px}
-#sportsAgenda .guide-sources{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
-#sportsAgenda .guide-sources strong{width:100%;font-size:12px;color:#a6bdb0}
-#sportsAgenda .guide-source{font-size:11px}
-@media(max-width:930px){#shell.sports-tv-mode .main{padding:14px}#shell.sports-tv-mode .layout{grid-template-columns:minmax(185px,29%) minmax(0,1fr)!important;gap:10px}#sportsAgenda .guide-event{grid-template-columns:46px minmax(0,1fr) auto}#sportsAgenda .guide-event-thumb{display:none}#cards .sports-channel{gap:6px;padding:8px 5px}.sports-channel-logo{width:30px;height:30px;flex-basis:30px}.sports-channel-info strong{font-size:14px}}
-@media(max-width:650px) and (orientation:portrait){#shell.sports-tv-mode .main{padding:12px}#shell.sports-tv-mode .topbar{float:none;max-width:100%;justify-content:flex-start}#shell.sports-tv-mode .topbar .search{max-width:100%;flex:1}#shell.sports-tv-mode .heading{font-size:21px;margin-bottom:10px}#shell.sports-tv-mode .layout{display:flex!important;flex-direction:column;gap:10px}#shell.sports-tv-mode .catalog,#sportsAgenda{width:100%}#shell.sports-tv-mode #player:not(.expanded){order:1}#shell.sports-tv-mode .catalog{order:0}#sportsAgenda{order:2}.sports-back{margin-bottom:10px}.sports-channel-list{gap:6px}#cards .sports-channel{min-height:53px}.sports-list-footer{margin-top:9px;padding-top:9px}}
-@supports not (aspect-ratio:16/9){#shell.sports-tv-mode #player:not(.expanded) #screen{height:240px}}
-</style>
-<style>
-#menu button,.guide-filter,.sports-channel-info strong,.sports-channel-status,.guide-event-title,.card .name,.card .sub{white-space:normal;word-break:normal;overflow-wrap:break-word;hyphens:none;line-height:1.35}
-#menu button{height:auto;min-height:42px;overflow:visible;text-overflow:clip}
-#shell.sports-tv-mode .sports-channel-info{min-width:0;flex:1 1 auto}
-#shell.sports-tv-mode .sports-channel-status{font-size:11px}
-#shell.sports-tv-mode .sports-channel-logo{flex-shrink:0}
-#shell.sports-tv-mode .sports-channel-play{flex-shrink:0}
-#sportsAgenda .guide-event-body{min-width:0}
-#sportsAgenda .guide-event-title{white-space:normal;word-break:normal;overflow-wrap:break-word}
-#sportsAgenda .guide-watch{white-space:normal;word-break:normal;max-width:130px}
-@media(min-width:651px) and (max-width:1050px){#shell.sports-tv-mode .layout{grid-template-columns:minmax(220px,29%) minmax(0,1fr)!important}#cards .sports-channel-info strong{font-size:14px}#cards .sports-channel{gap:6px}}
-@media(max-width:750px){#menu button{max-width:200px}}
-</style>
-<style>
-.sports-group-label{font-size:12px;color:#9fc4ae;font-weight:bold;letter-spacing:.3px;padding:10px 4px 4px;border-bottom:1px solid #284436}
-.sports-slot{font-size:10px;color:#a8c9b6;line-height:1.3}
-#shell.sports-tv-mode .catalog{align-self:start;min-height:0}
-#shell.sports-tv-mode .sports-channel-list{max-height:calc(100vh - 230px);min-height:150px;overflow-y:auto;padding:3px 5px 8px 3px;scrollbar-width:thin}
-#shell.sports-tv-mode #cards .sports-channel{flex-shrink:0}
-@media(max-width:650px) and (orientation:portrait){#shell.sports-tv-mode .sports-channel-list{max-height:300px}}
-</style></body></html>
-
+.guide-filters,.guide-networks{display:flex;align-items:center;gap:7px;flex-wrap
