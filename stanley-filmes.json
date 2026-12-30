@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-29T18:56:30.285411+00:00",
-  "count": 209,
+  "updatedAt": "2026-12-30T18:33:03.512736+00:00",
+  "count": 210,
   "items": [
+    {
+      "id": "adrenalina-R54G-gLcOHY",
+      "name": "Os Escolhidos - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "R54G-gLcOHY",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/R54G-gLcOHY/hqdefault.jpg",
+      "durationSeconds": 5784,
+      "publishedAt": "2026-12-29T22:00:07Z"
+    },
     {
       "id": "adrenalina-hOmXuWK2WJE",
       "name": "Guerra sem Fim: A Espada É A Lei - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
