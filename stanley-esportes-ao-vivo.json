@@ -7160,6 +7160,27 @@
           ],
           "golbrasil": [
             {
+              "id": "esporte-golbrasil-Cjx68vPzcS4",
+              "name": "SEMIFINAIS I COPA INTERCONTINENTAL DE FUTSAL 2026 I CANAL GOL BRASIL",
+              "category": "Esportes",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "Cjx68vPzcS4",
+              "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
+              "networkId": "golbrasil",
+              "channel": "Canal GoLBrasil ",
+              "modality": "Futsal",
+              "liveStatus": "recorded",
+              "scheduledAt": "2026-12-31T02:30:00Z",
+              "startedAt": "2026-12-31T02:28:48Z",
+              "endedAt": "2026-12-31T11:01:46Z",
+              "embeddable": true,
+              "publishedAt": "2026-12-31T11:35:05Z",
+              "durationSeconds": 15351,
+              "slotSeconds": 15351,
+              "available": true
+            },
+            {
               "id": "esporte-golbrasil-3l10C6qdXEk",
               "name": "VIBORG X MIDTJYLLAND I LIGA DA DINAMARCA I CANAL GOL BRASIL",
               "category": "Esportes",
@@ -7388,27 +7409,6 @@
               "publishedAt": "2026-12-27T03:54:03Z",
               "durationSeconds": 35901,
               "slotSeconds": 35901,
-              "available": true
-            },
-            {
-              "id": "esporte-golbrasil-wflXC5H8EP4",
-              "name": "VASCO (RJ) X BOTAFOGO (RJ) - TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
-              "category": "Esportes",
-              "type": "youtube",
-              "source": "youtube",
-              "videoId": "wflXC5H8EP4",
-              "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-              "networkId": "golbrasil",
-              "channel": "Canal GoLBrasil ",
-              "modality": "Outros esportes",
-              "liveStatus": "recorded",
-              "scheduledAt": "2026-12-26T09:00:00Z",
-              "startedAt": "2026-12-26T08:59:23Z",
-              "endedAt": "2026-12-26T10:33:19Z",
-              "embeddable": true,
-              "publishedAt": "2026-12-26T22:41:10Z",
-              "durationSeconds": 5493,
-              "slotSeconds": 5493,
               "available": true
             }
           ],
@@ -9341,6 +9341,27 @@
           ],
           "tiro": [
             {
+              "id": "esporte-tiro-7h7-2xckjVk",
+              "name": "TIRO DE META - 31/12/2026",
+              "category": "Programas Esportivos",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "7h7-2xckjVk",
+              "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+              "networkId": "tiro",
+              "channel": "Itatiaia Esporte",
+              "modality": "Programas esportivos",
+              "liveStatus": "recorded",
+              "scheduledAt": "2026-12-31T09:00:00Z",
+              "startedAt": "2026-12-31T09:00:20Z",
+              "endedAt": "2026-12-31T09:30:06Z",
+              "embeddable": true,
+              "publishedAt": "2026-12-31T09:37:54Z",
+              "durationSeconds": 1791,
+              "slotSeconds": 1791,
+              "available": true
+            },
+            {
               "id": "esporte-tiro-JMoDMItBXkQ",
               "name": "TIRO DE META - 30/12/2026",
               "category": "Programas Esportivos",
@@ -10200,7 +10221,7 @@
     ]
   },
   "source": "YouTube Data API - canais oficiais e programas",
-  "updatedAt": "2026-12-31T04:31:05.713997+00:00",
+  "updatedAt": "2026-12-31T12:38:14.034701+00:00",
   "officialChannels": [
     {
       "id": "sportynet",
@@ -10300,7 +10321,7 @@
       "queryOk": false,
       "scheduleQueryOk": false,
       "liveCount": 1,
-      "upcomingCount": 20
+      "upcomingCount": 19
     },
     {
       "id": "nbb",
@@ -10337,7 +10358,7 @@
       "name": "Time Brasil TV",
       "channelId": "UCADFFCsD8JQBa9RQmyisjpA",
       "logo": "https://yt3.ggpht.com/bY8s9kltdXLl_ZBnEFtR79YgZeRZ7U2ZuqMWllczYi4vNX9U6WqpNcrfbIaiOCRBmddOlHgrFQ0=s240-c-k-c0x00ffffff-no-rj",
-      "queryOk": false,
+      "queryOk": true,
       "scheduleQueryOk": false,
       "liveCount": 0,
       "upcomingCount": 0
@@ -10450,7 +10471,7 @@
       "queryOk": false,
       "scheduleQueryOk": false,
       "liveCount": 0,
-      "upcomingCount": 0
+      "upcomingCount": 1
     },
     {
       "id": "tropa",
@@ -10550,49 +10571,52 @@
     "UCQm8rQBRn_qRHMOWdnYtA_w": {
       "live": "2026-12-30T23:52:39.815598+00:00",
       "upcoming": "2026-12-31T04:31:05.713997+00:00"
+    },
+    "UCADFFCsD8JQBa9RQmyisjpA": {
+      "live": "2026-12-31T12:38:14.034701+00:00"
     }
   },
   "items": [
     {
-      "id": "esporte-golbrasil-Cjx68vPzcS4",
-      "name": "SEMIFINAIS I COPA INTERCONTINENTAL DE FUTSAL 2026 I CANAL GOL BRASIL",
+      "id": "esporte-golbrasil-lSH0NkDFYo8",
+      "name": "BRASIL X ITÁLIA - FEM I BRASIL X PORTUGAL - MAS I MUNDIALITO DE BEACH SOCCER 2026",
       "category": "Esportes",
       "type": "youtube",
       "source": "youtube",
-      "videoId": "Cjx68vPzcS4",
+      "videoId": "lSH0NkDFYo8",
       "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "networkId": "golbrasil",
       "channel": "Canal GoLBrasil ",
-      "modality": "Futsal",
+      "modality": "Outros esportes",
       "liveStatus": "live",
-      "scheduledAt": "2026-12-31T02:30:00Z",
-      "startedAt": "2026-12-31T02:28:48Z",
+      "scheduledAt": "2026-12-31T11:00:00Z",
+      "startedAt": "2026-12-31T11:10:27Z",
       "endedAt": null,
       "embeddable": true,
-      "publishedAt": "2026-12-30T21:36:59Z",
+      "publishedAt": "2026-12-31T03:10:14Z",
       "durationSeconds": 0
     }
   ],
   "count": 1,
   "schedule": [
     {
-      "id": "esporte-golbrasil-Cjx68vPzcS4",
-      "name": "SEMIFINAIS I COPA INTERCONTINENTAL DE FUTSAL 2026 I CANAL GOL BRASIL",
-      "category": "Esportes",
+      "id": "esporte-tiro-7h7-2xckjVk",
+      "name": "TIRO DE META - 31/12/2026",
+      "category": "Programas Esportivos",
       "type": "youtube",
       "source": "youtube",
-      "videoId": "Cjx68vPzcS4",
-      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-      "networkId": "golbrasil",
-      "channel": "Canal GoLBrasil ",
-      "modality": "Futsal",
-      "liveStatus": "live",
-      "scheduledAt": "2026-12-31T02:30:00Z",
-      "startedAt": "2026-12-31T02:28:48Z",
-      "endedAt": null,
+      "videoId": "7h7-2xckjVk",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "ended",
+      "scheduledAt": "2026-12-31T09:00:00Z",
+      "startedAt": "2026-12-31T09:00:20Z",
+      "endedAt": "2026-12-31T09:30:06Z",
       "embeddable": true,
-      "publishedAt": "2026-12-30T21:36:59Z",
-      "durationSeconds": 0
+      "publishedAt": "2026-12-31T09:37:54Z",
+      "durationSeconds": 1791
     },
     {
       "id": "esporte-golbrasil-lSH0NkDFYo8",
@@ -10605,9 +10629,9 @@
       "networkId": "golbrasil",
       "channel": "Canal GoLBrasil ",
       "modality": "Outros esportes",
-      "liveStatus": "upcoming",
+      "liveStatus": "live",
       "scheduledAt": "2026-12-31T11:00:00Z",
-      "startedAt": null,
+      "startedAt": "2026-12-31T11:10:27Z",
       "endedAt": null,
       "embeddable": true,
       "publishedAt": "2026-12-31T03:10:14Z",
@@ -10615,7 +10639,7 @@
     },
     {
       "id": "esporte-goat-h0mZisX8g1g",
-      "name": "AL ETTFIAQ X AL FAYHA | AO VIVO E COM IMAGENS  | SAUDI PRO LEAGUE",
+      "name": "AL ETTIFAQ X AL FAYHA | AO VIVO E COM IMAGENS  | SAUDI PRO LEAGUE",
       "category": "Esportes",
       "type": "youtube",
       "source": "youtube",
@@ -10625,7 +10649,7 @@
       "channel": "Canal GOAT",
       "modality": "Outros esportes",
       "liveStatus": "upcoming",
-      "scheduledAt": "2026-12-31T13:10:00Z",
+      "scheduledAt": "2026-12-31T13:00:00Z",
       "startedAt": null,
       "endedAt": null,
       "embeddable": true,
@@ -10668,6 +10692,25 @@
       "endedAt": null,
       "embeddable": true,
       "publishedAt": "2026-12-31T03:12:37Z",
+      "durationSeconds": 0
+    },
+    {
+      "id": "esporte-98fc-_---5aCUSwQ",
+      "name": "98 FC - AO VIVO - 31/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "_---5aCUSwQ",
+      "channelId": "UClF866E2u34LioEzDppZj9g",
+      "networkId": "98fc",
+      "channel": "98 Live",
+      "modality": "Programas esportivos",
+      "liveStatus": "upcoming",
+      "scheduledAt": "2026-12-31T15:00:00Z",
+      "startedAt": null,
+      "endedAt": null,
+      "embeddable": true,
+      "publishedAt": "2026-12-31T10:34:04Z",
       "durationSeconds": 0
     },
     {
@@ -11355,8 +11398,46 @@
       "durationSeconds": 0
     }
   ],
-  "scheduleCount": 41,
+  "scheduleCount": 42,
   "replays": [
+    {
+      "id": "esporte-golbrasil-Cjx68vPzcS4",
+      "name": "SEMIFINAIS I COPA INTERCONTINENTAL DE FUTSAL 2026 I CANAL GOL BRASIL",
+      "category": "Esportes",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "Cjx68vPzcS4",
+      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
+      "networkId": "golbrasil",
+      "channel": "Canal GoLBrasil ",
+      "modality": "Futsal",
+      "liveStatus": "recorded",
+      "scheduledAt": "2026-12-31T02:30:00Z",
+      "startedAt": "2026-12-31T02:28:48Z",
+      "endedAt": "2026-12-31T11:01:46Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-31T11:35:05Z",
+      "durationSeconds": 15351
+    },
+    {
+      "id": "esporte-tiro-7h7-2xckjVk",
+      "name": "TIRO DE META - 31/12/2026",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "7h7-2xckjVk",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "recorded",
+      "scheduledAt": "2026-12-31T09:00:00Z",
+      "startedAt": "2026-12-31T09:00:20Z",
+      "endedAt": "2026-12-31T09:30:06Z",
+      "embeddable": true,
+      "publishedAt": "2026-12-31T09:37:54Z",
+      "durationSeconds": 1791
+    },
     {
       "id": "esporte-cazetv-v2HBrffgNk0",
       "name": "AO VIVO: IPSWICH TOWN X CHELSEA | PREMIER LEAGUE 26/27 | 18ª RODADA",
@@ -13598,25 +13679,6 @@
       "embeddable": true,
       "publishedAt": "2026-12-27T03:54:03Z",
       "durationSeconds": 35901
-    },
-    {
-      "id": "esporte-golbrasil-wflXC5H8EP4",
-      "name": "VASCO (RJ) X BOTAFOGO (RJ) - TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
-      "category": "Esportes",
-      "type": "youtube",
-      "source": "youtube",
-      "videoId": "wflXC5H8EP4",
-      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-      "networkId": "golbrasil",
-      "channel": "Canal GoLBrasil ",
-      "modality": "Outros esportes",
-      "liveStatus": "recorded",
-      "scheduledAt": "2026-12-26T09:00:00Z",
-      "startedAt": "2026-12-26T08:59:23Z",
-      "endedAt": "2026-12-26T10:33:19Z",
-      "embeddable": true,
-      "publishedAt": "2026-12-26T22:41:10Z",
-      "durationSeconds": 5493
     },
     {
       "id": "esporte-tnt-j8a9SRczy-I",
