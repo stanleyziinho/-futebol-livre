@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-30T19:52:35.703630+00:00",
+  "updatedAt": "2026-12-31T20:09:52.821670+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6511,
+  "count": 6513,
   "items": [
+    {
+      "id": "comedy-lNWJFQbqlaE",
+      "name": "Eu quando aprontava na escola #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "lNWJFQbqlaE",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/lNWJFQbqlaE/hqdefault.jpg",
+      "publishedAt": "2026-12-31T13:00:19Z"
+    },
+    {
+      "id": "comedy-MJlqGH9Z1Z8",
+      "name": "Namorada | Fantasmas",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "MJlqGH9Z1Z8",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q2eWVtU7yZfxOPqjHUwkSxe",
+          "name": "Fantasmas No Comedy Central"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/MJlqGH9Z1Z8/hqdefault.jpg",
+      "publishedAt": "2026-12-31T00:00:40Z"
+    },
     {
       "id": "comedy-y9C1yDOphXk",
       "name": "Intervenção | A Boa Vizinhança",
