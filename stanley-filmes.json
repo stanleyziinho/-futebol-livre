@@ -2,9 +2,21 @@
   "version": 1,
   "source": "Adrenalina Pura TV BR",
   "channelId": "UCWFovw8iyHBezTmaEWEV0RA",
-  "updatedAt": "2026-12-31T18:52:51.654703+00:00",
-  "count": 210,
+  "updatedAt": "2027-01-01T18:54:57.746153+00:00",
+  "count": 211,
   "items": [
+    {
+      "id": "adrenalina-VBbx9itM5sA",
+      "name": "O Sequestro do Ônibus 657 - Filme Completo Dublado - Filme de Ação | Adrenalina Pura TV",
+      "category": "Filmes",
+      "type": "youtube",
+      "videoId": "VBbx9itM5sA",
+      "source": "youtube",
+      "channel": "Adrenalina Pura TV BR",
+      "thumbnail": "https://i.ytimg.com/vi/VBbx9itM5sA/hqdefault.jpg",
+      "durationSeconds": 5550,
+      "publishedAt": "2026-12-31T22:00:09Z"
+    },
     {
       "id": "adrenalina-R54G-gLcOHY",
       "name": "Os Escolhidos - Filme Completo Dublado - Filme de Terror | Adrenalina Pura TV",
