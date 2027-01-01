@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Comedy Central Brasil",
   "channelId": "UCgOObQ-WkK2EA4CwXWspHGQ",
-  "updatedAt": "2026-12-31T20:09:52.821670+00:00",
+  "updatedAt": "2027-01-01T20:24:09.071582+00:00",
   "playlistCount": 126,
   "playlists": [
     {
@@ -510,8 +510,42 @@
       "name": "South Park No Comedy Central"
     }
   ],
-  "count": 6513,
+  "count": 6515,
   "items": [
+    {
+      "id": "comedy-MIAFZ4Yc-64",
+      "name": "Dinheiro | Família do Zaralho",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "MIAFZ4Yc-64",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q3cF3JNYqDbDtaKEx3uwdht",
+          "name": "Família Do Zaralho"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/MIAFZ4Yc-64/hqdefault.jpg",
+      "publishedAt": "2027-01-01T00:00:20Z"
+    },
+    {
+      "id": "comedy-Ya2ftEPVD0A",
+      "name": "Caruso | Todo Mundo Odeia o Chris",
+      "category": "Comedy Central",
+      "type": "youtube",
+      "videoId": "Ya2ftEPVD0A",
+      "source": "youtube",
+      "channel": "Comedy Central Brasil",
+      "playlists": [
+        {
+          "id": "PLn6ERh_yI-q1XlSRpQpmFg7PXvS2hAz6d",
+          "name": "Todo Mundo Odeia O Chris"
+        }
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Ya2ftEPVD0A/hqdefault.jpg",
+      "publishedAt": "2026-12-31T21:00:28Z"
+    },
     {
       "id": "comedy-lNWJFQbqlaE",
       "name": "Eu quando aprontava na escola #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
