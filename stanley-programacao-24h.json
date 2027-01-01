@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:44:49.875680+00:00",
+  "updatedAt": "2027-01-01T17:01:10.694106+00:00",
   "days": [
     {
       "startMs": 1798772400000,
@@ -2245,10 +2245,6 @@
     "TV ao vivo": [],
     "Infantis ao Vivo": [
       {
-        "videoId": "-AXFzRqghoQ",
-        "name": "🔴 Desenhos animados e vídeos infantis ao vivo! Cante e aprenda com a coruja Hophop!🦉🎶"
-      },
-      {
         "videoId": "1G3t-e2xSe0",
         "name": "Fazenda do Zenon AO VIVO 24/7 🌽 Melhores Episódios e Músicas Infantis | O Reino Series"
       },
@@ -2274,8 +2270,12 @@
     "Séries": [],
     "Notícias": [
       {
-        "videoId": "LAq0xc79vgg",
-        "name": "AO VIVO: CNN MADRUGADA - 01/01/2027"
+        "videoId": "NdZBmYcc-ag",
+        "name": "[AO VIVO] EUA ATACAM CUBA: O QUE ACONTECE AGORA? | FORA DA ORDEM - 01/01/2027"
+      },
+      {
+        "videoId": "aQWnWFTuSwM",
+        "name": "AO VIVO: SEIS BOLÕES E UMA APOSTA SIMPLES LEVAM MEGA DA VIRADA | BASTIDORES CNN"
       }
     ],
     "Música": [],
