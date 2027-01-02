@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T18:20:50.948526+00:00",
+  "updatedAt": "2027-01-02T16:58:03.487450+00:00",
   "checks": {
-    "Sertanejo": "2027-01-01T18:20:50.948526+00:00",
-    "Funk": "2027-01-01T18:20:50.948526+00:00",
-    "Pagode": "2027-01-01T18:20:50.948526+00:00",
-    "Gospel": "2027-01-01T18:20:50.948526+00:00",
-    "Rap e Trap": "2027-01-01T18:20:50.948526+00:00",
-    "Pop": "2027-01-01T18:20:50.948526+00:00",
-    "Rock": "2027-01-01T18:20:50.948526+00:00",
-    "Eletr\u00f4nica": "2027-01-01T18:20:50.948526+00:00"
+    "Sertanejo": "2027-01-02T16:58:03.487450+00:00",
+    "Funk": "2027-01-02T16:58:03.487450+00:00",
+    "Pagode": "2027-01-02T16:58:03.487450+00:00",
+    "Gospel": "2027-01-02T16:58:03.487450+00:00",
+    "Rap e Trap": "2027-01-02T16:58:03.487450+00:00",
+    "Pop": "2027-01-02T16:58:03.487450+00:00",
+    "Rock": "2027-01-02T16:58:03.487450+00:00",
+    "Eletr\u00f4nica": "2027-01-02T16:58:03.487450+00:00"
   },
   "categories": {
     "Sertanejo": [
@@ -36,12 +36,6 @@
         "title": "Pegada Bruta Part. @MarianaFagundes (Countryland. Vol.2)",
         "channel": "CountryBeat ",
         "publishedAt": "2026-10-02T00:00:19Z"
-      },
-      {
-        "id": "J_2EgtODGt4",
-        "title": "Z\u00e9 Neto e Cristiano - PLANO C (Voc\u00eas e Deus)",
-        "channel": "Z\u00e9 Neto e Cristiano",
-        "publishedAt": "2026-09-04T00:01:04Z"
       },
       {
         "id": "64zUH9ef7ns",
@@ -122,12 +116,6 @@
         "publishedAt": "2026-11-19T22:30:40Z"
       },
       {
-        "id": "2aZN2DvMeHE",
-        "title": "Hungria - Ningu\u00e9m \u00e9 de Ferro (Videoclipe Oficial) #Constela\u00e7\u00e3o",
-        "channel": "Hungria",
-        "publishedAt": "2026-11-13T14:00:05Z"
-      },
-      {
         "id": "qVXuY2gUzIg",
         "title": "Surra de Mod\u00e3o - 30 MINUTOS DE SERTANEJO",
         "channel": "Surra de Mod\u00e3o",
@@ -152,10 +140,22 @@
         "publishedAt": "2026-11-27T00:00:11Z"
       },
       {
-        "id": "6fEAm3ltGIc",
-        "title": "Mariana Fagundes, Netto Brito - C\u00ea T\u00e1 Por Um Oi - #DVD2026",
-        "channel": "Mariana Fagundes",
-        "publishedAt": "2026-12-18T14:00:09Z"
+        "id": "HN9E98NzXjQ",
+        "title": "Maiara & Maraisa, Naiara, Fred & Fabricio - \u00c9 PROIBIDO  [ SERTANEJO S\u00c9RIE A ]",
+        "channel": "Maiara e Maraisa",
+        "publishedAt": "2026-11-13T14:59:30Z"
+      },
+      {
+        "id": "_p7Qn_dkdAo",
+        "title": "Guilherme e Santiago, Mariana Fagundes - Pra Desbotar A Saudade [V\u00eddeo Oficial]",
+        "channel": "Guilherme e Santiago",
+        "publishedAt": "2026-10-03T22:00:10Z"
+      },
+      {
+        "id": "pdEqOf2tttk",
+        "title": "Felipe Amorim, T\u00edlia - Buggy (Clipe Oficial)",
+        "channel": "Felipe Amorim",
+        "publishedAt": "2026-12-23T15:30:08Z"
       }
     ],
     "Funk": [
@@ -172,16 +172,22 @@
         "publishedAt": "2026-11-06T00:00:06Z"
       },
       {
-        "id": "X4JwtHsBQcA",
-        "title": "MC Dricka - Meu Amor (feat. DG e Batid\u00e3o Stronda e Dlima7) | GR6 Explode",
-        "channel": "GR6 EXPLODE",
-        "publishedAt": "2026-12-23T15:00:08Z"
+        "id": "ZevrtATpn3s",
+        "title": "MEGA FUNK XHAKINHA BROTA PRA C\u00c1 BB",
+        "channel": "Xhakinha - Topic",
+        "publishedAt": "2026-10-23T15:04:37Z"
       },
       {
         "id": "72DjwgAz6vg",
         "title": "O MANO LA DO EGITO, ELE BOTA PRA FDR x FUNK TIKTOK [ Mc Rodson, Dj MIBI, DJ Denilson o cl\u00ednico ]",
         "channel": "PH LUCAS",
         "publishedAt": "2026-10-05T21:15:20Z"
+      },
+      {
+        "id": "pdEqOf2tttk",
+        "title": "Felipe Amorim, T\u00edlia - Buggy (Clipe Oficial)",
+        "channel": "Felipe Amorim",
+        "publishedAt": "2026-12-23T15:30:08Z"
       },
       {
         "id": "yRYVmOii6dQ",
@@ -238,6 +244,18 @@
         "publishedAt": "2026-09-15T22:00:28Z"
       },
       {
+        "id": "cMSNCUi5_H4",
+        "title": "PLAYLIST FUNK 2026 - MIX FUNK 2026 ATUALIZADO - SET FUNK 2026 DO MOMENTO",
+        "channel": "BG LOVE FUNK",
+        "publishedAt": "2026-10-01T20:57:33Z"
+      },
+      {
+        "id": "mmkFdqtrRDY",
+        "title": "2027 MEDLEY - MC Vit\u00e3o do Savoy (VideoClipe Oficial) DJay W",
+        "channel": "MC VIT\u00c3O DO SAVOY",
+        "publishedAt": "2027-01-01T15:00:10Z"
+      },
+      {
         "id": "Vx0iFuskdbM",
         "title": "SENTA PRA TROPA DO PH - MC PQD, MC Di Ra\u00e7a, DJ Menor do CTL (Videoclipe Oficial)",
         "channel": "Funk Carioca",
@@ -250,10 +268,10 @@
         "publishedAt": "2026-12-31T17:00:09Z"
       },
       {
-        "id": "iCfWmKpFHQo",
-        "title": "POSTURA DE CHEFIA \ud83d\udd25 | FUNK BRASILEIRO \u2013 CLIPE OFICIAL",
-        "channel": "Studio Megas",
-        "publishedAt": "2026-12-30T22:15:26Z"
+        "id": "i-1mTwBMAJw",
+        "title": "FUNK CONSCIENTE | SAUDADES M\u00c3E | O Funk Mais Pesado de 2027 \ud83c\udfa7 Lan\u00e7amento Oficial",
+        "channel": "Funk Like",
+        "publishedAt": "2027-01-02T14:00:23Z"
       }
     ],
     "Pagode": [
@@ -294,16 +312,16 @@
         "publishedAt": "2026-11-21T15:00:08Z"
       },
       {
-        "id": "I9ojTRgF9Zw",
-        "title": "\ud83c\udf7b PAGODE 2026 | A PLAYLIST PERFEITA PARA SUA RESENHA \ud83d\udd25 S\u00f3 as Melhores  #pagode #pagode2026 #samba",
-        "channel": "Resenha do Pagode",
-        "publishedAt": "2026-09-03T21:00:21Z"
-      },
-      {
         "id": "p5g2D3raGLI",
         "title": "Marcados Pagode Gospel | Santo Pra Sempre [Clipe Oficial]",
         "channel": "Marcados Pagode Gospel",
         "publishedAt": "2026-11-20T15:00:08Z"
+      },
+      {
+        "id": "BiYrFWFV1zM",
+        "title": "PAGODE ATUALIZADO 2026 \ud83d\udd25 As Mais Tocadas do Pagode | Sorriso Maroto, Ferrugem, Dilsinho, P\u00e9ricles",
+        "channel": "As Melhores Tocadas",
+        "publishedAt": "2026-12-26T08:58:08Z"
       },
       {
         "id": "TcmLSm3B_f8",
@@ -330,10 +348,10 @@
         "publishedAt": "2026-10-07T11:05:56Z"
       },
       {
-        "id": "r2k9OxIMPfU",
-        "title": "As Melhores do Pagode 2026 \ud83c\udf34Pagode Atualizado & Rom\u00e2ntico | P\u00e9ricles, Thiaguinho, Dilsinho, Ferrugem",
-        "channel": "As Melhores",
-        "publishedAt": "2026-09-12T10:58:34Z"
+        "id": "ND2xVG1HTLs",
+        "title": "PAGODE DAS ANTIGAS 2026 \u2764\ufe0f S\u00f3 as Melhores Que Marcaram \u00c9poca \u2013 Sorriso Maroto, Ferrugem, Dilsinho",
+        "channel": "As Melhores Tocadas",
+        "publishedAt": "2026-12-19T08:58:28Z"
       },
       {
         "id": "0eVhj2N6IHU",
@@ -404,6 +422,12 @@
     ],
     "Gospel": [
       {
+        "id": "LYe_7xYG26I",
+        "title": "10 IN\u00c9DITAS CD COMPLETO @washingtonbrasileirooficial",
+        "channel": "Washington Brasileiro",
+        "publishedAt": "2026-09-04T21:00:33Z"
+      },
+      {
         "id": "wNFnQ1iCeao",
         "title": "Vai Dar Tudo Certo | Esse Louvor Vai Tocar Seu Cora\u00e7\u00e3o - Lan\u00e7amento Gospel",
         "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
@@ -422,22 +446,28 @@
         "publishedAt": "2026-10-10T08:15:08Z"
       },
       {
-        "id": "BZEyZjnoP3g",
-        "title": "FERNANDINHO IA | Os Melhores Louvores do Gospel - Lan\u00e7amento 2026 |Ep. O meu amanh\u00e3",
-        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
-        "publishedAt": "2026-12-23T09:15:10Z"
-      },
-      {
         "id": "Eg5SvekPIIM",
         "title": "NO TEMPO DE DEUS | Os Melhores Louvores de Adora\u00e7\u00e3o - Lan\u00e7amento Gospel 2026 - EP. No tempo de Deus",
         "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
         "publishedAt": "2026-12-28T07:15:09Z"
       },
       {
+        "id": "BZEyZjnoP3g",
+        "title": "FERNANDINHO IA | Os Melhores Louvores do Gospel - Lan\u00e7amento 2026 |Ep. O meu amanh\u00e3",
+        "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
+        "publishedAt": "2026-12-23T09:15:10Z"
+      },
+      {
         "id": "fiWJsz8pQoo",
         "title": "Os Melhores Louvores do Gospel | Lan\u00e7amento 2026 - Som da adora\u00e7\u00e3o Brasil",
         "channel": "Som Da Adora\u00e7\u00e3o Brasil ",
         "publishedAt": "2026-12-10T09:15:11Z"
+      },
+      {
+        "id": "oxsPNNQCPzg",
+        "title": "OS MELHORES LAN\u00c7AMENTOS do GOSPEL REMIX BRASIL   NOVEMBRO 2026 - DANCE ESTILO ANOS 90/00 By DJIuriGC",
+        "channel": "GOSPEL REMIX BRASIL By DJIuriGC",
+        "publishedAt": "2026-11-18T13:00:00Z"
       },
       {
         "id": "lz94dnIyfYA",
@@ -538,12 +568,6 @@
         "publishedAt": "2026-09-07T20:08:41Z"
       },
       {
-        "id": "09y92RQ_ghw",
-        "title": "SET TRAP 2026 LAN\u00c7AMENTO - Orochi, Chefin, Cabelinho, Borges, Poze do Rodo",
-        "channel": "VIRAL HITS",
-        "publishedAt": "2026-11-16T14:10:35Z"
-      },
-      {
         "id": "ZAK3rJ9Edmg",
         "title": "SET TRAP 2026 LAN\u00c7AMENTO - Oruam, Meno Tody, Orochi, Borges e TZ da Coronel",
         "channel": "VIRAL HITS",
@@ -596,6 +620,12 @@
         "title": "Trap Nacional | Deus Me Abra\u00e7ou Quando a F\u00e9 Falhou | Rima Certeira | Lan\u00e7amento 2026",
         "channel": "Rima Certeira",
         "publishedAt": "2026-11-23T21:00:17Z"
+      },
+      {
+        "id": "DJV3ElXn4xg",
+        "title": "Trap Nacional | Tentaram Apagar Minha Luz, Mas Eu Nasci Para Brilhar| Rima Certeira |Lan\u00e7amento 2026",
+        "channel": "Rima Certeira",
+        "publishedAt": "2026-10-15T21:00:20Z"
       }
     ],
     "Pop": [
@@ -642,16 +672,16 @@
         "publishedAt": "2026-11-04T05:17:02Z"
       },
       {
-        "id": "XO1h5G6xytU",
-        "title": "Daddy Yankee and Diljit Dosanjh - POKITO  (Official Music Video)",
-        "channel": "Daddy Yankee",
-        "publishedAt": "2026-10-30T04:00:11Z"
-      },
-      {
         "id": "vPn-RPIqe4w",
         "title": "Burst Mode (Official Video) | Bintu Pabra | Shiva Choudhary | Sihag Muzik | Sarwang Music",
         "channel": "SARWANG MUSIC",
         "publishedAt": "2026-10-29T05:41:04Z"
+      },
+      {
+        "id": "XO1h5G6xytU",
+        "title": "Daddy Yankee and Diljit Dosanjh - POKITO  (Official Music Video)",
+        "channel": "Daddy Yankee",
+        "publishedAt": "2026-10-30T04:00:11Z"
       },
       {
         "id": "ptwUYrguUI8",
@@ -666,28 +696,16 @@
         "publishedAt": "2026-09-10T21:00:06Z"
       },
       {
-        "id": "sf02ugzPFE4",
-        "title": "JISOO - CLICK (Official MV)",
-        "channel": "JISOO",
-        "publishedAt": "2026-09-04T04:00:06Z"
-      },
-      {
-        "id": "1qUtQV2KeCk",
-        "title": "Incredible Believer Flashmob with 100 artists in the streets of Paris ! \ud83e\udd2f",
-        "channel": "Julien Cohen",
-        "publishedAt": "2026-09-04T08:55:24Z"
+        "id": "jturxcajQgg",
+        "title": "Aeroplane Lyric Video | SCENE | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | JithuMadhavan",
+        "channel": "Sony Music South",
+        "publishedAt": "2026-10-19T12:30:06Z"
       },
       {
         "id": "Lufa9QAFFeY",
         "title": "ROS\u00c9 - new trick (OFFICIAL MUSIC VIDEO)",
         "channel": "ROS\u00c9",
         "publishedAt": "2026-09-17T23:00:06Z"
-      },
-      {
-        "id": "jturxcajQgg",
-        "title": "Aeroplane Lyric Video | SCENE | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | JithuMadhavan",
-        "channel": "Sony Music South",
-        "publishedAt": "2026-10-19T12:30:06Z"
       },
       {
         "id": "hX9S94XsySk",
@@ -742,14 +760,26 @@
         "title": "IVE \uc544\uc774\ube0c 'Looks Can Kill' MV",
         "channel": "STARSHIP",
         "publishedAt": "2026-10-19T09:00:05Z"
+      },
+      {
+        "id": "zdz8swOQUqw",
+        "title": "Shubh - Never Left (Official Music Video)",
+        "channel": "SHUBH",
+        "publishedAt": "2026-11-13T05:00:22Z"
+      },
+      {
+        "id": "_POKM8PhWrA",
+        "title": "BIEN - I\u2019ll Be Okay (Official Music Video)",
+        "channel": "Bien",
+        "publishedAt": "2026-10-09T07:00:16Z"
       }
     ],
     "Rock": [
       {
-        "id": "1qUtQV2KeCk",
-        "title": "Incredible Believer Flashmob with 100 artists in the streets of Paris ! \ud83e\udd2f",
-        "channel": "Julien Cohen",
-        "publishedAt": "2026-09-04T08:55:24Z"
+        "id": "lhCPiauHI-g",
+        "title": "Lord Verity - Master of Humanity (song)",
+        "channel": "Horror Skunx",
+        "publishedAt": "2026-09-11T20:30:06Z"
       },
       {
         "id": "Lufa9QAFFeY",
@@ -800,6 +830,12 @@
         "publishedAt": "2026-11-06T07:00:09Z"
       },
       {
+        "id": "m8wmgqRIEpE",
+        "title": "Hood Ambience (Official Music Video) Navaan Sandhu | New Punjabi Songs 2026",
+        "channel": "Navaan Sandhu",
+        "publishedAt": "2026-09-15T04:40:02Z"
+      },
+      {
         "id": "IdZEv52a1ig",
         "title": "GEHLEE - Closer (Official Music Video)",
         "channel": "Universal Records Philippines",
@@ -842,16 +878,22 @@
         "publishedAt": "2026-09-24T19:00:10Z"
       },
       {
-        "id": "10_1vuZAeP0",
-        "title": "Xdinary Heroes(\uc5d1\uc2a4\ub514\ub108\ub9ac \ud788\uc5b4\ub85c\uc988) \"Obsessed with Youth\" M/V",
-        "channel": "JYP Entertainment",
-        "publishedAt": "2026-10-12T09:00:01Z"
+        "id": "gMITloKqNTQ",
+        "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
+        "channel": "Karan Aujla",
+        "publishedAt": "2026-10-26T12:30:11Z"
       },
       {
         "id": "NtvF_KPUU-Y",
         "title": "Kodak Black - Picture Me [Official Music Video]",
         "channel": "Kodak Black",
         "publishedAt": "2026-12-17T18:52:53Z"
+      },
+      {
+        "id": "k8SP7SrLTvc",
+        "title": "YAO - \u3042\u308a\u3075\u308c\u305f\u4e16\u754c\u306e\u679c\u3066\u306b (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk) [Official Music Video]",
+        "channel": "YAO",
+        "publishedAt": "2026-10-22T11:00:07Z"
       },
       {
         "id": "FuGcyzQrLN4",
@@ -866,12 +908,6 @@
         "publishedAt": "2026-11-20T22:19:04Z"
       },
       {
-        "id": "rE9NWhuWKOs",
-        "title": "Father Of Peace - The Chaos (Official Music Video)",
-        "channel": "Father Of Peace",
-        "publishedAt": "2026-09-21T15:00:06Z"
-      },
-      {
         "id": "HbYw9Z5u8IU",
         "title": "The Rock and Jack Black SHOCKED by Insane Flashmob: The Final Countdown",
         "channel": "Julien Cohen",
@@ -882,12 +918,6 @@
         "title": "James 1:17 (Jesus Is King) - Kid Rock [Official Music Video}",
         "channel": "Kid Rock",
         "publishedAt": "2026-10-01T23:00:10Z"
-      },
-      {
-        "id": "N5VMBZzUY-k",
-        "title": "Rock The Longship | Official Music Video \u2013 Ragal Ironbull ft Roxie",
-        "channel": "Ragal Ironbull",
-        "publishedAt": "2026-10-05T16:00:06Z"
       }
     ],
     "Eletr\u00f4nica": [
@@ -994,16 +1024,22 @@
         "publishedAt": "2026-10-12T10:00:09Z"
       },
       {
+        "id": "iHKIL6q455o",
+        "title": "Maddix & Bassjackers - Rave Therapy [Official Music Video]",
+        "channel": "Maddix",
+        "publishedAt": "2026-10-30T16:00:09Z"
+      },
+      {
         "id": "pzhshnI8LB4",
         "title": "Lavender Town Theme (Remix) - Alison Wonderland | Pok\u00e9mon Night Out | #Pokemon30",
         "channel": "The Official Pok\u00e9mon YouTube channel",
         "publishedAt": "2026-12-10T17:02:46Z"
       },
       {
-        "id": "ga_icEHasyA",
-        "title": "Culture Motion X Pro Tee -Ingoma Ezimnand(iGwijo)",
-        "channel": "Culture Motion",
-        "publishedAt": "2026-10-22T22:00:22Z"
+        "id": "PTtTg3YVTxs",
+        "title": "Mad World - Tears For Fears (LABACK Cover Remix) | Lyrics Video",
+        "channel": "LABACK",
+        "publishedAt": "2026-10-15T09:55:12Z"
       },
       {
         "id": "3vtrkIXKCC4",
@@ -1024,10 +1060,10 @@
         "publishedAt": "2026-10-16T12:00:22Z"
       },
       {
-        "id": "1QVc2oudTYU",
-        "title": "Don Toliver - VOGUE (feat. Tame Impala & FKA twigs) [Official Video]",
-        "channel": "Don Toliver",
-        "publishedAt": "2026-12-07T21:00:11Z"
+        "id": "-XBhSKtWyDI",
+        "title": "KALYANI (Deep House Remix) | DJ SK",
+        "channel": "DJ SK",
+        "publishedAt": "2026-12-02T15:07:36Z"
       }
     ]
   },
@@ -1186,7 +1222,7 @@
             "publishedAt": "2023-08-04T14:00:05Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Gusttavo Lima",
@@ -1341,7 +1377,7 @@
             "publishedAt": "2022-02-11T14:00:14Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Henrique & Juliano",
@@ -1496,7 +1532,7 @@
             "publishedAt": "2016-03-31T19:00:00Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Z\u00e9 Neto & Cristiano",
@@ -1651,7 +1687,7 @@
             "publishedAt": "2023-06-30T15:00:08Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Luan Santana",
@@ -1806,7 +1842,7 @@
             "publishedAt": "2013-10-03T15:22:57Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Ana Castela",
@@ -1835,7 +1871,7 @@
             "publishedAt": "2022-05-20T14:00:14Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Funk": [
@@ -1962,7 +1998,7 @@
             "publishedAt": "2026-05-13T22:00:07Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "MC Ryan SP",
@@ -2003,7 +2039,7 @@
             "publishedAt": "2022-07-13T21:00:14Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Ludmilla",
@@ -2158,7 +2194,7 @@
             "publishedAt": "2024-02-20T23:59:23Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "MC Daniel",
@@ -2270,7 +2306,7 @@
             "publishedAt": "2013-09-26T02:54:25Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Pagode": [
@@ -2427,7 +2463,7 @@
             "publishedAt": "2023-09-21T15:00:10Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "P\u00e9ricles",
@@ -2582,7 +2618,7 @@
             "publishedAt": "2020-06-25T13:59:50Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Thiaguinho",
@@ -2737,7 +2773,7 @@
             "publishedAt": "2018-06-08T22:00:01Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Dilsinho",
@@ -2892,7 +2928,7 @@
             "publishedAt": "2020-03-06T14:00:08Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Menos \u00e9 Mais",
@@ -3047,7 +3083,7 @@
             "publishedAt": "2020-02-07T15:00:14Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Turma do Pagode",
@@ -3202,7 +3238,7 @@
             "publishedAt": "2015-04-28T07:00:02Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Gospel": [
@@ -3359,7 +3395,7 @@
             "publishedAt": "2021-12-03T15:00:12Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Fernandinho",
@@ -3502,7 +3538,7 @@
             "publishedAt": "2020-09-24T20:00:11Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Gabriela Rocha",
@@ -3573,7 +3609,7 @@
             "publishedAt": "2023-03-15T20:00:11Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Isadora Pompeo",
@@ -3728,7 +3764,7 @@
             "publishedAt": "2024-06-25T15:00:06Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Bruna Karla",
@@ -3757,7 +3793,7 @@
             "publishedAt": "2025-01-15T13:00:07Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Rap e Trap": [
@@ -3914,7 +3950,7 @@
             "publishedAt": "2026-09-18T20:45:07Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Pop": [
@@ -4071,7 +4107,7 @@
             "publishedAt": "2009-06-16T21:44:50Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Ariana Grande",
@@ -4142,7 +4178,7 @@
             "publishedAt": "2019-11-01T04:00:07Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Bruno Mars",
@@ -4297,7 +4333,7 @@
             "publishedAt": "2017-06-27T04:00:33Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Lady Gaga",
@@ -4452,7 +4488,7 @@
             "publishedAt": "2025-03-07T05:00:41Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Dua Lipa",
@@ -4607,7 +4643,7 @@
             "publishedAt": "2019-01-24T14:58:15Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "The Weeknd",
@@ -4762,7 +4798,7 @@
             "publishedAt": "2020-01-21T18:00:10Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Rock": [
@@ -4859,7 +4895,7 @@
             "publishedAt": "2007-08-20T23:03:02Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Coldplay",
@@ -5014,7 +5050,7 @@
             "publishedAt": "2021-05-06T23:00:12Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Metallica",
@@ -5049,7 +5085,7 @@
             "publishedAt": "2014-04-13T01:40:36Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Foo Fighters",
@@ -5204,7 +5240,7 @@
             "publishedAt": "2025-06-27T23:50:03Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Imagine Dragons",
@@ -5299,7 +5335,7 @@
             "publishedAt": "2021-05-26T16:00:02Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Queen",
@@ -5454,7 +5490,7 @@
             "publishedAt": "2023-07-07T11:00:32Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ],
     "Eletr\u00f4nica": [
@@ -5587,7 +5623,7 @@
             "publishedAt": "2026-06-10T18:33:00Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "David Guetta",
@@ -5742,7 +5778,7 @@
             "publishedAt": "2013-04-22T23:00:16Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Martin Garrix",
@@ -5897,7 +5933,7 @@
             "publishedAt": "2022-07-15T13:00:14Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Calvin Harris",
@@ -6052,7 +6088,7 @@
             "publishedAt": "2021-06-11T15:00:10Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Ti\u00ebsto",
@@ -6207,7 +6243,7 @@
             "publishedAt": "2026-07-24T14:00:17Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       },
       {
         "name": "Marshmello",
@@ -6362,7 +6398,7 @@
             "publishedAt": "2023-11-02T16:57:00Z"
           }
         ],
-        "checkedAt": "2027-01-01T18:20:50.948526+00:00"
+        "checkedAt": "2027-01-02T16:58:03.487450+00:00"
       }
     ]
   },
@@ -6419,55 +6455,55 @@
     "Racionais MC\u2019s": "UC35Q4_tcvKREFYK63zxdgfg"
   },
   "artistChecks": {
-    "Jorge & Mateus": "2027-01-01T18:20:50.948526+00:00",
-    "MC Livinho": "2027-01-01T18:20:50.948526+00:00",
-    "Sorriso Maroto": "2027-01-01T18:20:50.948526+00:00",
-    "Aline Barros": "2027-01-01T18:20:50.948526+00:00",
-    "Matu\u00ea": "2027-01-01T18:20:50.948526+00:00",
-    "Taylor Swift": "2027-01-01T18:20:50.948526+00:00",
-    "Linkin Park": "2027-01-01T18:20:50.948526+00:00",
-    "Alok": "2027-01-01T18:20:50.948526+00:00",
-    "Gusttavo Lima": "2027-01-01T18:20:50.948526+00:00",
-    "MC IG": "2027-01-01T18:20:50.948526+00:00",
-    "P\u00e9ricles": "2027-01-01T18:20:50.948526+00:00",
-    "Fernandinho": "2027-01-01T18:20:50.948526+00:00",
-    "Teto": "2027-01-01T18:20:50.948526+00:00",
-    "Ariana Grande": "2027-01-01T18:20:50.948526+00:00",
-    "Coldplay": "2027-01-01T18:20:50.948526+00:00",
-    "David Guetta": "2027-01-01T18:20:50.948526+00:00",
-    "Henrique & Juliano": "2027-01-01T18:20:50.948526+00:00",
-    "MC Ryan SP": "2027-01-01T18:20:50.948526+00:00",
-    "Thiaguinho": "2027-01-01T18:20:50.948526+00:00",
-    "Gabriela Rocha": "2027-01-01T18:20:50.948526+00:00",
-    "WIU": "2027-01-01T18:20:50.948526+00:00",
-    "Bruno Mars": "2027-01-01T18:20:50.948526+00:00",
-    "Metallica": "2027-01-01T18:20:50.948526+00:00",
-    "Martin Garrix": "2027-01-01T18:20:50.948526+00:00",
-    "Z\u00e9 Neto & Cristiano": "2027-01-01T18:20:50.948526+00:00",
-    "MC Hariel": "2027-01-01T18:20:50.948526+00:00",
-    "Dilsinho": "2027-01-01T18:20:50.948526+00:00",
-    "Isadora Pompeo": "2027-01-01T18:20:50.948526+00:00",
-    "Veigh": "2027-01-01T18:20:50.948526+00:00",
-    "Lady Gaga": "2027-01-01T18:20:50.948526+00:00",
-    "Foo Fighters": "2027-01-01T18:20:50.948526+00:00",
-    "Calvin Harris": "2027-01-01T18:20:50.948526+00:00",
-    "Luan Santana": "2027-01-01T18:20:50.948526+00:00",
-    "Ludmilla": "2027-01-01T18:20:50.948526+00:00",
-    "Menos \u00e9 Mais": "2027-01-01T18:20:50.948526+00:00",
-    "Anderson Freire": "2027-01-01T18:20:50.948526+00:00",
-    "Djonga": "2027-01-01T18:20:50.948526+00:00",
-    "Dua Lipa": "2027-01-01T18:20:50.948526+00:00",
-    "Imagine Dragons": "2027-01-01T18:20:50.948526+00:00",
-    "Ti\u00ebsto": "2027-01-01T18:20:50.948526+00:00",
-    "Ana Castela": "2027-01-01T18:20:50.948526+00:00",
-    "MC Daniel": "2027-01-01T18:20:50.948526+00:00",
-    "Turma do Pagode": "2027-01-01T18:20:50.948526+00:00",
-    "Bruna Karla": "2027-01-01T18:20:50.948526+00:00",
-    "Racionais MC\u2019s": "2027-01-01T18:20:50.948526+00:00",
-    "The Weeknd": "2027-01-01T18:20:50.948526+00:00",
-    "Queen": "2027-01-01T18:20:50.948526+00:00",
-    "Marshmello": "2027-01-01T18:20:50.948526+00:00",
-    "Maiara & Maraisa": "2027-01-01T18:20:50.948526+00:00",
-    "Mar\u00edlia Mendon\u00e7a": "2027-01-01T18:20:50.948526+00:00"
+    "Jorge & Mateus": "2027-01-02T16:58:03.487450+00:00",
+    "MC Livinho": "2027-01-02T16:58:03.487450+00:00",
+    "Sorriso Maroto": "2027-01-02T16:58:03.487450+00:00",
+    "Aline Barros": "2027-01-02T16:58:03.487450+00:00",
+    "Matu\u00ea": "2027-01-02T16:58:03.487450+00:00",
+    "Taylor Swift": "2027-01-02T16:58:03.487450+00:00",
+    "Linkin Park": "2027-01-02T16:58:03.487450+00:00",
+    "Alok": "2027-01-02T16:58:03.487450+00:00",
+    "Gusttavo Lima": "2027-01-02T16:58:03.487450+00:00",
+    "MC IG": "2027-01-02T16:58:03.487450+00:00",
+    "P\u00e9ricles": "2027-01-02T16:58:03.487450+00:00",
+    "Fernandinho": "2027-01-02T16:58:03.487450+00:00",
+    "Teto": "2027-01-02T16:58:03.487450+00:00",
+    "Ariana Grande": "2027-01-02T16:58:03.487450+00:00",
+    "Coldplay": "2027-01-02T16:58:03.487450+00:00",
+    "David Guetta": "2027-01-02T16:58:03.487450+00:00",
+    "Henrique & Juliano": "2027-01-02T16:58:03.487450+00:00",
+    "MC Ryan SP": "2027-01-02T16:58:03.487450+00:00",
+    "Thiaguinho": "2027-01-02T16:58:03.487450+00:00",
+    "Gabriela Rocha": "2027-01-02T16:58:03.487450+00:00",
+    "WIU": "2027-01-02T16:58:03.487450+00:00",
+    "Bruno Mars": "2027-01-02T16:58:03.487450+00:00",
+    "Metallica": "2027-01-02T16:58:03.487450+00:00",
+    "Martin Garrix": "2027-01-02T16:58:03.487450+00:00",
+    "Z\u00e9 Neto & Cristiano": "2027-01-02T16:58:03.487450+00:00",
+    "MC Hariel": "2027-01-02T16:58:03.487450+00:00",
+    "Dilsinho": "2027-01-02T16:58:03.487450+00:00",
+    "Isadora Pompeo": "2027-01-02T16:58:03.487450+00:00",
+    "Veigh": "2027-01-02T16:58:03.487450+00:00",
+    "Lady Gaga": "2027-01-02T16:58:03.487450+00:00",
+    "Foo Fighters": "2027-01-02T16:58:03.487450+00:00",
+    "Calvin Harris": "2027-01-02T16:58:03.487450+00:00",
+    "Luan Santana": "2027-01-02T16:58:03.487450+00:00",
+    "Ludmilla": "2027-01-02T16:58:03.487450+00:00",
+    "Menos \u00e9 Mais": "2027-01-02T16:58:03.487450+00:00",
+    "Anderson Freire": "2027-01-02T16:58:03.487450+00:00",
+    "Djonga": "2027-01-02T16:58:03.487450+00:00",
+    "Dua Lipa": "2027-01-02T16:58:03.487450+00:00",
+    "Imagine Dragons": "2027-01-02T16:58:03.487450+00:00",
+    "Ti\u00ebsto": "2027-01-02T16:58:03.487450+00:00",
+    "Ana Castela": "2027-01-02T16:58:03.487450+00:00",
+    "MC Daniel": "2027-01-02T16:58:03.487450+00:00",
+    "Turma do Pagode": "2027-01-02T16:58:03.487450+00:00",
+    "Bruna Karla": "2027-01-02T16:58:03.487450+00:00",
+    "Racionais MC\u2019s": "2027-01-02T16:58:03.487450+00:00",
+    "The Weeknd": "2027-01-02T16:58:03.487450+00:00",
+    "Queen": "2027-01-02T16:58:03.487450+00:00",
+    "Marshmello": "2027-01-02T16:58:03.487450+00:00",
+    "Maiara & Maraisa": "2027-01-02T16:58:03.487450+00:00",
+    "Mar\u00edlia Mendon\u00e7a": "2027-01-02T16:58:03.487450+00:00"
   }
 }
