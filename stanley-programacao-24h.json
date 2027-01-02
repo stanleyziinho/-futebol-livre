@@ -1,1126 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:35:00.241516+00:00",
+  "updatedAt": "2027-01-02T03:01:01.628106+00:00",
   "days": [
-    {
-      "startMs": 1798772400000,
-      "channels": {
-        "TV ao vivo": [
-          {
-            "videoId": "qwaM1S5Rlx0",
-            "name": "Meu marido é um psicopata | Casos de Família 16/02/2017",
-            "seconds": 2352,
-            "available": true
-          }
-        ],
-        "Infantis ao Vivo": [
-          {
-            "videoId": "7YUMSi-IpsY",
-            "name": "Desenho Infantil - Cantigas de Roda do Jacarelvis e Amigos (AO VIVO)",
-            "seconds": 21909,
-            "available": true
-          }
-        ],
-        "Infantil": [
-          {
-            "videoId": "zHSS-LZG8-o",
-            "name": "Começar o ano vs. Sobreviver a ele 😵💫 Os Jovens Titãs em Ação! | Cartoon Network Brasil",
-            "seconds": 184,
-            "available": true
-          },
-          {
-            "videoId": "BuLEKT0hVCc",
-            "name": "A Garota da Lua e o Dilema do Dino | Spidey e Seus Amigos Espetaculares 🕷️",
-            "seconds": 1453,
-            "available": true
-          },
-          {
-            "videoId": "XyvhdL9ZUqw",
-            "name": "Que comecem as pegadinhas! 🤣 | Cartoon Network Brasil",
-            "seconds": 1261,
-            "available": true
-          },
-          {
-            "videoId": "CAMXq5peVvs",
-            "name": "CLARÊNCIO QUER FAZER UM FILME | CLARÊNCIO. O OTIMISTA | CARTOON NETWORK",
-            "seconds": 182,
-            "available": true
-          },
-          {
-            "videoId": "x_450Oi3Vf4",
-            "name": "Salvar o Natal? Nada Pode Dar Errado 🎅💥 | Cartoon Network Brasil",
-            "seconds": 1185,
-            "available": true
-          },
-          {
-            "videoId": "IKbSzZLpkAE",
-            "name": "Ho, ho, ho… ¡qué incómodo! 🎅😬🎄| Cartoon Network Brasil",
-            "seconds": 947,
-            "available": true
-          },
-          {
-            "videoId": "hbSDv-0Pyx4",
-            "name": "Missão: Encontrar a Árvore de Natal Perfeita 🎄😅 Ursos sem Curso | Cartoon Network Brasil",
-            "seconds": 201,
-            "available": true
-          },
-          {
-            "videoId": "F7CQW1F7kE4",
-            "name": "Mickey Mouse e Bluey celebram o Natal 🐭🎄🐶 | Episódio",
-            "seconds": 224,
-            "available": true
-          },
-          {
-            "videoId": "YrEu6V9ax60",
-            "name": "A Garota da Lua e o Dilema do Dino / Hulk Vira Esquilo | Spidey e Seus Amigos Espetaculares",
-            "seconds": 1453,
-            "available": true
-          },
-          {
-            "videoId": "JFuDiPjA1SY",
-            "name": "Os Mais Travessos da Lista do Papai Noel 🎅 Cartoon Network",
-            "seconds": 1020,
-            "available": true
-          },
-          {
-            "videoId": "FlwZs7B-vEM",
-            "name": "Como Seria Passar o Natal no Parque 🎄🌳 Apenas um Show | Cartoon Network Brasil",
-            "seconds": 309,
-            "available": true
-          },
-          {
-            "videoId": "vaJCmPlJekc",
-            "name": "Noite de Jogos de Natal 🎲✨ Hora de Aventura | Cartoon Network Brasil",
-            "seconds": 302,
-            "available": true
-          },
-          {
-            "videoId": "MsJEoq1cS4A",
-            "name": "O Melhor Presente de Rigby para Mordecai 🎁🦝  Apenas um Show | Cartoon Network Brasil",
-            "seconds": 304,
-            "available": true
-          },
-          {
-            "videoId": "YChjhk1Oo-I",
-            "name": "É Assim um Natal com a Família Watterson 🎄🏠 | Cartoon Network Brasil",
-            "seconds": 284,
-            "available": true
-          },
-          {
-            "videoId": "juoG7o9RnhA",
-            "name": "CLARÊNCIO E SUAS EXPERIÊNCIAS COM OS CACHORROS | CLARÊNCIO. O OTIMISTA | CARTOON NETWORK",
-            "seconds": 183,
-            "available": true
-          },
-          {
-            "videoId": "GckT-Y7PznU",
-            "name": "Não Coloque Esta Playlist no Natal 🚫🎵 | Cartoon Network Brasil",
-            "seconds": 416,
-            "available": true
-          },
-          {
-            "videoId": "6sF7bdqNJQI",
-            "name": "Dedos Grudentos / Beisebol do Swarm | Episódio completo | Homem de Ferro e seus Amigos Incríveis",
-            "seconds": 1450,
-            "available": true
-          },
-          {
-            "videoId": "ab_WcdWEYcA",
-            "name": "Modo férias: ativado 😎 | Cartoon Network Brasil",
-            "seconds": 1292,
-            "available": true
-          },
-          {
-            "videoId": "RXl2q8i_dOY",
-            "name": "Especial de Natal 🎄 Irmão do Jorel ✨ Cartoon Network Brasil 🎅🏽",
-            "seconds": 1473,
-            "available": true
-          },
-          {
-            "videoId": "hbRh9UCVrVQ",
-            "name": "O Balé da Princesa | Episódio Completo | Princesinha Sofia",
-            "seconds": 1372,
-            "available": true
-          },
-          {
-            "videoId": "q3UIye0fdjg",
-            "name": "Tem comidas que nunca deveriam estar na ceia de Natal! 🤢 | Cartoon Network Brasil",
-            "seconds": 928,
-            "available": true
-          },
-          {
-            "videoId": "kWLpjj6Lar4",
-            "name": "Os Titãs têm uma missão: salvar o Natal! 🦸 Cartoon Network Brasil",
-            "seconds": 186,
-            "available": true
-          },
-          {
-            "videoId": "0QP0OaTDdgU",
-            "name": "Peter e Miles constroem uma Aranha-Robô 🕷 | Compilado | Spidey e Seus Amigos Espetaculares",
-            "seconds": 624,
-            "available": true
-          },
-          {
-            "videoId": "SOgxp7v44Gg",
-            "name": "Benson no Comando 💼 Apenas um Show | Cartoon Network Brasil",
-            "seconds": 1099,
-            "available": true
-          },
-          {
-            "videoId": "siq33v8AXcM",
-            "name": "O Melhor Presente de Todos 🎅 Cartoon Network Brasil",
-            "seconds": 774,
-            "available": true
-          },
-          {
-            "videoId": "ExJ5_C2SHMg",
-            "name": "Um labirinto dentro de casa 🐶💙 | Episódio | Bluey 🐾",
-            "seconds": 441,
-            "available": true
-          },
-          {
-            "videoId": "_hR30LV0DgA",
-            "name": "O ano está acabando e você não fez nada do que prometeu 😭 Cartoon Network Brasil",
-            "seconds": 934,
-            "available": true
-          },
-          {
-            "videoId": "xkeaETgAqPA",
-            "name": "Os fails mais épicos de O Incrível Mundo de Gumball | Cartoon Network Brasil",
-            "seconds": 1126,
-            "available": true
-          },
-          {
-            "videoId": "IAaiK0nGnh8",
-            "name": "O pior presente que a Masami já ganhou 🎁O Incrível Mundo de Gumball | Cartoon Network Brasil",
-            "seconds": 292,
-            "available": true
-          },
-          {
-            "videoId": "E5t05qAce0U",
-            "name": "Para onde foi o museu? 🤖🦾 | Compilado | Homem de Ferro e seus Amigos Incríveis",
-            "seconds": 276,
-            "available": true
-          },
-          {
-            "videoId": "mTx5Vqe1NxY",
-            "name": "A Casa do Mickey Mouse+ | Episódio Completo | O buraco misterioso",
-            "seconds": 1429,
-            "available": true
-          },
-          {
-            "videoId": "0g1zNhDVWeo",
-            "name": "Os piores presentes de todos! 😬 Cartoon Network Brasil",
-            "seconds": 1135,
-            "available": true
-          },
-          {
-            "videoId": "uj7lDaB0yRE",
-            "name": "Os Fails Mais Épicos de Apenas um Show: Parte 2 | Cartoon Network",
-            "seconds": 1423,
-            "available": true
-          },
-          {
-            "videoId": "W3rpzc0MMJ0",
-            "name": "Alguns dos personagens da semana ✨ Mais uma Semana no Cartoon | Cartoon Network Brasil",
-            "seconds": 345,
-            "available": true
-          },
-          {
-            "videoId": "zm_AoGLI5Lw",
-            "name": "8 Minutos de Sabedoria com a Vovó Juju ✨ | Cartoon Network Brasil",
-            "seconds": 517,
-            "available": true
-          },
-          {
-            "videoId": "A8wYbFC0PNo",
-            "name": "Homem-Gigante e o Farol / Thor e o Gigante | Ep Comp | Homem de Ferro e seus Amigos Incríveis",
-            "seconds": 1450,
-            "available": true
-          }
-        ],
-        "Anime": [
-          {
-            "videoId": "FJTPNnnrGwc",
-            "name": "🔴DESENHOS E ANIMES AO VIVO FULL HD 🌟 24 HORAS AO VIVO 🏡🖤🌟#ASSISTAEMCASA #BATENDOPAPO🔴",
-            "seconds": 27447,
-            "available": true
-          }
-        ],
-        "Notícias": [
-          {
-            "videoId": "-xHsUhfpUTE",
-            "name": "Análise: Trump usa força para buscar rendição de regime em Cuba | WW",
-            "seconds": 852,
-            "available": true
-          },
-          {
-            "videoId": "iXmFDUNdlh0",
-            "name": "Ataque a Cuba: avaliação da CIA pode ampliar pressão do Congresso sobre Trump, diz professor | WW",
-            "seconds": 246,
-            "available": true
-          },
-          {
-            "videoId": "GGZWza8GK-g",
-            "name": "Decisão de Moraes sobre pena de Bolsonaro está amparada pela nova legislação, diz advogada | WWllll",
-            "seconds": 231,
-            "available": true
-          },
-          {
-            "videoId": "Nr5YBP4ExuM",
-            "name": "Escolhas de Lula para ministérios acomodam melhor centrão e correntes do PT, diz Cascione | WW",
-            "seconds": 383,
-            "available": true
-          },
-          {
-            "videoId": "cBBzoGMBz9k",
-            "name": "Análise: Moraes nega reduzir penas de Bolsonaro | WW",
-            "seconds": 742,
-            "available": true
-          },
-          {
-            "videoId": "1NhZzCU5cOg",
-            "name": "DOSIMETRIA VIRA ARMA DO STF CONTRA IMPEACHMENT | WW",
-            "seconds": 3401,
-            "available": true
-          },
-          {
-            "videoId": "rCkKFMZcl4M",
-            "name": "Análise: Lula sinaliza mais centro e menos PT no governo | WW",
-            "seconds": 1653,
-            "available": true
-          },
-          {
-            "videoId": "Id3QuWLydN4",
-            "name": "Análise: Dosimetria vira arma do STF contra impeachment",
-            "seconds": 49,
-            "available": true
-          },
-          {
-            "videoId": "_Abz6CoVzpg",
-            "name": "Lula oficializa Domingos Neto para Ministério da Agricultura | CNN AGRO NEWS",
-            "seconds": 316,
-            "available": true
-          },
-          {
-            "videoId": "yBhPig507tU",
-            "name": "Praia de Copacabana terá 12 minutos de queima de fogos; veja como vai ser | CNN PRIME TIME",
-            "seconds": 246,
-            "available": true
-          },
-          {
-            "videoId": "ircLLiyh3Ww",
-            "name": "Dosimetria vira arma do STF contra impeachment; veja análise | WW",
-            "seconds": 80,
-            "available": true
-          },
-          {
-            "videoId": "mt2ApC4keo8",
-            "name": "CNN Brasil apresenta “Perspectivas 2027\" e debate tendências para 2027 na virada do ano | PRIME TIME",
-            "seconds": 30,
-            "available": true
-          },
-          {
-            "videoId": "gTl_3dgclWo",
-            "name": "LULA ANUNCIA TODOS OS MINISTROS DO NOVO GOVERNO | CNN PRIME TIME",
-            "seconds": 6606,
-            "available": true
-          },
-          {
-            "videoId": "MuqmFQvJRYI",
-            "name": "Guerra, juro e eleição afetam economia em 2026; veja análise | CNN PRIME TIME",
-            "seconds": 650,
-            "available": true
-          },
-          {
-            "videoId": "HIBK_SdbUOs",
-            "name": "Musk começa a distribuir ações da SpaceX para crianças; entenda | CNN PRIME TIME",
-            "seconds": 301,
-            "available": true
-          },
-          {
-            "videoId": "QepfBolm7M0",
-            "name": "Feijão fica 40% mais caro em um ano sob influência do El Niño; veja no Conexão Agro | CNN PRIME TIME",
-            "seconds": 292,
-            "available": true
-          },
-          {
-            "videoId": "-umvCrC9YIM",
-            "name": "Virada de ano será de calor intenso em quase todo o país | CNN PRIME TIME",
-            "seconds": 264,
-            "available": true
-          },
-          {
-            "videoId": "QLBVw03WEoI",
-            "name": "Chefe de IA da Meta: IA será melhor que humanos; veja no Prompt CNN | PRIME TIME",
-            "seconds": 547,
-            "available": true
-          },
-          {
-            "videoId": "oyLcqxSsoQQ",
-            "name": "CIA coloca em dúvida justificativa de Trump para ataques contra Cuba | CNN PRIME TIME",
-            "seconds": 607,
-            "available": true
-          },
-          {
-            "videoId": "N6Zkq5MsLTs",
-            "name": "Velório de Diógenes será em Santos (SP) e deve ser apenas para amigos e familiares | CNN PRIME TIME",
-            "seconds": 589,
-            "available": true
-          },
-          {
-            "videoId": "lbT6Y8UfOdY",
-            "name": "Lula confirma Fonteles na Educação e João Campos na Ciência; veja todos os nomes | CNN PRIME TIME",
-            "seconds": 408,
-            "available": true
-          },
-          {
-            "videoId": "uotKbSniR74",
-            "name": "Viúva de Diógenes diz que condutor da lancha não voltou para resgate: \"Eu supliquei\" | HORA H",
-            "seconds": 398,
-            "available": true
-          },
-          {
-            "videoId": "vKQt9vBwdz0",
-            "name": "ALIADOS DE BOLSONARO CRITICAM DECISÃO DE MORAES SOBRE PENA | HORA H",
-            "seconds": 6625,
-            "available": true
-          },
-          {
-            "videoId": "qjBh_u3gKtA",
-            "name": "Marco Aurélio vai buscar STF para superar ressalvas | HORA H",
-            "seconds": 255,
-            "available": true
-          },
-          {
-            "videoId": "EP1S4FcCiCg",
-            "name": "Em ano de volatilidade, bolsa consegue fechar no azul; veja no Fechamento de Mercado | HORA H",
-            "seconds": 474,
-            "available": true
-          },
-          {
-            "videoId": "NeMzzZ4G4tg",
-            "name": "Casamento de Taylor Swift, volta do BTS e mais: o que movimentou o mundo pop em 2026 | CNN BRASIL",
-            "seconds": 222,
-            "available": true
-          },
-          {
-            "videoId": "RrwxI5Pvw6Q",
-            "name": "Rafael Fonteles é confirmado no Ministério da Educação | HORA H",
-            "seconds": 656,
-            "available": true
-          },
-          {
-            "videoId": "f7--7cjDLeg",
-            "name": "Ministério Público do Rio de Janeiro cobra medidas urgentes para resolver falta de luz | HORA H",
-            "seconds": 228,
-            "available": true
-          },
-          {
-            "videoId": "FhTZsBiDDi0",
-            "name": "Pedro Guerra: Cuba tem depósitos de minerais considerados estratégicos por diversos países | HORA H",
-            "seconds": 690,
-            "available": true
-          },
-          {
-            "videoId": "848ZDKYCcwk",
-            "name": "Trump diz que EUA nunca vão pedir permissão para proteger cidadãos americanos | HORA H",
-            "seconds": 336,
-            "available": true
-          },
-          {
-            "videoId": "GeZkSvCXpRo",
-            "name": "Dólar acumula alta de 4,34% em 2026; Bolsa brasileira oscila | CNN MERCADO",
-            "seconds": 236,
-            "available": true
-          },
-          {
-            "videoId": "GoHezqGOAmg",
-            "name": "Presidente de Cuba diz que país não está disposto a \"se render ou se ajoelhar\" diante dos EUA | HORA",
-            "seconds": 293,
-            "available": true
-          },
-          {
-            "videoId": "DoDTqlluI04",
-            "name": "Atos golpistas “espalhados” impediram redução de pena de Jair Bolsonaro; entenda | HORA H",
-            "seconds": 276,
-            "available": true
-          },
-          {
-            "videoId": "s3nf75Rqv1g",
-            "name": "Eisenkot vive em hotel enquanto Netanyahu se recusa a deixar residência",
-            "seconds": 136,
-            "available": true
-          },
-          {
-            "videoId": "do1bWn1hLXg",
-            "name": "Dosimetria acomoda interesses, mas não alivia Bolsonaro; veja análise | HORA H",
-            "seconds": 71,
-            "available": true
-          },
-          {
-            "videoId": "ZlV_QQOq7Lw",
-            "name": "Inteligência dos EUA não vê sinais de colapso do regime cubano após ataque | CNN 360º",
-            "seconds": 368,
-            "available": true
-          }
-        ],
-        "Música": [
-          {
-            "videoId": "7qcq8wAX9pU",
-            "name": "Felipe & Rodrigo -  Pós (Ao Vivo) #NoSentimento",
-            "seconds": 175,
-            "available": true
-          },
-          {
-            "videoId": "F5TRbqPTBLQ",
-            "name": "Puxa o Lança - MC JVila, Veigh, Kayblack e Vulgo FK (Toledo, Stick, Nagalli e Honaiser)",
-            "seconds": 328,
-            "available": true
-          },
-          {
-            "videoId": "htN9B6Gi1d8",
-            "name": "Ferrugem - Legado: Ferrugem Canta Alcione (Ao Vivo)",
-            "seconds": 3073,
-            "available": true
-          },
-          {
-            "videoId": "wNFnQ1iCeao",
-            "name": "Vai Dar Tudo Certo | Esse Louvor Vai Tocar Seu Coração - Lançamento Gospel ",
-            "seconds": 277,
-            "available": true
-          },
-          {
-            "videoId": "sccukQKpLys",
-            "name": "1 HORA DE OROCHI - AS MELHORES DO OROCHI ATUALIZADA (SET TRAP 2026)",
-            "seconds": 4795,
-            "available": true
-          },
-          {
-            "videoId": "Ddm7VUgw5Vw",
-            "name": "DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg",
-            "seconds": 178,
-            "available": true
-          },
-          {
-            "videoId": "1qUtQV2KeCk",
-            "name": "Incredible Believer Flashmob with 100 artists in the streets of Paris ! 🤯",
-            "seconds": 180,
-            "available": true
-          },
-          {
-            "videoId": "BH9IOx6xPgE",
-            "name": "Valhalla Calling 🔥❄️ | Official Music Video | Ragal Ironbull",
-            "seconds": 196,
-            "available": true
-          },
-          {
-            "videoId": "q1nA6EYUcwg",
-            "name": "MEGA HAIR - Netto Brito, Luan Pereira | Ilha do Arrocha (Ao Vivo em São Luís/MA) - OFICIAL",
-            "seconds": 161,
-            "available": true
-          },
-          {
-            "videoId": "zO4O60r43vw",
-            "name": "UI UI AI AI TRAJADÃO DE LALA - FUNK TIKTOK [ DJ Aranha, Mc Urubuzinho, DJ Ruan do Mantém ]",
-            "seconds": 164,
-            "available": true
-          },
-          {
-            "videoId": "TK63WM2ibc0",
-            "name": "Grupo Menos É Mais - Gilete no Box (Ao Vivo)",
-            "seconds": 200,
-            "available": true
-          },
-          {
-            "videoId": "Hk-FPTeTnPI",
-            "name": "Os Melhores Louvores 2026 | Lançamento Gospel - Som da adoração Brasil ",
-            "seconds": 3409,
-            "available": true
-          },
-          {
-            "videoId": "zans66OwBtc",
-            "name": "157 VERDADEIRO REAL TRAP GOSTEI DESSE BYD - DJ WG DO MIRIAMBI O PORRADEIRO",
-            "seconds": 232,
-            "available": true
-          },
-          {
-            "videoId": "BPZkZpGMpXA",
-            "name": "KING: Tu Mil Jaaye | Shah Rukh Khan, Deepika | Sachin-Jigar, Arijit, Ed Sheeran, Madhubanti, Kumaar",
-            "seconds": 223,
-            "available": true
-          },
-          {
-            "videoId": "Lufa9QAFFeY",
-            "name": "ROSÉ - new trick (OFFICIAL MUSIC VIDEO)",
-            "seconds": 182,
-            "available": true
-          },
-          {
-            "videoId": "D0IkxC3KJJg",
-            "name": "Dj Zinhle, Nayvee Womculo & Young Stunna - Nayvee's Prayer (Official Music Video)",
-            "seconds": 306,
-            "available": true
-          },
-          {
-            "videoId": "akkCnFdhPWo",
-            "name": "Hugo e Guilherme, Zé Vaqueiro - Flash (Minha Mente)",
-            "seconds": 159,
-            "available": true
-          },
-          {
-            "videoId": "aEh0-zAhyLI",
-            "name": "Ludmilla, Puterrier, Hitmaker - Bi Festinha (Official Music Video)",
-            "seconds": 209,
-            "available": true
-          },
-          {
-            "videoId": "MZXtFVDkWEo",
-            "name": "Grupo Benzadeus, @cantorfarias - Quem Será / Para Tudo/ 1 Metro e 65 (Ao Vivo em Itacimirim)",
-            "seconds": 321,
-            "available": true
-          },
-          {
-            "videoId": "U181JbEnBMQ",
-            "name": "Os Melhores Louvores do Gospel 2026 | Lançamento Exclusivo - O Melhor do Gospel",
-            "seconds": 2017,
-            "available": true
-          },
-          {
-            "videoId": "fL-BRbwah7Q",
-            "name": "Hungria, inspiração - Depois da Tempestade - Kallice - Trap, Rap, Drill - Brasil (Clipe Oficial )",
-            "seconds": 397,
-            "available": true
-          },
-          {
-            "videoId": "Pd1yGW_g2T8",
-            "name": "Ashke (Music Video) Karan Aujla  | Mxrci  | Aujla Szn 1",
-            "seconds": 218,
-            "available": true
-          },
-          {
-            "videoId": "Tk9TM7-eTmw",
-            "name": "Falling In Reverse - \"Joseph\" (feat. Corey Taylor and Serj Tankian)",
-            "seconds": 258,
-            "available": true
-          },
-          {
-            "videoId": "v-HlExpRbQg",
-            "name": "Bob Dominator - In My Soul [Official Music Video]",
-            "seconds": 158,
-            "available": true
-          },
-          {
-            "videoId": "9sq_PuUWc1k",
-            "name": "Pegada Bruta Part. @MarianaFagundes (Countryland. Vol.2)",
-            "seconds": 151,
-            "available": true
-          },
-          {
-            "videoId": "X4JwtHsBQcA",
-            "name": "MC Dricka - Meu Amor (feat. DG e Batidão Stronda e Dlima7) | GR6 Explode",
-            "seconds": 152,
-            "available": true
-          },
-          {
-            "videoId": "qi9uWKKbFnk",
-            "name": "Grupo Menos é Mais - Cadê a Localização (TRILHA - Ao Vivo)",
-            "seconds": 178,
-            "available": true
-          },
-          {
-            "videoId": "Aj869E7dLoA",
-            "name": "O MEU AMANHÃ | Os Melhores Louvores | Lançamento Gospel 2026",
-            "seconds": 2313,
-            "available": true
-          },
-          {
-            "videoId": "GGeRmCQbWwU",
-            "name": "SET TRAP 2026 LANÇAMENTO - Orochi, Oruam, MC Poze do Rodo, Chefin, Borges e TZ da Coronel",
-            "seconds": 2789,
-            "available": true
-          },
-          {
-            "videoId": "0rW7Fbm4S7g",
-            "name": "manifest - TRALALA | Official Music Video",
-            "seconds": 230,
-            "available": true
-          },
-          {
-            "videoId": "2pIRdpQhvpU",
-            "name": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
-            "seconds": 105,
-            "available": true
-          },
-          {
-            "videoId": "hkl72VEvxG0",
-            "name": "Dj Elynzoo - My life, my rules ",
-            "seconds": 173,
-            "available": true
-          },
-          {
-            "videoId": "J_2EgtODGt4",
-            "name": "Zé Neto e Cristiano - PLANO C (Vocês e Deus)",
-            "seconds": 177,
-            "available": true
-          },
-          {
-            "videoId": "72DjwgAz6vg",
-            "name": "O MANO LA DO EGITO, ELE BOTA PRA FDR x FUNK TIKTOK [ Mc Rodson, Dj MIBI, DJ Denilson o clínico ]",
-            "seconds": 181,
-            "available": true
-          },
-          {
-            "videoId": "PtEI_ShjhGk",
-            "name": "Pagode do cavaco e voz 3.0 bloco 2 ",
-            "seconds": 2459,
-            "available": true
-          },
-          {
-            "videoId": "BZEyZjnoP3g",
-            "name": "FERNANDINHO IA | Os Melhores Louvores do Gospel - Lançamento 2026 |Ep. O meu amanhã ",
-            "seconds": 5233,
-            "available": true
-          }
-        ],
-        "Entretenimento": [
-          {
-            "videoId": "cS8vdxR2kJw",
-            "name": "Cris Fibe fala sobre importância de desconstruir a imagem do agressor de mulheres",
-            "seconds": 104,
-            "available": true
-          },
-          {
-            "videoId": "1BenIl3tm3w",
-            "name": "Repórter Brasil, 30/12/2026",
-            "seconds": 3600,
-            "available": true
-          },
-          {
-            "videoId": "i0DhX2bka-c",
-            "name": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba após ataques militares",
-            "seconds": 53,
-            "available": true
-          },
-          {
-            "videoId": "jEtDsCb-r60",
-            "name": "TV Brasil transmite shows do Trem do Samba na virada do ano",
-            "seconds": 85,
-            "available": true
-          },
-          {
-            "videoId": "MQWHtmLaYOE",
-            "name": "Aloizio Mercadante reforça importância da economia criativa para o PIB e a identidade nacional",
-            "seconds": 83,
-            "available": true
-          },
-          {
-            "videoId": "vASzjdn9hE0",
-            "name": "SEM CENSURA | ENTRE HUMANOS E ALGORITMOS | BEN HUR CORREIA, ÁLVARO LEME, DAVI NEMER E GRAZI MENDES",
-            "seconds": 6482,
-            "available": true
-          },
-          {
-            "videoId": "MLU1f_YE4nc",
-            "name": "Reels 1 4",
-            "seconds": 143,
-            "available": true
-          },
-          {
-            "videoId": "7kGVo8aDqOU",
-            "name": "Quais são as perspectivas para a seleção feminina na Copa de 2027?",
-            "seconds": 157,
-            "available": true
-          },
-          {
-            "videoId": "O_9UEm0L744",
-            "name": "Repórter Brasil Tarde, 30/12/2026",
-            "seconds": 3543,
-            "available": true
-          },
-          {
-            "videoId": "mNS5KQ6z0BM",
-            "name": "Desemprego no Brasil cai para 5% até novembro, menor taxa desde 2012",
-            "seconds": 81,
-            "available": true
-          },
-          {
-            "videoId": "OH1WfPdUJvw",
-            "name": "#AcervoEBC | Guilherme Arantes canta \"Amanhã será um lindo dia\"",
-            "seconds": 48,
-            "available": true
-          },
-          {
-            "videoId": "P3RyPaWvfNY",
-            "name": "Corrida de São Silvestre antecipa largada devido ao calor intenso",
-            "seconds": 63,
-            "available": true
-          },
-          {
-            "videoId": "BWkih7S7gS8",
-            "name": "Diretor-geral do IDG, Ricardo Piquet fala sobre valorização da criatividade brasileira",
-            "seconds": 41,
-            "available": true
-          },
-          {
-            "videoId": "V2gJaVscTlQ",
-            "name": "Economia e Futuro | Aloizio Mercadante e Ricardo Piquet: Economia Criativa e Patrimônio Histórico",
-            "seconds": 3049,
-            "available": true
-          },
-          {
-            "videoId": "rA-3Dy24DT0",
-            "name": "Antropólogo Michel Alcoforado descreve comportamento da classe média quando chega à elite",
-            "seconds": 142,
-            "available": true
-          },
-          {
-            "videoId": "RMFUL4IWvjM",
-            "name": "Repórter Brasil, 29/12/2026",
-            "seconds": 3565,
-            "available": true
-          },
-          {
-            "videoId": "u5FMJOfPkp8",
-            "name": "Venezuela, Irã e Cuba: as intervenções e tensões do governo Trump em 2026",
-            "seconds": 113,
-            "available": true
-          },
-          {
-            "videoId": "btLKVjsd5PI",
-            "name": "SEM CENSURA | PALAVRAS QUE PROVOCAM | JESSÉ SOUZA, VALTER HUGO MÃE E MICHEL ALCOFORADO",
-            "seconds": 6718,
-            "available": true
-          },
-          {
-            "videoId": "rQtwOY6zZ0o",
-            "name": "Ataques dos EUA a Cuba provocam protestos pelo mundo",
-            "seconds": 66,
-            "available": true
-          },
-          {
-            "videoId": "QUyi6jV03Uk",
-            "name": "Repórter Brasil Tarde, 29/12/2026",
-            "seconds": 3543,
-            "available": true
-          },
-          {
-            "videoId": "rQhD32gA5dM",
-            "name": "Como foi a atuação da seleção brasileira masculina em 2026? Como será para 2027?",
-            "seconds": 72,
-            "available": true
-          },
-          {
-            "videoId": "HoU5rOr1pmg",
-            "name": "Observatório astronômico na caatinga piauiense",
-            "seconds": 94,
-            "available": true
-          },
-          {
-            "videoId": "HsjvCAeRBP0",
-            "name": "Claudia Raia relembra conselho de Luiz Fernando Guimarães em 2003",
-            "seconds": 51,
-            "available": true
-          },
-          {
-            "videoId": "p6uozPnmDZw",
-            "name": "Psicóloga Nathalia Gomes fala sobre desafios da maternidade de múltiplos",
-            "seconds": 116,
-            "available": true
-          },
-          {
-            "videoId": "JwzE-A_LEc4",
-            "name": "EUA X Cuba: Entenda o histórico e tensões entre os dois países",
-            "seconds": 146,
-            "available": true
-          },
-          {
-            "videoId": "9h3ZJCZGBvw",
-            "name": "Repórter Brasil, 28/12/2026",
-            "seconds": 3620,
-            "available": true
-          },
-          {
-            "videoId": "vk3SyJh6VmE",
-            "name": "Psicanalista André Alves reflete sobre relação de culpa e perdão entre pais e filhos",
-            "seconds": 118,
-            "available": true
-          },
-          {
-            "videoId": "0ZDD63Tzw0w",
-            "name": "Cânion do rio Poti: geografia, beleza e paisagem cultural",
-            "seconds": 69,
-            "available": true
-          },
-          {
-            "videoId": "JRf7OR7RS_I",
-            "name": "SEM CENSURA | MENTE SÃ, VIDA LEVE | ANDRÉ ALVES, PAULO NIEMEYER FILHO E KLÉBER TANI",
-            "seconds": 6687,
-            "available": true
-          },
-          {
-            "videoId": "YYb7efAIV9c",
-            "name": "Hugo Gloss conta como tudo começou",
-            "seconds": 147,
-            "available": true
-          },
-          {
-            "videoId": "148K-H-muxU",
-            "name": "Líderes mundiais reagem aos ataques dos Estados Unidos contra Cuba",
-            "seconds": 83,
-            "available": true
-          },
-          {
-            "videoId": "SnkIHO454QU",
-            "name": "RECORDAR TV | Cartola canta \"As Rosas Não Falam\"",
-            "seconds": 55,
-            "available": true
-          },
-          {
-            "videoId": "BoOY5Gea1ts",
-            "name": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias",
-            "seconds": 85,
-            "available": true
-          },
-          {
-            "videoId": "KDUz9XyV2RY",
-            "name": "Repórter Brasil Tarde, 28/12/2026",
-            "seconds": 3491,
-            "available": true
-          },
-          {
-            "videoId": "ansktopiAQY",
-            "name": "Ataque dos EUA a Cuba agrava crise entre os dois países",
-            "seconds": 60,
-            "available": true
-          },
-          {
-            "videoId": "wC--pXayQ4c",
-            "name": "Portela homenageia Monarco no carnaval de 2027",
-            "seconds": 177,
-            "available": true
-          }
-        ],
-        "Comedy Central": [
-          {
-            "videoId": "y9C1yDOphXk",
-            "name": "Intervenção | A Boa Vizinhança",
-            "seconds": 174,
-            "available": true
-          },
-          {
-            "videoId": "7V7Kc-TozVM",
-            "name": "Decisões | Todo Mundo Odeia o Chris",
-            "seconds": 126,
-            "available": true
-          },
-          {
-            "videoId": "i9i6jWI3GAQ",
-            "name": "POV: vc tem paladar infantil #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
-            "seconds": 83,
-            "available": true
-          },
-          {
-            "videoId": "t4mBPv_Tb3Q",
-            "name": "Herança | South Park",
-            "seconds": 80,
-            "available": true
-          },
-          {
-            "videoId": "LgJKkNzQuuM",
-            "name": "Paquera | Todo Mundo Odeia o Chris",
-            "seconds": 139,
-            "available": true
-          },
-          {
-            "videoId": "7vGv4y0CGsU",
-            "name": "Só queria um recesso tranquilo #ReiDoBairro #TáNaPlutoTV",
-            "seconds": 85,
-            "available": true
-          },
-          {
-            "videoId": "-Ezh7YWsx4g",
-            "name": "Inconformado | A Casa Animada",
-            "seconds": 285,
-            "available": true
-          },
-          {
-            "videoId": "6U--tF6kGdA",
-            "name": "Perigo | Todo Mundo Odeia o Chris",
-            "seconds": 140,
-            "available": true
-          },
-          {
-            "videoId": "5V3zwiW2nak",
-            "name": "Quando aquele amigo sem filtro abre a boca 😂 #TodoMundoOdeiaOChris #TáNaPlutoTV #ParamountPlus",
-            "seconds": 23,
-            "available": true
-          },
-          {
-            "videoId": "UzzysuZSE88",
-            "name": "Aniversário | Rei do Bairro",
-            "seconds": 187,
-            "available": true
-          },
-          {
-            "videoId": "O5vywXpecAY",
-            "name": "Crush | Todo Mundo Odeia o Chris",
-            "seconds": 122,
-            "available": true
-          },
-          {
-            "videoId": "htGZu1B44x8",
-            "name": "Trapaça | A Casa Animada",
-            "seconds": 257,
-            "available": true
-          },
-          {
-            "videoId": "mkSWIae1NFg",
-            "name": "TODO MUNDO ODEIA O CHRIS | NATAL ADULTO",
-            "seconds": 174,
-            "available": true
-          },
-          {
-            "videoId": "jJJer6O8aTY",
-            "name": "Assalto | Todo Mundo Odeia O Chris",
-            "seconds": 184,
-            "available": true
-          },
-          {
-            "videoId": "-G8MP6_iO_c",
-            "name": "TODO MUNDO ODEIA O CHRIS | FIM DE ANO",
-            "seconds": 186,
-            "available": true
-          },
-          {
-            "videoId": "ku4btu2kchY",
-            "name": "O clima de natal é bom demais #ReiDoBairro #TáNaPlutoTV",
-            "seconds": 45,
-            "available": true
-          },
-          {
-            "videoId": "TUOCjvjKG5A",
-            "name": "Brincadeira | Key e Peele",
-            "seconds": 145,
-            "available": true
-          },
-          {
-            "videoId": "luucvKrxjng",
-            "name": "Fofoca | Todo Mundo Odeia o Chris",
-            "seconds": 265,
-            "available": true
-          },
-          {
-            "videoId": "MLB3ne1ceGs",
-            "name": "PT-BR KENAN E KEL PROATIVO.mp4",
-            "seconds": 39,
-            "available": true
-          },
-          {
-            "videoId": "Bbqfbc8ptng",
-            "name": "Compreensão | Rei do Bairro",
-            "seconds": 257,
-            "available": true
-          },
-          {
-            "videoId": "PMnC1N1kkec",
-            "name": "Casa do Greg | Todo Mundo Odeia o Chris",
-            "seconds": 230,
-            "available": true
-          },
-          {
-            "videoId": "uQsekXelNhU",
-            "name": "Crianças participando do sorteio do amigo secreto #ABoaVizinhança #ParamountPlus",
-            "seconds": 25,
-            "available": true
-          },
-          {
-            "videoId": "gGZK0KwlGZc",
-            "name": "Neve | Todo Mundo Odeia o Chris",
-            "seconds": 282,
-            "available": true
-          },
-          {
-            "videoId": "peO5LRHnzQI",
-            "name": "No dia em que ganhar uma discussão com minha mulher #TáNaPlutoTV #TodoMundoOdeiaOChris",
-            "seconds": 23,
-            "available": true
-          },
-          {
-            "videoId": "etSFbWX7xqI",
-            "name": "Exorcismo | Fantasmas",
-            "seconds": 196,
-            "available": true
-          },
-          {
-            "videoId": "ZNuClDMjnl0",
-            "name": "Superstição | Todo Mundo Odeia o Chris",
-            "seconds": 160,
-            "available": true
-          },
-          {
-            "videoId": "7PSAUGuFvAE",
-            "name": "Loteria | Kenan e Kel",
-            "seconds": 230,
-            "available": true
-          },
-          {
-            "videoId": "NPoGaxxy4cA",
-            "name": "Jantar | Todo Mundo Odeia o Chris",
-            "seconds": 300,
-            "available": true
-          },
-          {
-            "videoId": "FoGQhsmLPdg",
-            "name": "Quando me perguntam dos planos pro recesso #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
-            "seconds": 44,
-            "available": true
-          },
-          {
-            "videoId": "LnzLOPfx_GA",
-            "name": "Crescendo | A Boa Vizinhança",
-            "seconds": 219,
-            "available": true
-          },
-          {
-            "videoId": "fbH16CQORlc",
-            "name": "Louis | Todo Mundo Odeia o Chris",
-            "seconds": 299,
-            "available": true
-          },
-          {
-            "videoId": "UKCSC6BqHrs",
-            "name": "Chris descobre o que os adultos fazem de noite #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
-            "seconds": 80,
-            "available": true
-          },
-          {
-            "videoId": "qiSQd9ui_tk",
-            "name": "Planos | Clarissa Sabe Tudo",
-            "seconds": 217,
-            "available": true
-          },
-          {
-            "videoId": "8Tri_AB-65g",
-            "name": "Remédio | Todo Mundo Odeia o Chris",
-            "seconds": 243,
-            "available": true
-          },
-          {
-            "videoId": "5cYjvaNmHlY",
-            "name": "Vingança | Todo Mundo Odeia o Chris",
-            "seconds": 204,
-            "available": true
-          },
-          {
-            "videoId": "ZnjteFduhFQ",
-            "name": "Humor de hoje #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TãNaPlutoTV",
-            "seconds": 40,
-            "available": true
-          }
-        ]
-      }
-    },
     {
       "startMs": 1798858800000,
       "channels": {
@@ -2239,6 +1120,1119 @@
           }
         ]
       }
+    },
+    {
+      "startMs": 1798945200000,
+      "channels": {
+        "TV ao vivo": [
+          {
+            "videoId": "qwaM1S5Rlx0",
+            "name": "Meu marido é um psicopata | Casos de Família 16/02/2017",
+            "seconds": 2352,
+            "available": true
+          }
+        ],
+        "Infantis ao Vivo": [
+          {
+            "videoId": "7YUMSi-IpsY",
+            "name": "Desenho Infantil - Cantigas de Roda do Jacarelvis e Amigos (AO VIVO)",
+            "seconds": 21909,
+            "available": true
+          }
+        ],
+        "Infantil": [
+          {
+            "videoId": "zHSS-LZG8-o",
+            "name": "Começar o ano vs. Sobreviver a ele 😵💫 Os Jovens Titãs em Ação! | Cartoon Network Brasil",
+            "seconds": 184,
+            "available": true
+          },
+          {
+            "videoId": "BuLEKT0hVCc",
+            "name": "A Garota da Lua e o Dilema do Dino | Spidey e Seus Amigos Espetaculares 🕷️",
+            "seconds": 1453,
+            "available": true
+          },
+          {
+            "videoId": "XyvhdL9ZUqw",
+            "name": "Que comecem as pegadinhas! 🤣 | Cartoon Network Brasil",
+            "seconds": 1261,
+            "available": true
+          },
+          {
+            "videoId": "CAMXq5peVvs",
+            "name": "CLARÊNCIO QUER FAZER UM FILME | CLARÊNCIO. O OTIMISTA | CARTOON NETWORK",
+            "seconds": 182,
+            "available": true
+          },
+          {
+            "videoId": "x_450Oi3Vf4",
+            "name": "Salvar o Natal? Nada Pode Dar Errado 🎅💥 | Cartoon Network Brasil",
+            "seconds": 1185,
+            "available": true
+          },
+          {
+            "videoId": "IKbSzZLpkAE",
+            "name": "Ho, ho, ho… ¡qué incómodo! 🎅😬🎄| Cartoon Network Brasil",
+            "seconds": 947,
+            "available": true
+          },
+          {
+            "videoId": "hbSDv-0Pyx4",
+            "name": "Missão: Encontrar a Árvore de Natal Perfeita 🎄😅 Ursos sem Curso | Cartoon Network Brasil",
+            "seconds": 201,
+            "available": true
+          },
+          {
+            "videoId": "F7CQW1F7kE4",
+            "name": "Mickey Mouse e Bluey celebram o Natal 🐭🎄🐶 | Episódio",
+            "seconds": 224,
+            "available": true
+          },
+          {
+            "videoId": "YrEu6V9ax60",
+            "name": "A Garota da Lua e o Dilema do Dino / Hulk Vira Esquilo | Spidey e Seus Amigos Espetaculares",
+            "seconds": 1453,
+            "available": true
+          },
+          {
+            "videoId": "JFuDiPjA1SY",
+            "name": "Os Mais Travessos da Lista do Papai Noel 🎅 Cartoon Network",
+            "seconds": 1020,
+            "available": true
+          },
+          {
+            "videoId": "FlwZs7B-vEM",
+            "name": "Como Seria Passar o Natal no Parque 🎄🌳 Apenas um Show | Cartoon Network Brasil",
+            "seconds": 309,
+            "available": true
+          },
+          {
+            "videoId": "vaJCmPlJekc",
+            "name": "Noite de Jogos de Natal 🎲✨ Hora de Aventura | Cartoon Network Brasil",
+            "seconds": 302,
+            "available": true
+          },
+          {
+            "videoId": "MsJEoq1cS4A",
+            "name": "O Melhor Presente de Rigby para Mordecai 🎁🦝  Apenas um Show | Cartoon Network Brasil",
+            "seconds": 304,
+            "available": true
+          },
+          {
+            "videoId": "YChjhk1Oo-I",
+            "name": "É Assim um Natal com a Família Watterson 🎄🏠 | Cartoon Network Brasil",
+            "seconds": 284,
+            "available": true
+          },
+          {
+            "videoId": "juoG7o9RnhA",
+            "name": "CLARÊNCIO E SUAS EXPERIÊNCIAS COM OS CACHORROS | CLARÊNCIO. O OTIMISTA | CARTOON NETWORK",
+            "seconds": 183,
+            "available": true
+          },
+          {
+            "videoId": "GckT-Y7PznU",
+            "name": "Não Coloque Esta Playlist no Natal 🚫🎵 | Cartoon Network Brasil",
+            "seconds": 416,
+            "available": true
+          },
+          {
+            "videoId": "6sF7bdqNJQI",
+            "name": "Dedos Grudentos / Beisebol do Swarm | Episódio completo | Homem de Ferro e seus Amigos Incríveis",
+            "seconds": 1450,
+            "available": true
+          },
+          {
+            "videoId": "ab_WcdWEYcA",
+            "name": "Modo férias: ativado 😎 | Cartoon Network Brasil",
+            "seconds": 1292,
+            "available": true
+          },
+          {
+            "videoId": "RXl2q8i_dOY",
+            "name": "Especial de Natal 🎄 Irmão do Jorel ✨ Cartoon Network Brasil 🎅🏽",
+            "seconds": 1473,
+            "available": true
+          },
+          {
+            "videoId": "hbRh9UCVrVQ",
+            "name": "O Balé da Princesa | Episódio Completo | Princesinha Sofia",
+            "seconds": 1372,
+            "available": true
+          },
+          {
+            "videoId": "q3UIye0fdjg",
+            "name": "Tem comidas que nunca deveriam estar na ceia de Natal! 🤢 | Cartoon Network Brasil",
+            "seconds": 928,
+            "available": true
+          },
+          {
+            "videoId": "kWLpjj6Lar4",
+            "name": "Os Titãs têm uma missão: salvar o Natal! 🦸 Cartoon Network Brasil",
+            "seconds": 186,
+            "available": true
+          },
+          {
+            "videoId": "0QP0OaTDdgU",
+            "name": "Peter e Miles constroem uma Aranha-Robô 🕷 | Compilado | Spidey e Seus Amigos Espetaculares",
+            "seconds": 624,
+            "available": true
+          },
+          {
+            "videoId": "SOgxp7v44Gg",
+            "name": "Benson no Comando 💼 Apenas um Show | Cartoon Network Brasil",
+            "seconds": 1099,
+            "available": true
+          },
+          {
+            "videoId": "siq33v8AXcM",
+            "name": "O Melhor Presente de Todos 🎅 Cartoon Network Brasil",
+            "seconds": 774,
+            "available": true
+          },
+          {
+            "videoId": "ExJ5_C2SHMg",
+            "name": "Um labirinto dentro de casa 🐶💙 | Episódio | Bluey 🐾",
+            "seconds": 441,
+            "available": true
+          },
+          {
+            "videoId": "_hR30LV0DgA",
+            "name": "O ano está acabando e você não fez nada do que prometeu 😭 Cartoon Network Brasil",
+            "seconds": 934,
+            "available": true
+          },
+          {
+            "videoId": "xkeaETgAqPA",
+            "name": "Os fails mais épicos de O Incrível Mundo de Gumball | Cartoon Network Brasil",
+            "seconds": 1126,
+            "available": true
+          },
+          {
+            "videoId": "IAaiK0nGnh8",
+            "name": "O pior presente que a Masami já ganhou 🎁O Incrível Mundo de Gumball | Cartoon Network Brasil",
+            "seconds": 292,
+            "available": true
+          },
+          {
+            "videoId": "E5t05qAce0U",
+            "name": "Para onde foi o museu? 🤖🦾 | Compilado | Homem de Ferro e seus Amigos Incríveis",
+            "seconds": 276,
+            "available": true
+          },
+          {
+            "videoId": "mTx5Vqe1NxY",
+            "name": "A Casa do Mickey Mouse+ | Episódio Completo | O buraco misterioso",
+            "seconds": 1429,
+            "available": true
+          },
+          {
+            "videoId": "0g1zNhDVWeo",
+            "name": "Os piores presentes de todos! 😬 Cartoon Network Brasil",
+            "seconds": 1135,
+            "available": true
+          },
+          {
+            "videoId": "uj7lDaB0yRE",
+            "name": "Os Fails Mais Épicos de Apenas um Show: Parte 2 | Cartoon Network",
+            "seconds": 1423,
+            "available": true
+          },
+          {
+            "videoId": "W3rpzc0MMJ0",
+            "name": "Alguns dos personagens da semana ✨ Mais uma Semana no Cartoon | Cartoon Network Brasil",
+            "seconds": 345,
+            "available": true
+          },
+          {
+            "videoId": "zm_AoGLI5Lw",
+            "name": "8 Minutos de Sabedoria com a Vovó Juju ✨ | Cartoon Network Brasil",
+            "seconds": 517,
+            "available": true
+          },
+          {
+            "videoId": "A8wYbFC0PNo",
+            "name": "Homem-Gigante e o Farol / Thor e o Gigante | Ep Comp | Homem de Ferro e seus Amigos Incríveis",
+            "seconds": 1450,
+            "available": true
+          }
+        ],
+        "Anime": [
+          {
+            "videoId": "FJTPNnnrGwc",
+            "name": "🔴DESENHOS E ANIMES AO VIVO FULL HD 🌟 24 HORAS AO VIVO 🏡🖤🌟#ASSISTAEMCASA #BATENDOPAPO🔴",
+            "seconds": 27447,
+            "available": true
+          }
+        ],
+        "Notícias": [
+          {
+            "videoId": "D5vHO7TNrRk",
+            "name": "Análise: Os objetivos de Trump com novos ataques ao Irã | WW",
+            "seconds": 1568,
+            "available": true
+          },
+          {
+            "videoId": "mbmiFf3FqYg",
+            "name": "Ex-negociador nuclear do Irã é morto em ataque, diz mídia iraniana | WW",
+            "seconds": 171,
+            "available": true
+          },
+          {
+            "videoId": "CtOVnJsXqGw",
+            "name": "Ofensiva conjunta de Israel e EUA contra o Irã miraram instalações nucleares; entenda | WW",
+            "seconds": 508,
+            "available": true
+          },
+          {
+            "videoId": "WyISYXnYJ9g",
+            "name": "Ataques no Irã: mídia iraniana confirma 2 mortos e 20 feridos | CNN BRASIL",
+            "seconds": 96,
+            "available": true
+          },
+          {
+            "videoId": "ymlBu7EmYuM",
+            "name": "AO VIVO: EUA E ISRAEL RETOMAM ATAQUES CONTRA O IRÃ; ACOMPANHE EM TEMPO REAL | CNN PRIME TIME",
+            "seconds": 11400,
+            "available": true
+          },
+          {
+            "videoId": "FKaPtafs2dQ",
+            "name": "Democratas reagem a ataque dos EUA contra o Irã; confira falas de parlamentares | CNN PRIME TIME",
+            "seconds": 383,
+            "available": true
+          },
+          {
+            "videoId": "lkTsf87oyk0",
+            "name": "EUA lançam \"mãe de todas as bombas\" contra o Irã, dizem fontes | CNN PRIME TIME",
+            "seconds": 473,
+            "available": true
+          },
+          {
+            "videoId": "FUSDdcz_Uak",
+            "name": "EUA x Irã: Mídia iraniana afirma que pelo menos 2 pessoas morreram em ataques a Mashhad | PRIME TIME",
+            "seconds": 278,
+            "available": true
+          },
+          {
+            "videoId": "6DXZ3wDnpHk",
+            "name": "Países do Golfo Pérsico começam a soltar alertas para possíveis retaliações do Irã | CNN PRIME TIME",
+            "seconds": 490,
+            "available": true
+          },
+          {
+            "videoId": "o1YOj4-9vW4",
+            "name": "Irã enfrenta bloqueio de internet quase total, diz organização; veja novas atualizações | PRIME TIME",
+            "seconds": 206,
+            "available": true
+          },
+          {
+            "videoId": "LnwA4rr2m2k",
+            "name": "Israel: mísseis e interceptadores tomam céu de Tel Aviv | CNN BRASIL",
+            "seconds": 93,
+            "available": true
+          },
+          {
+            "videoId": "eda141NQtBU",
+            "name": "Ataques contra o Irã devem se estender por dias, dizem fontes | CNN PRIME TIME",
+            "seconds": 368,
+            "available": true
+          },
+          {
+            "videoId": "qZucujyAeMk",
+            "name": "Trump ameaça destruir infraestrutura do Irã em caso de novos ataques | CNN BRASIL",
+            "seconds": 275,
+            "available": true
+          },
+          {
+            "videoId": "SpNI0gMRDGM",
+            "name": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento | PRIME TIME",
+            "seconds": 477,
+            "available": true
+          },
+          {
+            "videoId": "jvpYVzHpN4w",
+            "name": "Mídia estatal do Irã anuncia onda de ataques e defesa de Israel intercepta mísseis | CNN PRIME TIME",
+            "seconds": 763,
+            "available": true
+          },
+          {
+            "videoId": "ovkCvbPGpVg",
+            "name": "Trump confirma ataques em conjunto com Israel contra o Irã | CNN PRIME TIME",
+            "seconds": 292,
+            "available": true
+          },
+          {
+            "videoId": "M9QByVgKc3k",
+            "name": "EUA e Israel retomam ataques contra o Irã | PRIME TIME",
+            "seconds": 555,
+            "available": true
+          },
+          {
+            "videoId": "aTgnxP7eVC4",
+            "name": "AO VIVO: LULA SANCIONA LEI DE DIRETRIZES ORÇAMENTÁRIAS DE 2027 | HORA H",
+            "seconds": 8120,
+            "available": true
+          },
+          {
+            "videoId": "7shs0fr3wWw",
+            "name": "CNN Brasil passa a ser distribuída na TV aberta no Espírito Santo; entenda a novidade | HORA H",
+            "seconds": 248,
+            "available": true
+          },
+          {
+            "videoId": "m68yJiicpwU",
+            "name": "Ano de 2027 promete ampliar desafios econômicos de 2026; veja no Fechamento de Mercado | HORA H",
+            "seconds": 336,
+            "available": true
+          },
+          {
+            "videoId": "F846zinicVM",
+            "name": "Mais de 140 mil imóveis seguem sem luz no RS após fortes chuvas; duas pessoas morreram | HORA H",
+            "seconds": 200,
+            "available": true
+          },
+          {
+            "videoId": "PhPHrZKnvJk",
+            "name": "STF prevê repercussões do caso Master ao longo de todo o ano; entenda | HORA H",
+            "seconds": 282,
+            "available": true
+          },
+          {
+            "videoId": "uNOR9NaBPlE",
+            "name": "Onda de calor perde força, mas persiste em parte do país | CNN BRASIL",
+            "seconds": 59,
+            "available": true
+          },
+          {
+            "videoId": "JwIYJt0IWVc",
+            "name": "Vetos reacendem disputa pelo Orçamento de 2027; veja análise | HORA H",
+            "seconds": 364,
+            "available": true
+          },
+          {
+            "videoId": "03MA7MSDUxo",
+            "name": "Bolsas globais fecham para o feriado de Ano Novo; Ibovespa volta a operar na segunda | CNN MERCADO",
+            "seconds": 199,
+            "available": true
+          },
+          {
+            "videoId": "j7VHgednlKE",
+            "name": "CUBA DIZ QUE DRONES DESTRUÍDOS ERAM APENAS PARA DEFESA | CNN 360°",
+            "seconds": 10755,
+            "available": true
+          },
+          {
+            "videoId": "ja8KYQdNw_Y",
+            "name": "Feminicídio: o que diz a lei e como identificar os sinais de violência? | CALMA QUE TEM LEI",
+            "seconds": 196,
+            "available": true
+          },
+          {
+            "videoId": "3LpS_wMU6e0",
+            "name": "Lula sanciona LDO de 2027 e veta regras que ampliavam despesas no Judiciário e Legislativo | CNN 360",
+            "seconds": 721,
+            "available": true
+          },
+          {
+            "videoId": "LZelfgUpsPw",
+            "name": "Previsão do tempo: Primeiro fim de semana de 2027 terá calor e risco de temporais | CNN 360º",
+            "seconds": 507,
+            "available": true
+          },
+          {
+            "videoId": "b6qu7O_wrSU",
+            "name": "Fux propõe extinção das Turmas do STF e novas regras para o plenário | CNN 360º",
+            "seconds": 536,
+            "available": true
+          },
+          {
+            "videoId": "ZvrLAdzcB3k",
+            "name": "Goleiro Diógenes é enterrado ao lado da mãe e do filho após tragédia com lancha | CNN 360º",
+            "seconds": 325,
+            "available": true
+          },
+          {
+            "videoId": "EtM-4NSlvqw",
+            "name": "Mega da Virada 2026: Seis bolões e uma aposta simples levam prêmio de quase R$ 1 bilhão | CNN 360º",
+            "seconds": 107,
+            "available": true
+          },
+          {
+            "videoId": "8bRofanok20",
+            "name": "Cuba afirma que drones destruídos em fábrica eram apenas para defesa | CNN 360º",
+            "seconds": 306,
+            "available": true
+          },
+          {
+            "videoId": "_SDaqmwEhao",
+            "name": "Cadu Xavier, governador do RN, aponta prioridades do novo governo em 2027 | BASTIDORES CNN",
+            "seconds": 840,
+            "available": true
+          },
+          {
+            "videoId": "-K35vwxfZEw",
+            "name": "Alckmin será fundamental para segurança no ES, diz novo governador do estado | CNN 360º",
+            "seconds": 889,
+            "available": true
+          }
+        ],
+        "Música": [
+          {
+            "videoId": "7qcq8wAX9pU",
+            "name": "Felipe & Rodrigo -  Pós (Ao Vivo) #NoSentimento",
+            "seconds": 175,
+            "available": true
+          },
+          {
+            "videoId": "zO4O60r43vw",
+            "name": "UI UI AI AI TRAJADÃO DE LALA - FUNK TIKTOK [ DJ Aranha, Mc Urubuzinho, DJ Ruan do Mantém ]",
+            "seconds": 164,
+            "available": true
+          },
+          {
+            "videoId": "htN9B6Gi1d8",
+            "name": "Ferrugem - Legado: Ferrugem Canta Alcione (Ao Vivo)",
+            "seconds": 3073,
+            "available": true
+          },
+          {
+            "videoId": "wNFnQ1iCeao",
+            "name": "Vai Dar Tudo Certo | Esse Louvor Vai Tocar Seu Coração - Lançamento Gospel ",
+            "seconds": 277,
+            "available": true
+          },
+          {
+            "videoId": "sccukQKpLys",
+            "name": "1 HORA DE OROCHI - AS MELHORES DO OROCHI ATUALIZADA (SET TRAP 2026)",
+            "seconds": 4795,
+            "available": true
+          },
+          {
+            "videoId": "Ddm7VUgw5Vw",
+            "name": "DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg",
+            "seconds": 178,
+            "available": true
+          },
+          {
+            "videoId": "1qUtQV2KeCk",
+            "name": "Incredible Believer Flashmob with 100 artists in the streets of Paris ! 🤯",
+            "seconds": 180,
+            "available": true
+          },
+          {
+            "videoId": "BH9IOx6xPgE",
+            "name": "Valhalla Calling 🔥❄️ | Official Music Video | Ragal Ironbull",
+            "seconds": 196,
+            "available": true
+          },
+          {
+            "videoId": "q1nA6EYUcwg",
+            "name": "MEGA HAIR - Netto Brito, Luan Pereira | Ilha do Arrocha (Ao Vivo em São Luís/MA) - OFICIAL",
+            "seconds": 161,
+            "available": true
+          },
+          {
+            "videoId": "aEh0-zAhyLI",
+            "name": "Ludmilla, Puterrier, Hitmaker - Bi Festinha (Official Music Video)",
+            "seconds": 209,
+            "available": true
+          },
+          {
+            "videoId": "TK63WM2ibc0",
+            "name": "Grupo Menos É Mais - Gilete no Box (Ao Vivo)",
+            "seconds": 200,
+            "available": true
+          },
+          {
+            "videoId": "0NzAlYn-KhM",
+            "name": "Os Melhores Louvores - Lançamento Gospel 2026",
+            "seconds": 1751,
+            "available": true
+          },
+          {
+            "videoId": "zans66OwBtc",
+            "name": "157 VERDADEIRO REAL TRAP GOSTEI DESSE BYD - DJ WG DO MIRIAMBI O PORRADEIRO",
+            "seconds": 232,
+            "available": true
+          },
+          {
+            "videoId": "BPZkZpGMpXA",
+            "name": "KING: Tu Mil Jaaye | Shah Rukh Khan, Deepika | Sachin-Jigar, Arijit, Ed Sheeran, Madhubanti, Kumaar",
+            "seconds": 223,
+            "available": true
+          },
+          {
+            "videoId": "Lufa9QAFFeY",
+            "name": "ROSÉ - new trick (OFFICIAL MUSIC VIDEO)",
+            "seconds": 182,
+            "available": true
+          },
+          {
+            "videoId": "D0IkxC3KJJg",
+            "name": "Dj Zinhle, Nayvee Womculo & Young Stunna - Nayvee's Prayer (Official Music Video)",
+            "seconds": 306,
+            "available": true
+          },
+          {
+            "videoId": "akkCnFdhPWo",
+            "name": "Hugo e Guilherme, Zé Vaqueiro - Flash (Minha Mente)",
+            "seconds": 159,
+            "available": true
+          },
+          {
+            "videoId": "X4JwtHsBQcA",
+            "name": "MC Dricka - Meu Amor (feat. DG e Batidão Stronda e Dlima7) | GR6 Explode",
+            "seconds": 152,
+            "available": true
+          },
+          {
+            "videoId": "MZXtFVDkWEo",
+            "name": "Grupo Benzadeus, @cantorfarias - Quem Será / Para Tudo/ 1 Metro e 65 (Ao Vivo em Itacimirim)",
+            "seconds": 321,
+            "available": true
+          },
+          {
+            "videoId": "Hk-FPTeTnPI",
+            "name": "Os Melhores Louvores 2026 | Lançamento Gospel - Som da adoração Brasil ",
+            "seconds": 3409,
+            "available": true
+          },
+          {
+            "videoId": "fL-BRbwah7Q",
+            "name": "Hungria, inspiração - Depois da Tempestade - Kallice - Trap, Rap, Drill - Brasil (Clipe Oficial )",
+            "seconds": 397,
+            "available": true
+          },
+          {
+            "videoId": "Pd1yGW_g2T8",
+            "name": "Ashke (Music Video) Karan Aujla  | Mxrci  | Aujla Szn 1",
+            "seconds": 218,
+            "available": true
+          },
+          {
+            "videoId": "2pIRdpQhvpU",
+            "name": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
+            "seconds": 105,
+            "available": true
+          },
+          {
+            "videoId": "v-HlExpRbQg",
+            "name": "Bob Dominator - In My Soul [Official Music Video]",
+            "seconds": 158,
+            "available": true
+          },
+          {
+            "videoId": "9sq_PuUWc1k",
+            "name": "Pegada Bruta Part. @MarianaFagundes (Countryland. Vol.2)",
+            "seconds": 151,
+            "available": true
+          },
+          {
+            "videoId": "72DjwgAz6vg",
+            "name": "O MANO LA DO EGITO, ELE BOTA PRA FDR x FUNK TIKTOK [ Mc Rodson, Dj MIBI, DJ Denilson o clínico ]",
+            "seconds": 181,
+            "available": true
+          },
+          {
+            "videoId": "qi9uWKKbFnk",
+            "name": "Grupo Menos é Mais - Cadê a Localização (TRILHA - Ao Vivo)",
+            "seconds": 178,
+            "available": true
+          },
+          {
+            "videoId": "BZEyZjnoP3g",
+            "name": "FERNANDINHO IA | Os Melhores Louvores do Gospel - Lançamento 2026 |Ep. O meu amanhã ",
+            "seconds": 5233,
+            "available": true
+          },
+          {
+            "videoId": "GGeRmCQbWwU",
+            "name": "SET TRAP 2026 LANÇAMENTO - Orochi, Oruam, MC Poze do Rodo, Chefin, Borges e TZ da Coronel",
+            "seconds": 2789,
+            "available": true
+          },
+          {
+            "videoId": "0rW7Fbm4S7g",
+            "name": "manifest - TRALALA | Official Music Video",
+            "seconds": 230,
+            "available": true
+          },
+          {
+            "videoId": "Tk9TM7-eTmw",
+            "name": "Falling In Reverse - \"Joseph\" (feat. Corey Taylor and Serj Tankian)",
+            "seconds": 258,
+            "available": true
+          },
+          {
+            "videoId": "hkl72VEvxG0",
+            "name": "Dj Elynzoo - My life, my rules ",
+            "seconds": 173,
+            "available": true
+          },
+          {
+            "videoId": "J_2EgtODGt4",
+            "name": "Zé Neto e Cristiano - PLANO C (Vocês e Deus)",
+            "seconds": 177,
+            "available": true
+          },
+          {
+            "videoId": "yRYVmOii6dQ",
+            "name": "WWW 244 (Funk 24por48) DJ Arana, MC Rodrigo do CN, DJ WS da Igrejinha e MC Pikachu",
+            "seconds": 153,
+            "available": true
+          },
+          {
+            "videoId": "PtEI_ShjhGk",
+            "name": "Pagode do cavaco e voz 3.0 bloco 2 ",
+            "seconds": 2459,
+            "available": true
+          },
+          {
+            "videoId": "Eg5SvekPIIM",
+            "name": "NO TEMPO DE DEUS | Os Melhores Louvores de Adoração - Lançamento Gospel 2026 - EP. No tempo de Deus",
+            "seconds": 1526,
+            "available": true
+          }
+        ],
+        "Entretenimento": [
+          {
+            "videoId": "6490eYU3pSE",
+            "name": "Neurologista Vanessa Müller fala sobre prejuízo à saúde causados por uso excessivo de telas",
+            "seconds": 88,
+            "available": true
+          },
+          {
+            "videoId": "9IjsOj7BaqY",
+            "name": "Repórter Brasil, 01/01/2027",
+            "seconds": 3595,
+            "available": true
+          },
+          {
+            "videoId": "ze5Cq7-89YE",
+            "name": "De shows de drones a fogos de artifício: veja como o mundo celebrou a chegada de 2027",
+            "seconds": 139,
+            "available": true
+          },
+          {
+            "videoId": "d4LOweStJPU",
+            "name": "Especialista em sono explica que dormir poucas horas por dia pode trazer consequências à saúde",
+            "seconds": 74,
+            "available": true
+          },
+          {
+            "videoId": "9pB7lu0HdnA",
+            "name": "Aloizio Mercadante fala sobre importância da presença do Brasil na indústria de economia criativa",
+            "seconds": 90,
+            "available": true
+          },
+          {
+            "videoId": "WX3vixp883Y",
+            "name": "SEM CENSURA | MAIS SAÚDE | SOPHIE DERAM, VANESSA T. MULLER, ANDREA BACELAR E BETO ZAGURY",
+            "seconds": 6723,
+            "available": true
+          },
+          {
+            "videoId": "91KudmYNtiU",
+            "name": "Moyseis Marques apresenta o show “Na Matriz” no Cena Musical",
+            "seconds": 55,
+            "available": true
+          },
+          {
+            "videoId": "FB7xogUDObs",
+            "name": "Repórter Brasil Tarde, 01/01/2027",
+            "seconds": 3542,
+            "available": true
+          },
+          {
+            "videoId": "I3ny-rMjRsE",
+            "name": "Hacker invade sistema do Google e copia códigos de dois modelos de inteligência artificial",
+            "seconds": 66,
+            "available": true
+          },
+          {
+            "videoId": "pc9UHByyDRc",
+            "name": "Cartola conta origem do apelido em entrevista na década de 90",
+            "seconds": 52,
+            "available": true
+          },
+          {
+            "videoId": "rTkGJGWMh0I",
+            "name": "Danielle Marques fala sobre a importância do apoio dos pais",
+            "seconds": 156,
+            "available": true
+          },
+          {
+            "videoId": "MelbqwV5TQE",
+            "name": "Hotéis de selva no Amazonas unem turismo, renda e preservação",
+            "seconds": 104,
+            "available": true
+          },
+          {
+            "videoId": "g7l9ewIAnQs",
+            "name": "TV Brasil deseja um feliz 2027 para os telespectadores",
+            "seconds": 21,
+            "available": true
+          },
+          {
+            "videoId": "j6icXqxrDaY",
+            "name": "Thaila Ayala fala sobre a imagem que a sociedade tem sobre as mães",
+            "seconds": 36,
+            "available": true
+          },
+          {
+            "videoId": "2Zzxe46PS1c",
+            "name": "Réveillon 2027: Copacabana terá 12 minutos de queima de fogos e show com 2.027 drones na virada",
+            "seconds": 155,
+            "available": true
+          },
+          {
+            "videoId": "bm6IR5ZmnzA",
+            "name": "Repórter Brasil, 31/12/2026",
+            "seconds": 3581,
+            "available": true
+          },
+          {
+            "videoId": "NAYCdr2k7Ro",
+            "name": "Xamã conta como conheceu Ferrugem",
+            "seconds": 83,
+            "available": true
+          },
+          {
+            "videoId": "-mIVw4GiVzc",
+            "name": "SEM CENSURA | MÚSICA PARA CELEBRAR | MAJUR, JÃO E XAMÃ",
+            "seconds": 6397,
+            "available": true
+          },
+          {
+            "videoId": "U0JoB0dz844",
+            "name": "Repórter Brasil Tarde, 31/12/2026",
+            "seconds": 3542,
+            "available": true
+          },
+          {
+            "videoId": "syt6Spqb4uY",
+            "name": "Hospedagem em São Paulo deve faturar R$ 400 milhões nas festas de fim de ano",
+            "seconds": 144,
+            "available": true
+          },
+          {
+            "videoId": "PmoeEwBAyag",
+            "name": "Diogo Nogueira fala sobre o Clube do Samba",
+            "seconds": 110,
+            "available": true
+          },
+          {
+            "videoId": "yniVamqnQNo",
+            "name": "Angélica fala sobre acreditar em si mesmo em 1990",
+            "seconds": 45,
+            "available": true
+          },
+          {
+            "videoId": "JElzLufubI4",
+            "name": "Kleber Lucas canta \"Deus Cuida de Mim\" no Sem Censura",
+            "seconds": 60,
+            "available": true
+          },
+          {
+            "videoId": "cS8vdxR2kJw",
+            "name": "Cris Fibe fala sobre importância de desconstruir a imagem do agressor de mulheres",
+            "seconds": 104,
+            "available": true
+          },
+          {
+            "videoId": "1BenIl3tm3w",
+            "name": "Repórter Brasil, 30/12/2026",
+            "seconds": 3600,
+            "available": true
+          },
+          {
+            "videoId": "i0DhX2bka-c",
+            "name": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba após ataques militares",
+            "seconds": 53,
+            "available": true
+          },
+          {
+            "videoId": "jEtDsCb-r60",
+            "name": "TV Brasil transmite shows do Trem do Samba na virada do ano",
+            "seconds": 85,
+            "available": true
+          },
+          {
+            "videoId": "MQWHtmLaYOE",
+            "name": "Aloizio Mercadante reforça importância da economia criativa para o PIB e a identidade nacional",
+            "seconds": 83,
+            "available": true
+          },
+          {
+            "videoId": "vASzjdn9hE0",
+            "name": "SEM CENSURA | ENTRE HUMANOS E ALGORITMOS | BEN HUR CORREIA, ÁLVARO LEME, DAVI NEMER E GRAZI MENDES",
+            "seconds": 6482,
+            "available": true
+          },
+          {
+            "videoId": "MLU1f_YE4nc",
+            "name": "Reels 1 4",
+            "seconds": 143,
+            "available": true
+          },
+          {
+            "videoId": "7kGVo8aDqOU",
+            "name": "Quais são as perspectivas para a seleção feminina na Copa de 2027?",
+            "seconds": 157,
+            "available": true
+          },
+          {
+            "videoId": "O_9UEm0L744",
+            "name": "Repórter Brasil Tarde, 30/12/2026",
+            "seconds": 3543,
+            "available": true
+          },
+          {
+            "videoId": "mNS5KQ6z0BM",
+            "name": "Desemprego no Brasil cai para 5% até novembro, menor taxa desde 2012",
+            "seconds": 81,
+            "available": true
+          },
+          {
+            "videoId": "OH1WfPdUJvw",
+            "name": "#AcervoEBC | Guilherme Arantes canta \"Amanhã será um lindo dia\"",
+            "seconds": 48,
+            "available": true
+          },
+          {
+            "videoId": "P3RyPaWvfNY",
+            "name": "Corrida de São Silvestre antecipa largada devido ao calor intenso",
+            "seconds": 63,
+            "available": true
+          },
+          {
+            "videoId": "BWkih7S7gS8",
+            "name": "Diretor-geral do IDG, Ricardo Piquet fala sobre valorização da criatividade brasileira",
+            "seconds": 41,
+            "available": true
+          }
+        ],
+        "Comedy Central": [
+          {
+            "videoId": "MIAFZ4Yc-64",
+            "name": "Dinheiro | Família do Zaralho",
+            "seconds": 351,
+            "available": true
+          },
+          {
+            "videoId": "Ya2ftEPVD0A",
+            "name": "Caruso | Todo Mundo Odeia o Chris",
+            "seconds": 262,
+            "available": true
+          },
+          {
+            "videoId": "lNWJFQbqlaE",
+            "name": "Eu quando aprontava na escola #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+            "seconds": 17,
+            "available": true
+          },
+          {
+            "videoId": "MJlqGH9Z1Z8",
+            "name": "Namorada | Fantasmas",
+            "seconds": 117,
+            "available": true
+          },
+          {
+            "videoId": "y9C1yDOphXk",
+            "name": "Intervenção | A Boa Vizinhança",
+            "seconds": 174,
+            "available": true
+          },
+          {
+            "videoId": "7V7Kc-TozVM",
+            "name": "Decisões | Todo Mundo Odeia o Chris",
+            "seconds": 126,
+            "available": true
+          },
+          {
+            "videoId": "i9i6jWI3GAQ",
+            "name": "POV: vc tem paladar infantil #TodoMundoOdeiaOChris #ChrisNoComedyCentral #ParamountPlus #TáNaPlutoTV",
+            "seconds": 83,
+            "available": true
+          },
+          {
+            "videoId": "t4mBPv_Tb3Q",
+            "name": "Herança | South Park",
+            "seconds": 80,
+            "available": true
+          },
+          {
+            "videoId": "LgJKkNzQuuM",
+            "name": "Paquera | Todo Mundo Odeia o Chris",
+            "seconds": 139,
+            "available": true
+          },
+          {
+            "videoId": "7vGv4y0CGsU",
+            "name": "Só queria um recesso tranquilo #ReiDoBairro #TáNaPlutoTV",
+            "seconds": 85,
+            "available": true
+          },
+          {
+            "videoId": "-Ezh7YWsx4g",
+            "name": "Inconformado | A Casa Animada",
+            "seconds": 285,
+            "available": true
+          },
+          {
+            "videoId": "6U--tF6kGdA",
+            "name": "Perigo | Todo Mundo Odeia o Chris",
+            "seconds": 140,
+            "available": true
+          },
+          {
+            "videoId": "5V3zwiW2nak",
+            "name": "Quando aquele amigo sem filtro abre a boca 😂 #TodoMundoOdeiaOChris #TáNaPlutoTV #ParamountPlus",
+            "seconds": 23,
+            "available": true
+          },
+          {
+            "videoId": "UzzysuZSE88",
+            "name": "Aniversário | Rei do Bairro",
+            "seconds": 187,
+            "available": true
+          },
+          {
+            "videoId": "O5vywXpecAY",
+            "name": "Crush | Todo Mundo Odeia o Chris",
+            "seconds": 122,
+            "available": true
+          },
+          {
+            "videoId": "htGZu1B44x8",
+            "name": "Trapaça | A Casa Animada",
+            "seconds": 257,
+            "available": true
+          },
+          {
+            "videoId": "mkSWIae1NFg",
+            "name": "TODO MUNDO ODEIA O CHRIS | NATAL ADULTO",
+            "seconds": 174,
+            "available": true
+          },
+          {
+            "videoId": "jJJer6O8aTY",
+            "name": "Assalto | Todo Mundo Odeia O Chris",
+            "seconds": 184,
+            "available": true
+          },
+          {
+            "videoId": "-G8MP6_iO_c",
+            "name": "TODO MUNDO ODEIA O CHRIS | FIM DE ANO",
+            "seconds": 186,
+            "available": true
+          },
+          {
+            "videoId": "ku4btu2kchY",
+            "name": "O clima de natal é bom demais #ReiDoBairro #TáNaPlutoTV",
+            "seconds": 45,
+            "available": true
+          },
+          {
+            "videoId": "TUOCjvjKG5A",
+            "name": "Brincadeira | Key e Peele",
+            "seconds": 145,
+            "available": true
+          },
+          {
+            "videoId": "luucvKrxjng",
+            "name": "Fofoca | Todo Mundo Odeia o Chris",
+            "seconds": 265,
+            "available": true
+          },
+          {
+            "videoId": "MLB3ne1ceGs",
+            "name": "PT-BR KENAN E KEL PROATIVO.mp4",
+            "seconds": 39,
+            "available": true
+          },
+          {
+            "videoId": "Bbqfbc8ptng",
+            "name": "Compreensão | Rei do Bairro",
+            "seconds": 257,
+            "available": true
+          },
+          {
+            "videoId": "PMnC1N1kkec",
+            "name": "Casa do Greg | Todo Mundo Odeia o Chris",
+            "seconds": 230,
+            "available": true
+          },
+          {
+            "videoId": "uQsekXelNhU",
+            "name": "Crianças participando do sorteio do amigo secreto #ABoaVizinhança #ParamountPlus",
+            "seconds": 25,
+            "available": true
+          },
+          {
+            "videoId": "gGZK0KwlGZc",
+            "name": "Neve | Todo Mundo Odeia o Chris",
+            "seconds": 282,
+            "available": true
+          },
+          {
+            "videoId": "peO5LRHnzQI",
+            "name": "No dia em que ganhar uma discussão com minha mulher #TáNaPlutoTV #TodoMundoOdeiaOChris",
+            "seconds": 23,
+            "available": true
+          },
+          {
+            "videoId": "etSFbWX7xqI",
+            "name": "Exorcismo | Fantasmas",
+            "seconds": 196,
+            "available": true
+          },
+          {
+            "videoId": "ZNuClDMjnl0",
+            "name": "Superstição | Todo Mundo Odeia o Chris",
+            "seconds": 160,
+            "available": true
+          },
+          {
+            "videoId": "7PSAUGuFvAE",
+            "name": "Loteria | Kenan e Kel",
+            "seconds": 230,
+            "available": true
+          },
+          {
+            "videoId": "NPoGaxxy4cA",
+            "name": "Jantar | Todo Mundo Odeia o Chris",
+            "seconds": 300,
+            "available": true
+          },
+          {
+            "videoId": "FoGQhsmLPdg",
+            "name": "Quando me perguntam dos planos pro recesso #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+            "seconds": 44,
+            "available": true
+          },
+          {
+            "videoId": "LnzLOPfx_GA",
+            "name": "Crescendo | A Boa Vizinhança",
+            "seconds": 219,
+            "available": true
+          },
+          {
+            "videoId": "fbH16CQORlc",
+            "name": "Louis | Todo Mundo Odeia o Chris",
+            "seconds": 299,
+            "available": true
+          },
+          {
+            "videoId": "UKCSC6BqHrs",
+            "name": "Chris descobre o que os adultos fazem de noite #TodoMundoOdeiaOChris #ParamountPlus #TáNaPlutoTV",
+            "seconds": 80,
+            "available": true
+          }
+        ]
+      }
     }
   ],
   "lives": {
@@ -2270,8 +2264,8 @@
     "Séries": [],
     "Notícias": [
       {
-        "videoId": "aTgnxP7eVC4",
-        "name": "AO VIVO: LULA SANCIONA LEI DE DIRETRIZES ORÇAMENTÁRIAS DE 2027 | HORA H"
+        "videoId": "A2uJDPNRGHw",
+        "name": "AO VIVO: OS OBJETIVOS DE TRUMP COM NOVOS ATAQUES AO IRÃ; CONFIRA ATUALIZAÇÕES DO CONFLITO | WW"
       }
     ],
     "Música": [],
@@ -2280,10 +2274,6 @@
       {
         "videoId": "Df3g76Y25gs",
         "name": "DiaTV - AO VIVO 24 HORAS POR DIA"
-      },
-      {
-        "videoId": "9IjsOj7BaqY",
-        "name": "Repórter Brasil, 01/01/2027"
       }
     ],
     "Comedy Central": [],
