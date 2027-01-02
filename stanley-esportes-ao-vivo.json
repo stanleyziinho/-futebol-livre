@@ -7244,6 +7244,27 @@
           ],
           "golbrasil": [
             {
+              "id": "esporte-golbrasil-EqAIdunK7Ms",
+              "name": "TV AO VIVO I CANAL GOL BRASIL",
+              "category": "Esportes",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "EqAIdunK7Ms",
+              "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
+              "networkId": "golbrasil",
+              "channel": "Canal GoLBrasil ",
+              "modality": "Outros esportes",
+              "liveStatus": "recorded",
+              "scheduledAt": "2027-01-02T01:10:00Z",
+              "startedAt": "2027-01-02T01:08:17Z",
+              "endedAt": "2027-01-02T09:43:30Z",
+              "embeddable": true,
+              "publishedAt": "2027-01-02T09:54:33Z",
+              "durationSeconds": 30866,
+              "slotSeconds": 30866,
+              "available": true
+            },
+            {
               "id": "esporte-golbrasil-xXSEuy4Wdno",
               "name": "BRUSQUE (SC) X PARANÁ CLUBE (PR) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
               "category": "Esportes",
@@ -7472,27 +7493,6 @@
               "publishedAt": "2026-12-29T03:25:03Z",
               "durationSeconds": 13532,
               "slotSeconds": 13532,
-              "available": true
-            },
-            {
-              "id": "esporte-golbrasil-MOo_y2zVxGc",
-              "name": "TORNEIO RIO SÃO PAULO DE BEACH SOCCER I DIA 03",
-              "category": "Esportes",
-              "type": "youtube",
-              "source": "youtube",
-              "videoId": "MOo_y2zVxGc",
-              "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-              "networkId": "golbrasil",
-              "channel": "Canal GoLBrasil ",
-              "modality": "Outros esportes",
-              "liveStatus": "recorded",
-              "scheduledAt": "2026-12-28T11:00:00Z",
-              "startedAt": "2026-12-28T10:55:46Z",
-              "endedAt": "2026-12-28T21:28:18Z",
-              "embeddable": true,
-              "publishedAt": "2026-12-28T21:47:00Z",
-              "durationSeconds": 17617,
-              "slotSeconds": 17617,
               "available": true
             }
           ],
@@ -9446,6 +9446,27 @@
           ],
           "tiro": [
             {
+              "id": "esporte-tiro-JETNYkaLsW0",
+              "name": "TIRO DE META - 02/01/2027",
+              "category": "Programas Esportivos",
+              "type": "youtube",
+              "source": "youtube",
+              "videoId": "JETNYkaLsW0",
+              "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+              "networkId": "tiro",
+              "channel": "Itatiaia Esporte",
+              "modality": "Programas esportivos",
+              "liveStatus": "recorded",
+              "scheduledAt": "2027-01-02T09:00:00Z",
+              "startedAt": "2027-01-02T09:00:17Z",
+              "endedAt": "2027-01-02T09:29:49Z",
+              "embeddable": true,
+              "publishedAt": "2027-01-02T09:32:02Z",
+              "durationSeconds": 1777,
+              "slotSeconds": 1777,
+              "available": true
+            },
+            {
               "id": "esporte-tiro-KQqqsqnLpIU",
               "name": "TIRO DE META - 01/01/2027",
               "category": "Programas Esportivos",
@@ -9674,27 +9695,6 @@
               "publishedAt": "2026-12-22T09:32:58Z",
               "durationSeconds": 1862,
               "slotSeconds": 1862,
-              "available": true
-            },
-            {
-              "id": "esporte-tiro-JyhDXjLFELg",
-              "name": "TIRO DE META - 21/12/2026",
-              "category": "Programas Esportivos",
-              "type": "youtube",
-              "source": "youtube",
-              "videoId": "JyhDXjLFELg",
-              "channelId": "UCezhRry1J2kNRNCdNDHimNA",
-              "networkId": "tiro",
-              "channel": "Itatiaia Esporte",
-              "modality": "Programas esportivos",
-              "liveStatus": "recorded",
-              "scheduledAt": "2026-12-21T09:00:00Z",
-              "startedAt": "2026-12-21T08:58:53Z",
-              "endedAt": "2026-12-21T09:32:09Z",
-              "embeddable": true,
-              "publishedAt": "2026-12-21T09:35:21Z",
-              "durationSeconds": 2001,
-              "slotSeconds": 2001,
               "available": true
             }
           ],
@@ -10368,7 +10368,7 @@
     ]
   },
   "source": "YouTube Data API - canais oficiais e programas",
-  "updatedAt": "2027-01-02T03:00:38.434804+00:00",
+  "updatedAt": "2027-01-02T09:57:33.799397+00:00",
   "officialChannels": [
     {
       "id": "sportynet",
@@ -10397,8 +10397,8 @@
       "logo": "https://yt3.ggpht.com/E87tonqG3-1IJS_oOyNrqY_3FC7ng4kDboZKuVA4lJzFMMceTuczH6rHRoSduBDux9CccbNypQ=s240-c-k-c0x00ffffff-no-rj",
       "queryOk": false,
       "scheduleQueryOk": false,
-      "liveCount": 0,
-      "upcomingCount": 4
+      "liveCount": 1,
+      "upcomingCount": 3
     },
     {
       "id": "goat",
@@ -10467,7 +10467,7 @@
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s240-c-k-c0x00ffffff-no-rj",
       "queryOk": false,
       "scheduleQueryOk": false,
-      "liveCount": 1,
+      "liveCount": 0,
       "upcomingCount": 13
     },
     {
@@ -10496,7 +10496,7 @@
       "channelId": "UCQm8rQBRn_qRHMOWdnYtA_w",
       "logo": "https://yt3.ggpht.com/ytc/AIdro_m-7eYNX-whZtQVEWM_lG4FFVQv8QP5mRZv-l_h8XE9EOg=s240-c-k-c0x00ffffff-no-rj",
       "queryOk": false,
-      "scheduleQueryOk": true,
+      "scheduleQueryOk": false,
       "liveCount": 0,
       "upcomingCount": 0
     },
@@ -10525,7 +10525,7 @@
       "name": "Jogo Aberto",
       "channelId": "UCZaOZdn-Y-I5ikrofkWBLgQ",
       "logo": "https://yt3.ggpht.com/FPFgRN8XLYrxjpAhZuwlFoZyefgMdl2wmWdc9TnousxnsT9O5d-FuvLj1qYfUVQz0Rpvqa6g=s240-c-k-c0x00ffffff-no-rj",
-      "queryOk": false,
+      "queryOk": true,
       "scheduleQueryOk": false,
       "liveCount": 0,
       "upcomingCount": 11
@@ -10555,7 +10555,7 @@
       "name": "Tiro de Meta",
       "channelId": "UCezhRry1J2kNRNCdNDHimNA",
       "logo": "https://yt3.ggpht.com/TtoaWvPHqiBgbYn-vVhDw1QKQwGwn23R9OyNBAlU4IWG8UnU6wWXq665b8GqTdR-HnovhwOhpmw=s240-c-k-c0x00ffffff-no-rj",
-      "queryOk": true,
+      "queryOk": false,
       "scheduleQueryOk": false,
       "liveCount": 0,
       "upcomingCount": 0
@@ -10726,50 +10726,12 @@
     "UCw5-xj3AKqEizC7MvHaIPqA": {
       "live": "2027-01-01T22:34:41.514243+00:00",
       "upcoming": "2027-01-02T03:00:38.434804+00:00"
+    },
+    "UCZaOZdn-Y-I5ikrofkWBLgQ": {
+      "live": "2027-01-02T09:57:33.799397+00:00"
     }
   },
   "items": [
-    {
-      "id": "esporte-golbrasil-EqAIdunK7Ms",
-      "name": "FINAL I BOCA JUNIORS X JARAGUÁ I SUPER CLÁSSICO DAS AMÉRICAS I CANAL GOL BRASIL",
-      "category": "Esportes",
-      "type": "youtube",
-      "source": "youtube",
-      "videoId": "EqAIdunK7Ms",
-      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-      "networkId": "golbrasil",
-      "channel": "Canal GoLBrasil ",
-      "modality": "Outros esportes",
-      "liveStatus": "live",
-      "scheduledAt": "2027-01-02T01:10:00Z",
-      "startedAt": "2027-01-02T01:08:17Z",
-      "endedAt": null,
-      "embeddable": true,
-      "publishedAt": "2027-01-02T01:00:37Z",
-      "durationSeconds": 0
-    }
-  ],
-  "count": 1,
-  "schedule": [
-    {
-      "id": "esporte-golbrasil-EqAIdunK7Ms",
-      "name": "FINAL I BOCA JUNIORS X JARAGUÁ I SUPER CLÁSSICO DAS AMÉRICAS I CANAL GOL BRASIL",
-      "category": "Esportes",
-      "type": "youtube",
-      "source": "youtube",
-      "videoId": "EqAIdunK7Ms",
-      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-      "networkId": "golbrasil",
-      "channel": "Canal GoLBrasil ",
-      "modality": "Outros esportes",
-      "liveStatus": "live",
-      "scheduledAt": "2027-01-02T01:10:00Z",
-      "startedAt": "2027-01-02T01:08:17Z",
-      "endedAt": null,
-      "embeddable": true,
-      "publishedAt": "2027-01-02T01:00:37Z",
-      "durationSeconds": 0
-    },
     {
       "id": "esporte-cazetv-XBTY_spF1Gc",
       "name": "AO VIVO: LUCAS PINHEIRO BRAATHEN NA COPA DO MUNDO DE ESQUI ALPINO | ETAPA DE KRANJSKA GORA",
@@ -10781,13 +10743,54 @@
       "networkId": "cazetv",
       "channel": "CazéTV",
       "modality": "Futebol",
-      "liveStatus": "upcoming",
+      "liveStatus": "live",
       "scheduledAt": "2027-01-02T08:40:00Z",
-      "startedAt": null,
+      "startedAt": "2027-01-02T08:54:25Z",
       "endedAt": null,
       "embeddable": true,
       "publishedAt": "2026-12-29T12:00:17Z",
       "durationSeconds": 0
+    }
+  ],
+  "count": 1,
+  "schedule": [
+    {
+      "id": "esporte-cazetv-XBTY_spF1Gc",
+      "name": "AO VIVO: LUCAS PINHEIRO BRAATHEN NA COPA DO MUNDO DE ESQUI ALPINO | ETAPA DE KRANJSKA GORA",
+      "category": "Esportes",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "XBTY_spF1Gc",
+      "channelId": "UCZiYbVptd3PVPf4f6eR6UaQ",
+      "networkId": "cazetv",
+      "channel": "CazéTV",
+      "modality": "Futebol",
+      "liveStatus": "live",
+      "scheduledAt": "2027-01-02T08:40:00Z",
+      "startedAt": "2027-01-02T08:54:25Z",
+      "endedAt": null,
+      "embeddable": true,
+      "publishedAt": "2026-12-29T12:00:17Z",
+      "durationSeconds": 0
+    },
+    {
+      "id": "esporte-tiro-JETNYkaLsW0",
+      "name": "TIRO DE META - 02/01/2027",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "JETNYkaLsW0",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "ended",
+      "scheduledAt": "2027-01-02T09:00:00Z",
+      "startedAt": "2027-01-02T09:00:17Z",
+      "endedAt": "2027-01-02T09:29:49Z",
+      "embeddable": true,
+      "publishedAt": "2027-01-02T09:32:02Z",
+      "durationSeconds": 1777
     },
     {
       "id": "esporte-golbrasil-wclxPZmMYIY",
@@ -11723,6 +11726,44 @@
   ],
   "scheduleCount": 51,
   "replays": [
+    {
+      "id": "esporte-golbrasil-EqAIdunK7Ms",
+      "name": "TV AO VIVO I CANAL GOL BRASIL",
+      "category": "Esportes",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "EqAIdunK7Ms",
+      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
+      "networkId": "golbrasil",
+      "channel": "Canal GoLBrasil ",
+      "modality": "Outros esportes",
+      "liveStatus": "recorded",
+      "scheduledAt": "2027-01-02T01:10:00Z",
+      "startedAt": "2027-01-02T01:08:17Z",
+      "endedAt": "2027-01-02T09:43:30Z",
+      "embeddable": true,
+      "publishedAt": "2027-01-02T09:54:33Z",
+      "durationSeconds": 30866
+    },
+    {
+      "id": "esporte-tiro-JETNYkaLsW0",
+      "name": "TIRO DE META - 02/01/2027",
+      "category": "Programas Esportivos",
+      "type": "youtube",
+      "source": "youtube",
+      "videoId": "JETNYkaLsW0",
+      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
+      "networkId": "tiro",
+      "channel": "Itatiaia Esporte",
+      "modality": "Programas esportivos",
+      "liveStatus": "recorded",
+      "scheduledAt": "2027-01-02T09:00:00Z",
+      "startedAt": "2027-01-02T09:00:17Z",
+      "endedAt": "2027-01-02T09:29:49Z",
+      "embeddable": true,
+      "publishedAt": "2027-01-02T09:32:02Z",
+      "durationSeconds": 1777
+    },
     {
       "id": "esporte-golbrasil-xXSEuy4Wdno",
       "name": "BRUSQUE (SC) X PARANÁ CLUBE (PR) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
@@ -13947,25 +13988,6 @@
       "durationSeconds": 8130
     },
     {
-      "id": "esporte-golbrasil-MOo_y2zVxGc",
-      "name": "TORNEIO RIO SÃO PAULO DE BEACH SOCCER I DIA 03",
-      "category": "Esportes",
-      "type": "youtube",
-      "source": "youtube",
-      "videoId": "MOo_y2zVxGc",
-      "channelId": "UCfi9IhipFGSa0eD_EA8JHrA",
-      "networkId": "golbrasil",
-      "channel": "Canal GoLBrasil ",
-      "modality": "Outros esportes",
-      "liveStatus": "recorded",
-      "scheduledAt": "2026-12-28T11:00:00Z",
-      "startedAt": "2026-12-28T10:55:46Z",
-      "endedAt": "2026-12-28T21:28:18Z",
-      "embeddable": true,
-      "publishedAt": "2026-12-28T21:47:00Z",
-      "durationSeconds": 17617
-    },
-    {
       "id": "esporte-cazetv-OzSl8_GPA1E",
       "name": "UM ENCONTRO DE GIGANTES! JOÃO BARRETTO ENCARA RONALDO E CARLOS ALCARAZ NA QUADRA!",
       "category": "Esportes",
@@ -15066,25 +15088,6 @@
       "embeddable": true,
       "publishedAt": "2026-12-21T15:54:16Z",
       "durationSeconds": 3005
-    },
-    {
-      "id": "esporte-tiro-JyhDXjLFELg",
-      "name": "TIRO DE META - 21/12/2026",
-      "category": "Programas Esportivos",
-      "type": "youtube",
-      "source": "youtube",
-      "videoId": "JyhDXjLFELg",
-      "channelId": "UCezhRry1J2kNRNCdNDHimNA",
-      "networkId": "tiro",
-      "channel": "Itatiaia Esporte",
-      "modality": "Programas esportivos",
-      "liveStatus": "recorded",
-      "scheduledAt": "2026-12-21T09:00:00Z",
-      "startedAt": "2026-12-21T08:58:53Z",
-      "endedAt": "2026-12-21T09:32:09Z",
-      "embeddable": true,
-      "publishedAt": "2026-12-21T09:35:21Z",
-      "durationSeconds": 2001
     },
     {
       "id": "esporte-tropa-YzCmm0Rc4fE",
